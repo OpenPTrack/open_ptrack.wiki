@@ -3,7 +3,7 @@
 ### 1. Clone OpenPTrack repository from GitHub
     git clone https://github.com/OpenPTrack/open_ptrack.git
 
-### 2. Install ROS Indigo
+### 2. Install ROS (Hydro/Indigo depending on the Ubuntu version)
     cd open_ptrack/scripts
     chmod +x *.sh
     ./ros_install.sh
