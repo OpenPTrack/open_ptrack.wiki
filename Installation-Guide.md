@@ -3,6 +3,7 @@
 Following this guide you will install both [ROS](http://ros.org) ([Hydro](http://wiki.ros.org/hydro) for Ubuntu 13.04, [Indigo](http://wiki.ros.org/indigo) for Ubuntu 14.04) and [OpenPTrack](http://openptrack.org) on your PC.
 
 ### 1. Clone OpenPTrack repository from GitHub
+    sudo apt-get install git -y
     git clone https://github.com/OpenPTrack/open_ptrack.git
 
 ### 2. Install ROS
@@ -12,7 +13,7 @@ Following this guide you will install both [ROS](http://ros.org) ([Hydro](http:/
 
 **N.B.:** In Ubuntu 14.04 ,due to a packaging issue, when installing `ros-indigo-openni-camera` a problem can occur. To solve it
 
-    sudo dpkg --remove --force-remove-reinstreq libopenni-sensor-pointclouds0 -y --force-yes
+    sudo dpkg --remove --force-remove-reinstreq libopenni-sensor-pointclouds0
     sudo apt-get install -f -y --force-yes
 
 and then finish the installation with
