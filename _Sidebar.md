@@ -1,6 +1,6 @@
 ## Links
 
-[OpenPTrack](http://openptrack.org)  
+### [OpenPTrack](http://openptrack.org)  
 [UCLA REMAP](http://remap.ucla.edu/)  
 [Open Perception](http://www.openperception.org/)  
 ***
