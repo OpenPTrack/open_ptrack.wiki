@@ -7,4 +7,6 @@ The project contains numerous state-of-the-art algorithms for RGB and/or depth t
 OpenPTrack is led by [UCLA REMAP](http://remap.ucla.edu/) and [Open Perception](http://www.openperception.org/). Key collaborators include the [University of Padova](http://robotics.dei.unipd.it) and [Electroland](http://www.electroland.net/). Code is available under a BSD license. Portions of the work are supported by the National Science Foundation (IIS-1323767).
 
 ## Guides
+* [Installation Guide](Installation-Guide)
+* [Kinect RGB Camera Intrinsics Calibration](Kinect-RGB-Camera-Intrinsics-Calibration)
 * [Multisensor Calibration and Tracking in a Distributed Network](Multisensor-Calibration-and-Tracking-in-a-Distributed-Network)
