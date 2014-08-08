@@ -1,9 +1,10 @@
 ## Ubuntu 13.04/14.04 (64bit, desktop version)
 
+Following this guide you will install both [ROS](http://ros.org) ([Hydro](http://wiki.ros.org/hydro) for Ubuntu 13.04, [Indigo](http://wiki.ros.org/indigo) for Ubuntu 14.04) and OpenPTrack on your PC.
 ### 1. Clone OpenPTrack repository from GitHub
     git clone https://github.com/OpenPTrack/open_ptrack.git
 
-### 2. Install ROS (Hydro/Indigo depending on the Ubuntu version)
+### 2. Install ROS
     cd open_ptrack/scripts
     chmod +x *.sh
     ./ros_install.sh
