@@ -1,5 +1,3 @@
-# Multi-Sensor Calibration and Tracking in a Distributed Network
-
 This guide explains how to calibrate a camera network composed of Microsoft Kinect sensors (XBOX version) and Mesa Swiss Rangers (type SR4500) and how to perform people tracking in a distributed configuration.
 
 There exist two models of the Kinect for XBOX (the model number can be read under the Kinect):
