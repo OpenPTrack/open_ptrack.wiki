@@ -1,0 +1,33 @@
+## Ubuntu 13.04/14.04 (64bit, desktop version)
+
+### 1. Clone OpenPTrack repository from GitHub
+    git clone https://github.com/OpenPTrack/open_ptrack.git
+
+### 2. Install ROS Indigo
+    cd open_ptrack/scripts
+    chmod +x *.sh
+    ./ros_install.sh
+
+**N.B.:** In Ubuntu 14.04 ,due to a packaging issue, when installing `ros-indigo-openni-camera` a problem can occur. To solve it
+
+    sudo dpkg --remove --force-remove-reinstreq libopenni-sensor-pointclouds0 -y --force-yes
+    sudo apt-get install -f -y --force-yes
+
+and then finish the installation with
+
+    sudo apt-get install ros-indigo-openni-launch -y --force-yes
+
+### 3. Configure ROS
+* **Ubuntu 13.04**  
+```
+source /opt/ros/hydro/setup.bash
+./ros_configure.sh
+```
+* **Ubuntu 14.04**  
+```
+source /opt/ros/indigo/setup.bash
+./ros_configure.sh
+```
+
+### 4. Install OpenPTrack
+    ./openptrack_install.sh
