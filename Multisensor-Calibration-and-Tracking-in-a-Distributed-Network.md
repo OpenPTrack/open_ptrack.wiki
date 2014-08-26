@@ -106,13 +106,15 @@ These parameters define the number of chess intersections in rows and cols and t
 
 The calibration initialization described above creates a main launch file for calibration (`opt_calibration_master.launch`) to be run on the master PC and a launch file for every sensor (`sensor_<sensor_id>.launch`) which launches the driver for the sensor with `id: "<sensor_id>"`.
 
-To perform the multi-sensor calibration, this should be run on the master PC:
+To perform the multi-sensor calibration, run
 
     roslaunch opt_calibration opt_calibration_master.launch
 
-while this should be run for every sensor (in the PC attached to that sensor):
+on the master PC. Then, for every sensor run
 
     roslaunch opt_calibration sensor_<sensor_id>.launch
+
+on the PC attached to that sensor.
 
 When two cameras see the checkerboard, the transformation between the two is estimated. Every sensor is then extrinsically calibrated with respect to another sensor, composing a tree of transformations which describe the whole network.
 Every time a camera is calibrated with respect to another camera, a link appears between the two in Rviz and this kind of output is provided in the console: 
@@ -132,6 +134,24 @@ You can check where the origin is placed in Rviz when calibrating the network.
 
 All extrinsic calibration data are saved to the `opt_calibration_results.launch` file in the `opt_calibration/launch` folder. 
 Moreover, a text file with all camera poses `camera_poses.txt` and a launch file with name `detection_node_<sensor_id>.launch` is created for every sensor in the `detection/launch` folder of the Master PC. These detection_node files can be directly used to perform distributed people detection after they have been moved to the `detection/launch` folder of the computer attached to the sensor with `<sensor_id>` name. 
+
+### 3.1 Perform a new calibration maintaining the previously estimated floor
+
+Once a multi-sensor calibration has been performed, a new one can be performed keeping the previously estimated floor as the world reference frame (i.e. no need to put the checkerboard on the floor again).
+To perform the calibration keeping the previously estimated floor, instead of
+
+    roslaunch opt_calibration opt_calibration_master.launch
+
+ run
+
+    roslaunch opt_calibration opt_calibration_master.launch lock_world_frame:=true fixed_sensor_id:=<sensor_id>
+
+on the master PC.
+Here `lock_world_frame:=true` tells the calibration procedure to read the previously estimated camera poses, while `fixed_sensor_id:=<sensor_id>` defines the sensor that has not been moved since the previous calibration.
+
+**N.B.**: At least one sensor must be kept fixed (the `fixed_sensor_id` one). All the others can be moved or removed as well as new sensors can be added.
+
+**N.B. 2**: The calibration is completely re-done. Only the transformation `world`-`fixed_sensor_id` is maintained.
 
 ## 4. Create files for multi-sensor people tracking
 
