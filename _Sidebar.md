@@ -1,3 +1,3 @@
 ## Links
 
-### [OpenPTrack](http://openptrack.org)  
+[OpenPTrack](http://openptrack.org)  
