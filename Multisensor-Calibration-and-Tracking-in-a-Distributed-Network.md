@@ -80,6 +80,10 @@ network:
       - type: sr4500
         id: "SwissRanger"
         ip: "192.168.1.42"
+      - type: stereo_pg
+        id: "blackfly_stereo"
+        serial_left: "13310958"
+        serial_right: "13310959"
 ```
 
 **N.B.:** pay attention to the leading spaces!!
@@ -87,10 +91,11 @@ network:
 A PC is added to the network with the parameter `pc: "<ROS_PC_NAME>"` preceded by a minus that indicates that it belongs to a list (see yaml documentation). In this case `<ROS_PC_NAME>` must match the name given to the PC in section 1.
 Then, for each PC, the list of the connected sensors is added with the parameter sensors.
 For each sensor you can define two to four parameters:
-* `type`: (mandatory) defines the type of the sensor and must be `kinect1` for Kinects and `sr4500` for Swiss Rangers
+* `type`: (mandatory) defines the type of the sensor and must be `kinect1` for Kinects 1st version, `sr4500` for Swiss Rangers SR4500 and `stereo_pg` for custom stereo pairs composed of PointGrey cameras 
 * `id`: (mandatory) is the unique name to identify the sensor in the network
 * `serial`: (optional, for Kinects only) defines the serial number of the Kinect to make them distinguishable in the same PC
 * `ip`: (mandatory, for SwissRangers only) is the local IP address of the SwissRanger (can be the same for each one if connected to different PCs)
+* `serial_left`, `serial_right`: (optional, for stereo only) define the serial numbers of the left and right cameras of the stereo pair (the serials of the cameras attached to a PC can be retrieved with `rosrun pointgrey_camera_driver list_cameras`)
 
 Also the parameters of the checkerboard used for calibration have to be added:
 
@@ -126,7 +131,7 @@ Every time a camera is calibrated with respect to another camera, a link appears
 
 When all cameras are calibrated, the following output appears:
 
-All cameras added to the tree. Now calibrate the global reference frame and save!
+    All cameras added to the tree. Now calibrate the global reference frame and save!
 
 At this point, the user is requested to put the checkerboard on the ground in the position and orientation which define the global reference frame to be used for people tracking and so that one of the sensors can see the checkerboard. Then, all calibration data can be saved by running:
 
