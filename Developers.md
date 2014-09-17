@@ -1,9 +1,9 @@
 [edit]
 
-# Publishing UDP data from OpenPTrack
+## Publishing UDP data from OpenPTrack
 
-# receiving UDP data in Python
+## receiving UDP data in Python
 
-# receiving UDP data in NodeJS
+## receiving UDP data in NodeJS
 
-# Contributing to OpenPTrack
+## Contributing to OpenPTrack
