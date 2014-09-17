@@ -1,3 +1,3 @@
-we need to convert [stereo camera](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/stereo_pipeline.doc) doc to this page
+for now see [stereo camera](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/stereo_pipeline.doc) 
 
-we can then get rid of the word doc
+we are currently converting that document to this page, and will then remove document. 
