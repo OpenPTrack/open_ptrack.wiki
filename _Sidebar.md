@@ -11,15 +11,13 @@
 
 ### Troubleshooting
 
-### Common Problems
-
 ### Developers
 
-Bridge OpenPTrack to other platforms:
-* Receiving tracking data in Python
-* Recieving tracking data in NodeJS
+How to receive tracking data in:
+* Python
+* NodeJS
 
-Contributing to OPT itself
+Notes on contributing to OPT itself.
 
 ### Links
 
