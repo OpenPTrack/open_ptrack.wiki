@@ -13,6 +13,8 @@ to update to latest version without loosing your camera_network.yaml:
 
 ok ! now you've got the latest code. 
 
+(and yes, that's two --pkg opt_msgs - sometimes it takes twice for all interdependent submodules to compile completely)
+
 ### Quit a Process
 
 ROS has a lot of layers. Simply hitting 'ctrl-c' in a sensor window often will not entirely stop a detection node. Rather than rebooting to ensure a clean start, one can often simply:
