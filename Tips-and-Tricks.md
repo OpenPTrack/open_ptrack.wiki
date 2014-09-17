@@ -3,9 +3,9 @@
 to update to latest version without loosing your camera_network.yaml:
 
     cd ~/open_ptrack
-    git stash save localsettings
+    git stash save
     git pull
-    git stash apply localsettings
+    git stash apply
     cd ~/workspace/ros/catkin
     catkin_make --pkg opt_msgs
     catkin_make --pkg opt_msgs
