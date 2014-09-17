@@ -13,7 +13,7 @@ to update to latest version without loosing your camera_network.yaml:
 
 ok ! now you've got the latest code. 
 
-(and yes, that's two --pkg opt_msgs - sometimes it takes twice for all interdependent submodules to compile completely)
+(and yes, that's two --pkg opt_msgs commands - sometimes it takes twice for all interdependent submodules to compile completely)
 
 ### Quit a Process
 
