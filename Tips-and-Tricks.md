@@ -39,14 +39,16 @@ note you can also subscribe to a 'detections' topic, then the rviz view is corre
 
 in order to make the debugging process easier for multi-node system, you can visualize the detections coming from every sensor with the ROS visualizer in the master node, as you already do for tracking information.
 You can visualize two things:
-1) markers showing the current detection positions from every camera 
-2) detection trajectories for every camera
+
+1. markers showing the current detection positions from every camera
+2. detection trajectories for every camera
 Note that detections coming from different cameras are shown with different colors.
 
 In more detail (see the below image as a reference):
-1) Press 'Add', then select 'MarkerArray' and press 'OK'. Then, select/write this in the 'Marker Topic' field: '/detector/markers_array'.
+
+1. Press 'Add', then select 'MarkerArray' and press 'OK'. Then, select/write this in the 'Marker Topic' field: '/detector/markers_array'.
 If you want to inspect only the detections/markers coming from a specific camera, you can enlarge the 'Namespaces' menu and then select only the camera/cameras you are interested in.
-2) Press 'Add', then select 'PointCloud2' and press 'OK'. Then, select/write this in the 'Topic' field: '/detector/history'.
+2. Press 'Add', then select 'PointCloud2' and press 'OK'. Then, select/write this in the 'Topic' field: '/detector/history'.
 Please note that the length of these trajectories depends on the 'detection_history_size' parameter in this file:
 https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml
 
