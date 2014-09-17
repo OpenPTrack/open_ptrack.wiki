@@ -43,6 +43,8 @@ For setting them once for all, these lines can be directly added to the end of t
     echo "export ROS_IP=<MACHINE_IP>" >> ~/.bashrc
     echo "export ROS_PC_NAME=<MACHINE_NAME>" >> ~/.bashrc
 
+You will also need to ensure time synchronization between hosts. See instructions [here](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#time-synchronization)
+
 ## 2. Create files for multi-sensor calibration
 
 Multi-sensor calibration is performed running a calibration node in the master PC and a sensor driver in every PC attached to a sensor (one driver node for every sensor). 
