@@ -165,7 +165,10 @@ Here `lock_world_frame:=true` tells the calibration procedure to read the previo
 
 ## 4. Create files for multi-sensor people tracking
 
-If you've not done so already, ctrl-c to exit 'roslaunch opt_calibration detection_initializer.launch' before continuing. 
+If you've not done so already:
+
+* ctrl-c to exit 'roslaunch opt_calibration detection_initializer.launch' before continuing.
+* ctrl-c to exit all 'roslaunch opt_calibration listener.launch' on all hosts before continuing.
 
 To copy the `detection/launch/camera_poses.txt` file to the `detection/launch` folder of every PC you must run
 
