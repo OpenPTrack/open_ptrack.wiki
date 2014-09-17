@@ -5,7 +5,7 @@
 1. [Installation](http://github.com/OpenPTrack/open_ptrack/wiki/Installation-Guide)
 2. [Configuration](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network#1-connect-every-pc-to-the-network-and-configure-them)
 3. Calibration
-    * [Single Kinect](https://github.com/OpenPTrack/open_ptrack/wiki/Kinect-RGB-Camera-Intrinsics-Calibration)
+    * [Single Kinect](http://github.com/OpenPTrack/open_ptrack/wiki/Single-Kinect-(Intrinsic-Calibration))
     * [Multiple Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network)
     * [Stereo Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Stereo-Camera)
 4. [Tracking](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network#5-perform-multi-sensor-people-tracking)
