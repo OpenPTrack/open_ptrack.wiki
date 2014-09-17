@@ -2,10 +2,11 @@
 
 ### How to Use
 
-1. System Installation and Configuration
-2. Calibration
-3. Tracking
-4. Tips and Tricks
+1. Installation
+2. Configuration
+3. Calibration
+4. Tracking
+5. Tips and Tricks
 
 ### Quickstart
 
