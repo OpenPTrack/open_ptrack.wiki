@@ -10,11 +10,10 @@
     * [Stereo Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Stereo-Camera)
 4. [Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network#5-perform-multi-sensor-people-tracking)
 5. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
-6. [Troubleshooting](http://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting)
 
 ### Quickstart
 
-### Troubleshooting
+### [Troubleshooting](http://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting)
 
 ### Developers
 
