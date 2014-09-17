@@ -25,4 +25,10 @@ Notes on contributing to OPT itself.
 
 ### Links
 
-website : **[OpenPTrack](http://openptrack.org)**
+**[OpenPTrack](http://openptrack.org)**
+
+**[OpenPerception](http://openperception.org)**
+
+**[UCLA REMAP](http://remap.ucla.edu)**
+
+**[Padova University](http://robotics.dei.unipd.it/)**
