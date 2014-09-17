@@ -1,3 +1,18 @@
+### Update to Latest Version
+
+to update to latest version without loosing your camera_network.yaml:
+
+    cd ~/open_ptrack
+    git stash save localsettings
+    git pull
+    git stash apply localsettings
+    cd ~/workspace/ros/catkin
+    catkin_make --pkg opt_msgs
+    catkin_make --pkg opt_msgs
+    catkin_make --force-cmake
+
+ok ! now you've got the latest code. 
+
 ### Quit a Process
 
 ROS has a lot of layers. Simply hitting 'ctrl-c' in a sensor window often will not entirely stop a detection node. Rather than rebooting to ensure a clean start, one can often simply:
@@ -89,7 +104,7 @@ master should say something like:
 
      	remote       	refid  	st t when poll reach   delay   offset  jitter
     ==============================================================================
-    *time1.ucla.edu  .GPS.        	1 u	8   64  377   25.118   -2.756   2.843
+    *0.north-america.p  .GPS.        	1 u	8   64  377   25.118   -2.756   2.843
      LOCAL(0)    	.LOCL.      	10 l 1164   64	0	0.000	0.000   0.000
      192.168.100.255 .BCST.      	16 u	-   64	0	0.000	0.000   0.000
 
@@ -100,5 +115,4 @@ peers should say something like :
     *opt-node-4.loca 164.67.62.199	2 u	2   64   37	0.078   -1.867   1.670
 
 ok ! phew ! now your nodes are sync'd ! It was worth the effort, as the better sync'd, the better tracking is. 
-
 
