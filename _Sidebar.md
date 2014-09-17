@@ -23,12 +23,4 @@ How to receive tracking data in:
 
 Notes on contributing to OPT itself.
 
-### Links
-
-**[OpenPTrack](http://openptrack.org)**
-
-**[OpenPerception](http://openperception.org)**
-
-**[UCLA REMAP](http://remap.ucla.edu)**
-
-**[Padova University](http://robotics.dei.unipd.it/)**
+### [OpenPTrack Website](http://openptrack.org)
