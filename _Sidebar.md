@@ -1,3 +1,5 @@
+### **[About OpenPTrack](http://github.com/OpenPTrack/open_ptrack/wiki)**
+
 ### How to Use
 
 1. System Installation and Configuration
@@ -8,9 +10,11 @@
 ### Quickstart
 
 ### Troubleshooting
+
 ### Common Problems
 
 ### Developers
+
 Bridge OpenPTrack to other platforms:
 * Receiving tracking data in Python
 * Recieving tracking data in NodeJS
