@@ -7,6 +7,7 @@
 3. Calibration
     * [Single Kinect](https://github.com/OpenPTrack/open_ptrack/wiki/Kinect-RGB-Camera-Intrinsics-Calibration)
     * [Multiple Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network)
+    * [Stereo Cameras]()
 4. [Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network#5-perform-multi-sensor-people-tracking)
 5. [Tips and Tricks](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
 6. [Troubleshooting](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting)
