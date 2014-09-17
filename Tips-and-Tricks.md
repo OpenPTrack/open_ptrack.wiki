@@ -27,7 +27,7 @@ fps of a given topic:
 
     rostopic hz /Kinect1/rgb/image_rect_color
 
-broadcast json data:
+view tracking broadcast / json data:
 
     roslaunch opt_utils udp_listener.launch
 
