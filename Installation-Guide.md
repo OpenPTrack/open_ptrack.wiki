@@ -36,4 +36,4 @@ source /opt/ros/indigo/setup.bash
     ./openptrack_install.sh
 
 
-Note to update, follow [these steps](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#update-to-latest-version).
+After use, to update to latest release, follow [these steps](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#update-to-latest-version).
