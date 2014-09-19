@@ -8,4 +8,4 @@ OpenPTrack is led by [UCLA REMAP](http://remap.ucla.edu/) and [Open Perception](
 
 # Guides
 
-See documentation on [github wiki](https://github.com/OpenPTrack/open_ptrack/wiki) or the equivalent PDF in /doc
+See documentation on [github wiki](https://github.com/OpenPTrack/open_ptrack/wiki) or the equivalent PDF.
