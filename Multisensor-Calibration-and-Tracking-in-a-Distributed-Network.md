@@ -75,7 +75,7 @@ network:
 
 **N.B.:** Pay particular attention to the leading spaces!
 
-A PC is added to the network with the parameter `pc: "<ROS_PC_NAME>"` preceded by a minus that indicates that it belongs to a list (see yaml documentation). In this case `<ROS_PC_NAME>` must match the name given to the PC in section 1.
+A PC is added to the network with the parameter `pc: "<ROS_PC_NAME>"` preceded by a minus that indicates that it belongs to a list (see yaml documentation above). In this case, `<ROS_PC_NAME>` must match the name given to the PC in Section 1.
 Then, for each PC, the list of the connected sensors is added with the parameter sensors.
 For each sensor you can define two to four parameters:
 * `type`: (mandatory) defines the type of the sensor and must be `kinect1` for Kinects 1st version, `sr4500` for Swiss Rangers SR4500 and `stereo_pg` for custom stereo pairs composed of PointGrey cameras 
