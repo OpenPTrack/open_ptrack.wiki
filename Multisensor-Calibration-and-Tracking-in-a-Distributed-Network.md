@@ -37,7 +37,7 @@ Note that the PC name to be assigned can be whatever the user wants, not necessa
     echo "export ROS_IP=<MACHINE_IP>" >> ~/.bashrc
     echo "export ROS_PC_NAME=<MACHINE_NAME>" >> ~/.bashrc
 
-It is also important to ensure time synchronization between hosts. See instructions [here](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#time-synchronization)
+It is also important to ensure time synchronization between hosts. See instructions [here](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#time-synchronization).
 
 ## 2. Create files for multi-sensor calibration
 
