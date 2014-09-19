@@ -11,11 +11,11 @@ The disadvantages of using Type 1473: No custom intrinsic calibration and only o
 
 The entire procedure can be summed up with the following steps:
 
-1. Connect every PC to the network and configure them
-1. Create files for multi-sensor calibration
-1. Perform multi-sensor calibration
-1. Create files for multi-sensor people tracking
-1. Perform multi-sensor people tracking
+1. Connect every PC to the network and configure them.
+1. Create files for multi-sensor calibration.
+1. Perform multi-sensor calibration.
+1. Create files for multi-sensor people tracking.
+1. Perform multi-sensor people tracking.
 
 ## 1. Connect every PC to the network and configure them
 
