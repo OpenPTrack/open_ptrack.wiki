@@ -47,7 +47,7 @@ Multi-sensor calibration is performed by running a calibration node in the maste
 
 Additionally, a launch file with the name `detection_node_<sensor_id>.launch` is created for every sensor in the `detection/launch` folder of the PCs. 
 
-Below is shown a `camera_network.yaml` file for a network composed of two PCs with two sensors each:
+A `camera_network.yaml` file for a network composed of two PCs with two sensors each:
 
 ```
 # Camera network parameters
@@ -73,7 +73,7 @@ network:
         serial_right: "13310959"
 ```
 
-**N.B.:** pay attention to the leading spaces!!
+**N.B.:** Pay particular attention to the leading spaces!
 
 A PC is added to the network with the parameter `pc: "<ROS_PC_NAME>"` preceded by a minus that indicates that it belongs to a list (see yaml documentation). In this case `<ROS_PC_NAME>` must match the name given to the PC in section 1.
 Then, for each PC, the list of the connected sensors is added with the parameter sensors.
