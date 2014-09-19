@@ -2,9 +2,8 @@ This guide explains how to calibrate a camera network composed of Microsoft Kine
 
 There are two existing models of the Kinect for XBOX (the model number can be read under the Kinect):
 
-* 1414: old firmware, open source drivers can read its serial number
-* 1473: new firmware, open source drivers cannot read its serial number and return a list of zeros instead.
-Using Kinects of type 1473, the disadvantages are that you cannot provide a custom intrinsic calibration and you can have just one Kinect attached to every computer.
+* 1414: old firmware. Open source drivers can read its serial number.
+* 1473: new firmware. Open source drivers cannot read its serial number and return a list of zeros. The disadvantages of using type 1473: you cannot provide a custom intrinsic calibration and you can have just one Kinect attached to every computer.
 If you have Kinects of type 1414, then you can use the serial numbers to identify cameras in the network, thus more than one Kinect can be used per computer.
 
 **Let's start!**
