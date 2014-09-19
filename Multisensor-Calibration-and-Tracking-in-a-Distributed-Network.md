@@ -5,11 +5,11 @@ There are two existing models of the Kinect for XBOX (the model number can be re
 * 1414: old firmware. Open source drivers can read its serial number.
 * 1473: new firmware. Open source drivers cannot read its serial number and return a list of zeros. 
 
-The disadvantages of using Type 1473: no custom intrinsic calibration and only one Kinect can be attached to every computer. With Type 1414, serial numbers can be used to identify cameras in the network, thus more than one Kinect can be used per computer.
+The disadvantages of using Type 1473: No custom intrinsic calibration and only one Kinect can be attached to every computer. With Type 1414, serial numbers can be used to identify cameras in the network, thus more than one Kinect can be used per computer.
 
 **Let's start!**
 
-The whole procedure can be summed up into the following steps:
+The entire procedure can be summed up with the following steps:
 
 1. Connect every PC to the network and configure them
 1. Create files for multi-sensor calibration
