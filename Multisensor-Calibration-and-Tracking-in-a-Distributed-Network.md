@@ -43,9 +43,9 @@ It is also important to ensure time synchronization between hosts. See instructi
 
 Multi-sensor calibration is performed by running a calibration node in the master PC and a sensor driver in every PC attached to a sensor (one driver node for every sensor). The network must be configured in the `opt_calibration/conf/camera_network.yaml` file. Then, by running `roslaunch opt_calibration calibration_initializer.launch` on the master PC and `roslaunch opt_calibration listener.launch` on every PC (including the master), the launch files needed for calibration will be created.
 
-**N.B.**: Note that you first have to run the launcher in the master PC otherwise the listeners will raise an error.
+**N.B.:** The launcher in the master PC must be run first. Otherwise, the listeners will raise an error.
 
-Moreover, also a launch file with name `detection_node_<sensor_id>.launch` is created for every sensor in the `detection/launch` folder of the PCs. 
+Additionally, a launch file with the name `detection_node_<sensor_id>.launch` is created for every sensor in the `detection/launch` folder of the PCs. 
 
 Below is shown a `camera_network.yaml` file for a network composed of two PCs with two sensors each:
 
