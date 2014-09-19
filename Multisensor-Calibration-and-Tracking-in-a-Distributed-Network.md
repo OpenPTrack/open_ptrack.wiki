@@ -31,20 +31,17 @@ For example:
     export ROS_IP=192.168.202.2
     export ROS_PC_NAME=PC1
 
-
-Note that the PC name can be whatever the user wants. It's not related to the real name of the PC.
-For setting them once for all, these lines can be directly added to the end of the `.bashrc` file in the home folder by typing:
+Note that the PC name to be assigned can be whatever the user wants, not necessarily related to the real name of the PC. To set them definitively, they can be added directly to the end of the `.bashrc` file in the home folder by typing:
 
     echo "export ROS_MASTER_URI=http://<MASTER_IP>:11311/" >> ~/.bashrc
     echo "export ROS_IP=<MACHINE_IP>" >> ~/.bashrc
     echo "export ROS_PC_NAME=<MACHINE_NAME>" >> ~/.bashrc
 
-You will also need to ensure time synchronization between hosts. See instructions [here](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#time-synchronization)
+It is also important to ensure time synchronization between hosts. See instructions [here](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#time-synchronization)
 
 ## 2. Create files for multi-sensor calibration
 
-Multi-sensor calibration is performed running a calibration node in the master PC and a sensor driver in every PC attached to a sensor (one driver node for every sensor). 
-The network have to be configured in the `opt_calibration/conf/camera_network.yaml` file. Then, by running
+Multi-sensor calibration is performed by running a calibration node in the master PC and a sensor driver in every PC attached to a sensor (one driver node for every sensor). The network has to be configured in the `opt_calibration/conf/camera_network.yaml` file. Then, by running
 
     roslaunch opt_calibration calibration_initializer.launch 
 
