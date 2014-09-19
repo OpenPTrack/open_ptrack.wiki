@@ -11,7 +11,7 @@ The following steps will install both [ROS](http://ros.org) ([Hydro](http://wiki
     chmod +x *.sh
     ./ros_install.sh
 
-**N.B.:** In Ubuntu 14.04, due to a packaging issue, when installing `ros-indigo-openni-camera` a problem can occur. To solve it
+**N.B.:** Due to a packaging issue, in Ubuntu 14.04, a problem may occur when installing `ros-indigo-openni-camera`. To solve it:
 
     sudo dpkg --remove --force-remove-reinstreq libopenni-sensor-pointclouds0
     sudo apt-get install -f -y --force-yes
