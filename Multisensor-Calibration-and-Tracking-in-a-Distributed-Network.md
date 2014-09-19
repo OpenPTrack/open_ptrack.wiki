@@ -1,6 +1,6 @@
 This guide explains how to calibrate a camera network composed of Microsoft Kinect sensors (XBOX version) and Mesa Swiss Rangers (type SR4500) and how to perform people tracking in a distributed configuration.
 
-There exist two models of the Kinect for XBOX (the model number can be read under the Kinect):
+There are two existing models of the Kinect for XBOX (the model number can be read under the Kinect):
 
 * 1414: old firmware, open source drivers can read its serial number
 * 1473: new firmware, open source drivers cannot read its serial number and return a list of zeros instead.
