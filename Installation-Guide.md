@@ -35,6 +35,6 @@ source /opt/ros/indigo/setup.bash
 ### 4. Install OpenPTrack
     ./openptrack_install.sh
 
-**N.B.:** For all inter-dependencies to compile without error, sometimes Step 4 must be run twice. 
+**N.B.:** For all interdependencies to compile without error, sometimes Step 4 must be run twice. 
 
 After initial installation, to periodically update to the latest release, follow [these steps](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#update-to-latest-version).
