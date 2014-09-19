@@ -4,7 +4,7 @@ With the advent of commercially available consumer depth sensors, and continued 
 
 The project contains numerous state-of-the-art algorithms for RGB and/or depth tracking, and has been created on top of a modular node based architecture, to support the addition and removal of different sensor streams online.
 
-OpenPTrack is led by [UCLA REMAP](http://remap.ucla.edu/) and [Open Perception](http://www.openperception.org/). Key collaborators include the [University of Padova](http://robotics.dei.unipd.it) and [Electroland](http://www.electroland.net/). Code is available under a BSD license. Portions of the work are supported by the National Science Foundation (IIS-1323767).
+OpenPTrack is led by [UCLA REMAP](http://remap.ucla.edu/) and [Open Perception](http://www.openperception.org/). Key collaborators include the [University of Padova](http://robotics.dei.unipd.it), [Electroland] (http://www.electroland.net/), and [Indiana University Bloomington](http://http://www.iub.edu/). Code is available under a BSD license. Portions of the work are supported by the National Science Foundation (IIS-1323767).
 
 # Guides
 
