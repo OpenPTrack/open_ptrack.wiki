@@ -47,7 +47,7 @@ Multi-sensor calibration is performed by running a calibration node in the maste
 
 Additionally, a launch file with the name `detection_node_<sensor_id>.launch` is created for every sensor in the `detection/launch` folder of the PCs. 
 
-A `camera_network.yaml` file for a network composed of two PCs with two sensors each:
+Below is a `camera_network.yaml` file for a network composed of two PCs with two sensors each.
 
 ```
 # Camera network parameters
