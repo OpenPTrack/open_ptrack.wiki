@@ -31,7 +31,7 @@ For example:
     export ROS_IP=192.168.202.2
     export ROS_PC_NAME=PC1
 
-Note that the PC name to be assigned can be whatever the user wants, not necessarily related to the real name of the PC. To set them definitively, they can be added directly to the end of the `.bashrc` file in the home folder by typing:
+Note that the PC names to be assigned can be whatever the user wants, not necessarily related to the real name of the PCs. To set them definitively, they can be added directly to the end of the `.bashrc` file in the home folder by typing:
 
     echo "export ROS_MASTER_URI=http://<MASTER_IP>:11311/" >> ~/.bashrc
     echo "export ROS_IP=<MACHINE_IP>" >> ~/.bashrc
@@ -75,9 +75,9 @@ network:
 
 **N.B.:** Pay particular attention to the leading spaces!
 
-A PC is added to the network with the parameter `pc: "<ROS_PC_NAME>"` preceded by a minus that indicates that it belongs to a list (see yaml documentation above). In this case, `<ROS_PC_NAME>` must match the name given to the PC in Section 1.
+A PC is added to the network with the parameter `pc: "<ROS_PC_NAME>"` preceded by a minus that indicates that it belongs to a list (see yaml documentation above). In this case, `<ROS_PC_NAME>` must match the name given to the PC in Step 1.
 Then, for each PC, the list of the connected sensors is added with the parameter sensors.
-For each sensor you can define two to four parameters:
+For each sensor, two to four parameters can be defined:
 * `type`: (mandatory) defines the type of the sensor and must be `kinect1` for Kinects 1st version, `sr4500` for Swiss Rangers SR4500 and `stereo_pg` for custom stereo pairs composed of PointGrey cameras 
 * `id`: (mandatory) is the unique name to identify the sensor in the network
 * `serial`: (optional, for Kinects only) defines the serial number of the Kinect to make them distinguishable in the same PC
