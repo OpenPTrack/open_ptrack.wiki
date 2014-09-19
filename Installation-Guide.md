@@ -16,7 +16,7 @@ The following steps will install both [ROS](http://ros.org) ([Hydro](http://wiki
     sudo dpkg --remove --force-remove-reinstreq libopenni-sensor-pointclouds0
     sudo apt-get install -f -y --force-yes
 
-and then finish the installation with
+And then to finish the installation:
 
     sudo apt-get install ros-indigo-openni-launch -y --force-yes
 
