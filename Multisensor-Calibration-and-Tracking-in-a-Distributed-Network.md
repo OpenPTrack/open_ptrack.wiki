@@ -43,17 +43,7 @@ It is also important to ensure time synchronization between hosts. See instructi
 
 Multi-sensor calibration is performed by running a calibration node in the master PC and a sensor driver in every PC attached to a sensor (one driver node for every sensor). The network must be configured in the `opt_calibration/conf/camera_network.yaml` file. 
 
-Then, to create launch files needed for calibration, run the following on the master PC:
-
-    roslaunch opt_calibration calibration_initializer.launch
-
-And run the following on every PC (including the master):
-
-    roslaunch opt_calibration listener.launch
-
-**N.B.:** The launcher in the master PC must be run first. Otherwise, the listeners will raise an error.
-
-Additionally, a launch file with the name `detection_node_<sensor_id>.launch` is created for every sensor in the `detection/launch` folder of the PCs. 
+First, let's make that file. 
 
 Below is a `camera_network.yaml` file for a network composed of two PCs with two sensors each.
 
@@ -104,6 +94,22 @@ checkerboard:
 ```
 
 These parameters define the number of chess intersections in rows and cols and the width and height of every square.
+
+Now that we have made our own custom camera_network.yaml, we need to distribute the files to all the nodes, so we can calibrate the network. 
+
+To create launch files needed for calibration, run the following on the master PC:
+
+    roslaunch opt_calibration calibration_initializer.launch
+
+And run the following on every PC (including the master):
+
+    roslaunch opt_calibration listener.launch
+
+**N.B.:** The launcher in the master PC must be run first. Otherwise, the listeners will raise an error.
+
+Additionally, a launch file with the name `detection_node_<sensor_id>.launch` is created for every sensor in the `detection/launch` folder of the PCs. 
+
+OK ! we are ready to calibrate. 
 
 ## 3. Perform multi-sensor calibration
 
