@@ -71,7 +71,7 @@ network:
         serial_right: "13310959"
 ```
 
-**N.B.:** Pay particular attention to the leading spaces!
+**N.B.:** Pay particular attention to the leading spaces! Do not use Tabs. 
 
 A PC is added to the network with the parameter `pc: "<ROS_PC_NAME>"` preceded by a minus that indicates that it belongs to a list (see yaml documentation above). In this case, `<ROS_PC_NAME>` must match the name given to the PC in Step 1.
 Then, for each PC, the list of the connected sensors is added with the parameter sensors.
