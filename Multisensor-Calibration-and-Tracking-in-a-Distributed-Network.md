@@ -43,7 +43,7 @@ It is also important to ensure time synchronization between hosts. See instructi
 
 Multi-sensor calibration is performed by running a calibration node in the master PC and a sensor driver in every PC attached to a sensor (one driver node for every sensor). The network must be configured in the `opt_calibration/conf/camera_network.yaml` file. 
 
-First, let's make that file. 
+First, make that file. 
 
 Below is a `camera_network.yaml` file for a network composed of two PCs with two sensors each.
 
