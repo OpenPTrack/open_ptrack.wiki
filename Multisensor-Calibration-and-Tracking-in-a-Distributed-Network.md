@@ -95,7 +95,7 @@ checkerboard:
 
 These parameters define the number of chess intersections in rows and cols and the width and height of every square.
 
-Now that we have made our own custom camera_network.yaml, we need to distribute the files to all the nodes, so we can calibrate the network. 
+Now that a custom camera_network.yaml has been created, the files must be distributed to all the nodes, so the network can be calibrated. 
 
 To create launch files needed for calibration, run the following on the master PC:
 
