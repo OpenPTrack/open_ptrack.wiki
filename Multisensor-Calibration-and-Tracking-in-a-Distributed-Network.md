@@ -124,23 +124,22 @@ Then, for every sensor, run (on the PC attached to that sensor):
     roslaunch opt_calibration sensor_<sensor_id>.launch
 
 When two cameras see the checkerboard, the transformation between the two is estimated. Every sensor is then extrinsically calibrated with respect to another sensor, composing a tree of transformations which describe the whole network.
-Every time a camera is calibrated with respect to another camera, a link appears between the two in Rviz and this kind of output is provided in the console: 
+Every time a camera is calibrated with respect to another camera, a link appears between the two in Rviz. An output is provided in the console, such as: 
 
     /<sensor_id> added to the tree.
 
-When all cameras are calibrated, the following output appears:
+When all cameras are calibrated, another output appears:
 
     All cameras added to the tree. Now calibrate the global reference frame and save!
 
-At this point, the user is requested to put the checkerboard on the ground in the position and orientation which define the global reference frame to be used for people tracking and so that one of the sensors can see the checkerboard. Then, all calibration data can be saved by running:
+At this point, it is requested that the user put the checkerboard on the ground in the position and orientation which define the global reference frame to be used for people tracking, so that one of the sensors can see the checkerboard. Then, all calibration data can be saved by running:
 
     rostopic pub /opt_calibration/action std_msgs/String "save" -1
 
-The origin of the global (`/world`) reference frame is set at the top-left square intersection as illustrated in the figure below. The `/world` reference frame saved for tracking will have the x-axis pointing towards down and the y-axis pointing towards right. Note that the top of the checkerboard can be univocally determined only if the checkerboard has an odd number of intersections in one direction (e.g. rows) and even in the other direction (e.g. cols).
-You can check where the origin is placed in Rviz when calibrating the network.
+The origin of the global (`/world`) reference frame is set at the top-left square intersection, as illustrated in the figure below. The `/world` reference frame saved for tracking will have the x-axis pointing towards down and the y-axis pointing towards right. Note that the top of the checkerboard can be univocally determined only if the checkerboard has an odd number of intersections in one direction (e.g., rows) and an even number in the other direction (e.g. cols). The placement of the origin can be checked in Rviz when calibrating the network.
 
 All extrinsic calibration data are saved to the `opt_calibration_results.launch` file in the `opt_calibration/launch` folder. 
-Moreover, a text file with all camera poses `camera_poses.txt` and a launch file with name `detection_node_<sensor_id>.launch` is created for every sensor in the `detection/launch` folder of the Master PC. These detection_node files can be directly used to perform distributed people detection after they have been moved to the `detection/launch` folder of the computer attached to the sensor with `<sensor_id>` name. 
+Moreover, a text file with all camera poses (`camera_poses.txt`) and a launch file (`detection_node_<sensor_id>.launch`) for every sensor are created in the `detection/launch` folder of the master PC. These detection_node files can be directly used to perform distributed people detection after they have been moved to the `detection/launch` folder of the computer attached to the sensor with `<sensor_id>` name. 
 
 ### 3.1 Perform a new calibration maintaining the previously estimated floor
 
