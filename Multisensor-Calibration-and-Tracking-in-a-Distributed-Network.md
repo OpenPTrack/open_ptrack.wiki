@@ -109,7 +109,7 @@ And run the following on every PC (including the master):
 
 Additionally, a launch file with the name `detection_node_<sensor_id>.launch` is created for every sensor in the `detection/launch` folder of the PCs. 
 
-OK ! we are ready to calibrate. 
+OK! We are ready to calibrate. 
 
 ## 3. Perform multi-sensor calibration
 
