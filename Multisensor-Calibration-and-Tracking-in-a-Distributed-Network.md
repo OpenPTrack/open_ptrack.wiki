@@ -109,21 +109,19 @@ And run the following on every PC (including the master):
 
 Additionally, a launch file with the name `detection_node_<sensor_id>.launch` is created for every sensor in the `detection/launch` folder of the PCs. 
 
-OK! We are ready to calibrate. 
+**We are ready to calibrate!**
 
 ## 3. Perform multi-sensor calibration
 
 The calibration initialization described above creates a main launch file for calibration (`opt_calibration_master.launch`) to be run on the master PC and a launch file for every sensor (`sensor_<sensor_id>.launch`) which launches the driver for the sensor with `id: "<sensor_id>"`.
 
-To perform the multi-sensor calibration, run
+To perform the multi-sensor calibration, on the master PC, run:
 
     roslaunch opt_calibration opt_calibration_master.launch
 
-on the master PC. Then, for every sensor run
+Then, for every sensor (on the PC attached to that sensor), run:
 
     roslaunch opt_calibration sensor_<sensor_id>.launch
-
-on the PC attached to that sensor.
 
 When two cameras see the checkerboard, the transformation between the two is estimated. Every sensor is then extrinsically calibrated with respect to another sensor, composing a tree of transformations which describe the whole network.
 Every time a camera is calibrated with respect to another camera, a link appears between the two in Rviz and this kind of output is provided in the console: 
