@@ -176,15 +176,15 @@ And on every PC (including the master), run:
 
 First, ctl-c to quit all 'roslaunch opt_calibration sensor_[name].launch' per node. 
 
-**N.B.:** Repeated sensor starts can hang in memory. It is occasionally necessary to [restart all processes](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#quit-a-process) or simply reboot host.)
+**N.B.:** Repeated sensor starts can hang in memory. It is occasionally necessary to [restart all processes](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#quit-a-process) or simply reboot host.
 
 Once multi-sensor calibration has been performed, multi-sensor people tracking can be launched by simply running a detection node for every sensor and a tracking node in the master PC.
 
-In particular, in the master PC, this should be run:
+In particular, in the master PC, run:
 
     roslaunch tracking tracking_node.launch
 
-which publishes calibration data, performs tracking and opens Rviz to see tracking results.
+The above publishes calibration data, performs tracking and opens Rviz in order to track results. 
 
 While, in every PC attached to a sensor, the launch file `detection_node_<sensor_id>.launch` saved before should be run as follows:
 
