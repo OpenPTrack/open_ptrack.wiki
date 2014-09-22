@@ -174,7 +174,7 @@ And on every PC (including the master), run:
 
 ## 5. Perform multi-sensor people tracking
 
-ctl-c to quit all 'roslaunch opt_calibration sensor_[name].launch' per-node. 
+First, ctl-c to quit all 'roslaunch opt_calibration sensor_[name].launch' per-node. 
 
 (Note repeated sensor starts can hang in memory - it's occasionally necessary to [restart all processes](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#quit-a-process) or simply reboot host.)
 
