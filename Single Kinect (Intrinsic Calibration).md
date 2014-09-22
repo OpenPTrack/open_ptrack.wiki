@@ -18,7 +18,7 @@ For a step-by-step tutorial on performing intrinsic calibration, please refer to
 **N.B.:** In order to avoid singularities in the automatic estimation of checkerboard orientation, use a checkerboard with an **even number** of squares in one direction and an **odd number** of squares in the other direction. 
 The more and bigger the squares are, the better will be the calibration.
 
-### Move calibration file into OpenPTrack folder
+### Move calibration files to the OpenPTrack folder
 
 After a successful calibration, if the Kinect has a serial number, run
 
