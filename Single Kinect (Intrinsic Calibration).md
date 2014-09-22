@@ -24,7 +24,7 @@ After a successful calibration, if the Kinect has a serial number, run
 
     roslaunch opt_calibration save_camera_info.launch with_serial:="true" serial:=<serial>
 
-to move the calibration file to the OpenPtrack folder `opt_calibration/camera_info/rgb_<serial>.yaml`.
+to move the calibration file to `opt_calibration/camera_info/rgb_<serial>.yaml`.
 
 If it is not the case, i.e. the driver is not able to get the serial number, run
 
