@@ -115,11 +115,11 @@ Additionally, a launch file with the name `detection_node_<sensor_id>.launch` is
 
 The calibration initialization described above creates a main launch file for calibration (`opt_calibration_master.launch`) to be run on the master PC and a launch file for every sensor (`sensor_<sensor_id>.launch`) which launches the driver for the sensor with `id: "<sensor_id>"`.
 
-To perform the multi-sensor calibration, on the master PC, run:
+To perform the multi-sensor calibration, run (on the master PC):
 
     roslaunch opt_calibration opt_calibration_master.launch
 
-Then, for every sensor (on the PC attached to that sensor), run:
+Then, for every sensor, run (on the PC attached to that sensor):
 
     roslaunch opt_calibration sensor_<sensor_id>.launch
 
