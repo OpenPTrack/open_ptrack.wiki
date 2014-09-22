@@ -153,9 +153,9 @@ Instead, on the master PC, run:
 
 Here `lock_world_frame:=true` informs the calibration procedure to read the previously-estimated camera poses, while `fixed_sensor_id:=<sensor_id>` defines the sensor that has not been moved since the previous calibration.
 
-**N.B.**: At least one sensor, `fixed_sensor_id`, must be kept fixed. All the others can be moved or removed, and new sensors can be added.
+**N.B.:** At least one sensor, `fixed_sensor_id`, must be kept fixed. All the others can be moved or removed, and new sensors can be added.
 
-**N.B. 2**: The calibration is completely re-done. Only the transformation `world`-`fixed_sensor_id` is maintained.
+**N.B. 2:** The calibration is completely re-done. Only the transformation `world`-`fixed_sensor_id` is maintained.
 
 ## 4. Create files for multi-sensor people tracking
 
@@ -174,9 +174,9 @@ And on every PC (including the master), run:
 
 ## 5. Perform multi-sensor people tracking
 
-First, ctl-c to quit all 'roslaunch opt_calibration sensor_[name].launch' per-node. 
+First, ctl-c to quit all 'roslaunch opt_calibration sensor_[name].launch' per node. 
 
-(Note repeated sensor starts can hang in memory - it's occasionally necessary to [restart all processes](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#quit-a-process) or simply reboot host.)
+**N.B.:** Repeated sensor starts can hang in memory. It is occasionally necessary to [restart all processes](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#quit-a-process) or simply reboot host.)
 
 Once multi-sensor calibration has been performed, multi-sensor people tracking can be launched by simply running a detection node for every sensor and a tracking node in the master PC.
 
