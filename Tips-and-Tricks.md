@@ -11,13 +11,13 @@ To update to the latest version without losing the `camera_network.yaml`:
     catkin_make --pkg opt_msgs
     catkin_make --force-cmake
 
-OK! now you've got the latest code. 
+**Now you've got the latest code!**
 
-(and yes, that's two --pkg opt_msgs commands - sometimes it takes twice for all interdependent submodules to compile completely)
+**N.B.:** Two `--pkg opt_msgs` commands are included above, as sometimes it must be performed twice for all interdependent submodules to compile completely.
 
 ### Quit a Process
 
-ROS has a lot of layers. Simply hitting 'ctrl-c' in a sensor window often will not entirely stop a detection node. Rather than rebooting to ensure a clean start, one can often simply:
+ROS has many layers. Simply hitting `ctrl-c` in a sensor window will often not entirely stop a detection node. Rather than rebooting to ensure a clean start, one can simply:
 
     pkill -f ros; pkill -f nodelet; pkill -f XnSensor  
 
@@ -134,4 +134,3 @@ peers should say something like :
     *opt-node-4.loca 164.67.62.199	2 u	2   64   37	0.078   -1.867   1.670
 
 ok ! phew ! now your nodes are sync'd ! It was worth the effort, as the better sync'd, the better tracking is. 
-
