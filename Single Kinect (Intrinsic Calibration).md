@@ -1,7 +1,7 @@
 Intrinsic camera calibration can be performed with [ROS](http://ros.org) package [camera_calibration](
 http://wiki.ros.org/camera_calibration). It requires moving a rigid checkerboard pattern in front of the camera, as suggested by the GUI, until calibration is complete. The checkerboard must be moved and inclined in all directions until all GUI bars become green. Then, intrinsic parameters are computed by pressing the **Calibrate** button. And by pressing **Commit**, all parameters are saved to the `~/.ros/camera_info/` directory in the `rgb_<serial>.yaml` file, where `<serial>` is the serial number of the camera. This file is loaded whenever the OpenNI camera driver is launched from the computer attached to that camera, in order to use the estimated intrinsic parameters.
 
-**N.B.:** For some Kinects, the driver **cannot read the serial number**. Therefore, the file created during the calibration is `rgb_00000000000000.yaml`.
+**N.B.:** For some Kinects, the driver cannot read the serial number. Therefore, the file created during the calibration is `rgb_00000000000000.yaml`.
 
 ### Example of usage
 
@@ -13,7 +13,7 @@ For the above, 6x5 is the number of interior vertex points of the checkerboard (
 
 For a step-by-step tutorial on performing intrinsic calibration, please refer to this [page](http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration).
 
-**N.B.:** In order to avoid singularities in the automatic estimation of checkerboard orientation, use a checkerboard with an **even number** of squares in one direction and an **odd number** of squares in the other direction. The more numerous and bigger the squares, the better the calibration.
+**N.B.:** In order to avoid singularities in the automatic estimation of checkerboard orientation, use a checkerboard with an even number of squares in one direction and an odd number of squares in the other direction. The more numerous and bigger the squares, the better the calibration.
 
 ### Move calibration files to the OpenPTrack folder
 
@@ -27,4 +27,4 @@ If unsuccessful, i.e., the driver does not acquire the serial number, run:
 
 This way, the calibration file will be renamed as `rgb_<camera_id>.yaml` and moved to `opt_calibration/camera_info/`.
 
-**N.B.:** `<camera_id>` **must** be the id of the sensor as reported in `camera_network.yaml`.
+**N.B.:** `<camera_id>` must be the ID of the sensor as reported in `camera_network.yaml`.
