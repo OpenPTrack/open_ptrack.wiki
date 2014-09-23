@@ -11,7 +11,7 @@ To update to the latest version without losing the `camera_network.yaml`:
     catkin_make --pkg opt_msgs
     catkin_make --force-cmake
 
-ok! now you've got the latest code. 
+OK! now you've got the latest code. 
 
 (and yes, that's two --pkg opt_msgs commands - sometimes it takes twice for all interdependent submodules to compile completely)
 
