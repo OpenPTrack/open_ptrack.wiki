@@ -155,7 +155,7 @@ Here `lock_world_frame:=true` informs the calibration procedure to read the prev
 
 **N.B.:** At least one sensor, `fixed_sensor_id`, must be kept fixed. All the others can be moved or removed, and new sensors can be added.
 
-**N.B. 2:** The calibration is completely re-done. Only the transformation `world`-`fixed_sensor_id` is maintained.
+**N.B. 2:** The calibration is completely redone. Only the transformation `world`-`fixed_sensor_id` is maintained.
 
 ## 4. Create files for multi-sensor people tracking
 
