@@ -1,6 +1,6 @@
 ### Update to Latest Version
 
-to update to latest version without loosing your camera_network.yaml:
+To update to the latest version without losing the `camera_network.yaml`:
 
     cd ~/open_ptrack
     git stash save
@@ -11,7 +11,7 @@ to update to latest version without loosing your camera_network.yaml:
     catkin_make --pkg opt_msgs
     catkin_make --force-cmake
 
-ok ! now you've got the latest code. 
+ok! now you've got the latest code. 
 
 (and yes, that's two --pkg opt_msgs commands - sometimes it takes twice for all interdependent submodules to compile completely)
 
