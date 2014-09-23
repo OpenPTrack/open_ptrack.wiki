@@ -17,25 +17,25 @@ To update to the latest version without losing the `camera_network.yaml`:
 
 ### Quit a Process
 
-ROS has many layers. Simply hitting `ctrl-c` in a sensor window will often not entirely stop a detection node. Rather than rebooting to ensure a clean start, one can simply:
+ROS has many layers. Simply hitting `ctrl-c` in a sensor window will often not entirely stop a detection node. Rather than rebooting to ensure a clean start, one may simply:
 
     pkill -f ros; pkill -f nodelet; pkill -f XnSensor  
 
 ### ROS Tricks
 
-fps of a given topic:
+**fps** of a given topic:
 
     rostopic hz /Kinect1/rgb/image_rect_color
 
-view tracking broadcast / json data:
+**view** tracking broadcast / json data:
 
     roslaunch opt_utils udp_listener.launch
 
-inspect each sensor’s detection:
+**inspect** each sensor’s detection:
 
     rostopic hz /<camera_name>/ground_based_people_detector_<camera_name>/detections
 
-note you can also subscribe to a 'detections' topic, then the rviz view is correlated with sensor by color. See 'Multi-Camera Detection Visualization'
+**N.B.:** It is also possible to subscribe to a `detection's` topic, and then the rviz view is correlated with sensors by color. See 'Multi-Camera Detection Visualization'
 
 ### Multi-Camera Detection Visualization
 
