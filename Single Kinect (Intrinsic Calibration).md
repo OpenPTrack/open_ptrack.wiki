@@ -5,20 +5,19 @@ http://wiki.ros.org/camera_calibration). It requires moving a rigid checkerboard
 
 ### Example of usage
 
-After launching the camera driver (e.g., `roslaunch detection openni.launch`), run in a separate terminal
+After launching the camera driver (e.g., `roslaunch detection openni.launch`), in a separate terminal, run:
 
     rosrun camera_calibration cameracalibrator.py --size 6x5 --square 0.080 image:=/camera/rgb/image_color camera:=/camera/rgb 
 
-where 6x5 is the number of interior vertex points of the checkerboard (N.B. not the number of squares!) in the two dimensions and 0.080 is the dimension of the squares in meters.
+For the above, 6x5 is the number of interior vertex points of the checkerboard (not the number of squares!) in the two dimensions, and 0.080 is the dimension of the squares in meters.
 
 For a step-by-step tutorial on performing intrinsic calibration, please refer to this [page](http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration).
 
-**N.B.:** In order to avoid singularities in the automatic estimation of checkerboard orientation, use a checkerboard with an **even number** of squares in one direction and an **odd number** of squares in the other direction. 
-The more and bigger the squares are, the better will be the calibration.
+**N.B.:** In order to avoid singularities in the automatic estimation of checkerboard orientation, use a checkerboard with an **even number** of squares in one direction and an **odd number** of squares in the other direction. The more numerous and bigger the squares, the better the calibration.
 
 ### Move calibration files to the OpenPTrack folder
 
-After a successful calibration, if the Kinect has a serial number, run
+After a successful calibration, if the Kinect has a serial number, run:
 
     roslaunch opt_calibration save_camera_info.launch with_serial:="true" serial:=<serial>
 
