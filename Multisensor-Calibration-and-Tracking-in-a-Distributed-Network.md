@@ -190,8 +190,8 @@ The above publishes calibration data, performs tracking, and opens Rviz in order
 
 After running the tracking node, Rviz is opened, people positions are plotted in the global reference frame (`/world`), and camera reference frames are shown. No people detection output is shown in order to avoid transmitting images over the network.
 
-**N.B.:** While running multi-sensor tracking based on multi-sensor extrinsic calibration, the `extrinsic_calibration` flag in 'tracking/conf/tracker_multisensor.yaml' must be set to true. If set to false, the camera reference frame is used as a global reference frame, and no extrinsic calibration information is used.
-All parameters used for tracking are in 'tracking/conf/tracker_multicamera.yaml'.
+**N.B.:** While running multi-sensor tracking based on multi-sensor extrinsic calibration, the `extrinsic_calibration` flag in `tracking/conf/tracker_multisensor.yaml` must be set to true. If set to false, the camera reference frame is used as a global reference frame, and no extrinsic calibration information is used.
+All parameters used for tracking are in `tracking/conf/tracker_multicamera.yaml`.
 
 **N.B. 2**: be sure that all PCs are synchronized in time. You can make them use internet to update clock information. An alternative option for synchronization will be implemented as a future work. 
 If your PCs are not synchronized in time, you will see an error like this in the tracking command line:
