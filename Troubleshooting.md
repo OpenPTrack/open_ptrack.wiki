@@ -21,11 +21,9 @@ It may help to see each sensor’s detection individually. To inspect each senso
 
 ### Significant `doubling` (two IDs for one person)
 
-This problem is increasingly rare, but can still occur. It can be caused, in part, by a non-perfect result of calibration and, in part, by the Kinect's non-perfect depth estimation. The error in depth estimation increases quadratically with the distance from the sensor (as for stereo cameras). Thus, doubling occurs when detections are far from at least one of the cameras.
+This problem is increasingly rare, but can still occur. It can be caused, in part, by a non-perfect result of calibration and, in part, by the Kinect's non-perfect depth estimation. The error in depth estimation increases quadratically with the distance from the sensor (as for stereo cameras). Thus, doubling occurs when detections are far from at least one of the cameras. There are two ways to fix this.
 
-There are two ways to fix this.
-
-First, one can simply clip the offending sensor. Not let it detect past the range of good detections. 
+First, one can simply clip the offending sensor and not let it detect past the range of good detections. 
 
 [edit]
 
