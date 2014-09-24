@@ -70,11 +70,9 @@ Once a machine is chosen to be the server, the other CPUs will listen for time s
     …. (skip ahead in file until you see ‘restrict’ - make sure following is only uncommented)
     broadcast 192.168.100.255
 
-If you just want other nodes to sync to this master, and master is not online - comment out the first external server.
+If you just want other nodes to sync to this master, and the master is not online, comment out the first external server. Please note that this assumes a 192.168.100.X network (if necessary, change the broadcast to match your network).
 
-note this assumes a 192.168.100.X network; if necessary, change broadcast to match your network.
-
-client: /etc/ntp.conf:
+**client: /etc/ntp.conf:**
 
 note there is a lot of other stuff - get rid of it, on the client. Some settings interfere w/ the ultimately very simple goal we have, of syncing the slave/client to a master on the LAN. 
 To that end, we simply replace /etc/ntp.conf file entirely with the following:
