@@ -8,7 +8,7 @@ The most significant parameter is `min_confidence_initialization` (for both trac
     detection/conf/ground_based_people_detector.yaml:ground_based_people_detection_min_confidence -1.75
     detection/conf/haar_disp_ada_detector.yaml:haar_disp_ada_min_confidence = 2.0
 
-**N.B.:** Each sensor may need it’s own thresholds based on the installation -- angle, lighting, interference from other kinects, etc. 
+**N.B.:** Each sensor may need it’s own thresholds based on the installation -- angle, lighting, interference from other Kinects, etc. 
 
 It may help to see each sensor’s detection individually. To inspect each sensor:
 
@@ -16,15 +16,12 @@ It may help to see each sensor’s detection individually. To inspect each senso
 
 ### Poor Calibration
 
-* be sure that your checkerboard is rigid, otherwise transformations between cameras are badly estimated.
-* be sure that your checkerboard has an even number of squares in one direction and an odd number of squares in the other direction. Otherwise, the checkerboard position can be flipped by the algorithm.
+* The checkerboard should be rigid, or transformations between cameras may be estimated incorrectly.
+* The checkerboard should have an even number of squares in one direction and an odd number of squares in the other direction, or the checkerboard position may be flipped by the algorithm.
 
-### significant 'doubling' (two ID's for one person)
+### Significant `doubling` (two IDs for one person)
 
-This is increasingly rare, but can still pop up sometimes. 
-The problem is due in part to a non perfect result of calibration and in part to the fact that depth estimation from Kinect is not perfect.
-The error in depth estimation increases quadratically with the distance from the sensor (as for stereo cameras).
-Thus doubling happens when detections are far from one at least one of the cameras.
+This problem is increasingly rare, but can still occur. It can be caused, in part, by a non-perfect result of calibration and, in part, by the Kinect's non-perfect depth estimation. The error in depth estimation increases quadratically with the distance from the sensor (as for stereo cameras). Thus, doubling occurs when detections are far from at least one of the cameras.
 
 There are two ways to fix this.
 
