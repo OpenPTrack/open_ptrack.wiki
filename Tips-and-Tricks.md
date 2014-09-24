@@ -93,16 +93,15 @@ There is a lot of other "stuff" on the client that has to be removed. Some setti
 
 The client `ntp.conf` needs to be added to all other non-master nodes. 
 
-OK ! you're configured. how to be certain you're synchronized ? 
+**OK, configuration is complete.** But to confirm you're synchronized (after configuration): 
 
-after config is done, as ntp reconciliation is gradual, you’ll want to make sure it’s immediate 
-(however likely not necessary, this is what the ‘iburst’ setting is above, accelerates convergence to 5-10 seconds). but as we're extremely impatient...
+NTP reconciliation is gradual, but the `iburst` setting above accelerates convergence to 5-10 seconds. Although not necessary, if impatient: 
 
     sudo service ntp stop
     sudo ntpd -gq
     sudo service ntp start
    
-and while not necessary, if you're feeling redundant, you can put the following in /etc/rc.local to start every time on system start (will add a few seconds to boot time) 
+And while also not necessary, to start every time on system start (which will add a few seconds to boot time), in `/etc/rc.local`, put:
 
     /etc/init.d/ntp stop
     until ping -nq -c3 8.8.8.8; do
@@ -111,11 +110,11 @@ and while not necessary, if you're feeling redundant, you can put the following 
     ntpd -gq
     /etc/init.d/ntp start )&
 
-Regardless, to confirm time sync, per host type:
+Regardless, to confirm time synchronization, per host type:
 
     ntpq --peers
 
-master should say something like:
+The master should display the following or similar:
 
      	remote       	refid  	st t when poll reach   delay   offset  jitter
     ==============================================================================
@@ -123,10 +122,10 @@ master should say something like:
      LOCAL(0)    	.LOCL.      	10 l 1164   64	0	0.000	0.000   0.000
      192.168.100.255 .BCST.      	16 u	-   64	0	0.000	0.000   0.000
 
-peers should say something like :
+Peers should display the following or similar:
 
     	remote       	refid  	st t when poll reach   delay   offset  jitter
     ==============================================================================
     *opt-node-4.loca 164.67.62.199	2 u	2   64   37	0.078   -1.867   1.670
 
-ok ! phew ! now your nodes are sync'd ! It was worth the effort, as the better sync'd, the better tracking is. 
+**Phew! Nodes are now synced.** It was worth the effort: The better the synchronization, the better the tracking. 
