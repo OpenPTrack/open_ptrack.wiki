@@ -57,8 +57,8 @@ https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_mult
 ### Time Synchronization
 
 OpenPTrack multi-camera integration requires time synchronization on every host CPU. 
-For the target platform (Ubuntu) we suggest using NTP in the following configuration. 
-Pick a machine to be your server, the other CPUs will listen to that for time synchronization. 
+For the target platform (Ubuntu), using NTP in the following configuration is recommended. 
+Once a machine is chosen to be the server, the other CPUs will listen to that machine for time synchronization. 
 
 server: /etc/ntp.conf:
 
