@@ -70,7 +70,7 @@ Once a machine is chosen to be the server, the other CPUs will listen for time s
     …. (skip ahead in file until you see ‘restrict’ - make sure following is only uncommented)
     broadcast 192.168.100.255
 
-If you just want other nodes to sync to this master, and the master is not online, comment out the first external server. Please note that this assumes a 192.168.100.X network (if necessary, change the broadcast to match your network).
+For other nodes to sync to this master, and if the master is not online, comment out the first external server. Please note that this assumes a 192.168.100.X network (if necessary, change the broadcast to match the network).
 
 **client: /etc/ntp.conf:**
 
