@@ -41,17 +41,17 @@ ROS has many layers. Simply hitting `ctrl-c` in a sensor window will often not e
 
 In order to make the debugging process easier for a multi-node system, visualizing the detections coming from every sensor is made possible with the ROS visualizer in the master node, as already done for tracking information. It is possible to visualize:
 
-1. markers showing the current detection positions from every camera
-2. detection trajectories for every camera
+1. markers showing the current detection positions from every camera;
+2. detection trajectories for every camera.
 
 **N.B.:** Detections coming from different cameras are shown with different colors.
 
 In more detail (see the below image as a reference):
 
-1. Press 'Add', then select 'MarkerArray' and press 'OK'. Then, select/write this in the 'Marker Topic' field: '/detector/markers_array'.
-If you want to inspect only the detections/markers coming from a specific camera, you can enlarge the 'Namespaces' menu and then select only the camera/cameras you are interested in.
-2. Press 'Add', then select 'PointCloud2' and press 'OK'. Then, select/write this in the 'Topic' field: '/detector/history'.
-Please note that the length of these trajectories depends on the 'detection_history_size' parameter in this file:
+1. Press `Add`, then select `MarkerArray` and press 'OK'. Then, select/write in the `Marker Topic` field: `/detector/markers_array`.
+To inspect only the detections/markers coming from a specific camera, enlarge the `Namespaces` menu and then select only the camera/cameras of interest.
+2. Press `Add`, then select `PointCloud2` and press `OK`. Then, select/write in the `Topic` field: `/detector/history`.
+**N.B.:** The length of these trajectories depends on the `detection_history_size` parameter in this file:
 https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Detection_debug.png)
