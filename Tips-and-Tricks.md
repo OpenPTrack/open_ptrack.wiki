@@ -35,12 +35,11 @@ ROS has many layers. Simply hitting `ctrl-c` in a sensor window will often not e
 
     rostopic hz /<camera_name>/ground_based_people_detector_<camera_name>/detections
 
-**N.B.:** It is also possible to subscribe to a `detection`'s topic, and then the rviz view is correlated with a sensor by color. See **Multi-Camera Detection Visualization**.
+**N.B.:** It is also possible to subscribe to a `detections` topic, and then the rviz view is correlated with a sensor by color. See **Multi-Camera Detection Visualization**.
 
 ### Multi-Camera Detection Visualization
 
-in order to make the debugging process easier for multi-node system, you can visualize the detections coming from every sensor with the ROS visualizer in the master node, as you already do for tracking information.
-You can visualize two things:
+In order to make the debugging process easier for a multi-node system, visualizing the detections coming from every sensor is made possible with the ROS visualizer in the master node, as already done for tracking information. You can visualize two things:
 
 1. markers showing the current detection positions from every camera
 2. detection trajectories for every camera
