@@ -35,7 +35,7 @@ ROS has many layers. Simply hitting `ctrl-c` in a sensor window will often not e
 
     rostopic hz /<camera_name>/ground_based_people_detector_<camera_name>/detections
 
-**N.B.:** It is also possible to subscribe to a `detection's` topic, and then the rviz view is correlated with sensors by color. See 'Multi-Camera Detection Visualization'
+**N.B.:** It is also possible to subscribe to a `detection`'s topic, and then the rviz view is correlated with a sensor by color. See **Multi-Camera Detection Visualization**.
 
 ### Multi-Camera Detection Visualization
 
