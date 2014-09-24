@@ -93,7 +93,7 @@ There is a lot of other "stuff" on the client that has to be removed. Some setti
 
 The client `ntp.conf` needs to be added to all other non-master nodes. 
 
-**OK, configuration is complete.** But to confirm you're synchronized (after configuration): 
+**OK, configuration is complete.** But to confirm synchronization (after configuration): 
 
 NTP reconciliation is gradual, but the `iburst` setting above accelerates convergence to 5-10 seconds. Although not necessary, if impatient: 
 
