@@ -51,7 +51,7 @@ In more detail (see the below image as a reference):
 1. Press `Add`, then select `MarkerArray` and press 'OK'. Then, select/write in the `Marker Topic` field: `/detector/markers_array`.
 To inspect only the detections/markers coming from a specific camera, enlarge the `Namespaces` menu and then select only the camera/cameras of interest.
 2. Press `Add`, then select `PointCloud2` and press `OK`. Then, select/write in the `Topic` field: `/detector/history`.
-**N.B.:** The length of these trajectories depends on the `detection_history_size` parameter in this file:
+The length of these trajectories depends on the `detection_history_size` parameter in the following file:
 https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Detection_debug.png)
