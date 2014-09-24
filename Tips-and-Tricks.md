@@ -39,11 +39,12 @@ ROS has many layers. Simply hitting `ctrl-c` in a sensor window will often not e
 
 ### Multi-Camera Detection Visualization
 
-In order to make the debugging process easier for a multi-node system, visualizing the detections coming from every sensor is made possible with the ROS visualizer in the master node, as already done for tracking information. You can visualize two things:
+In order to make the debugging process easier for a multi-node system, visualizing the detections coming from every sensor is made possible with the ROS visualizer in the master node, as already done for tracking information. It is possible to visualize:
 
 1. markers showing the current detection positions from every camera
 2. detection trajectories for every camera
-Note that detections coming from different cameras are shown with different colors.
+
+**N.B.:** Detections coming from different cameras are shown with different colors.
 
 In more detail (see the below image as a reference):
 
