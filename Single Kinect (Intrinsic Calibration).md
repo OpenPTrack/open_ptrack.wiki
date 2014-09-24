@@ -3,7 +3,7 @@ http://wiki.ros.org/camera_calibration). It requires moving a rigid checkerboard
 
 **N.B.:** For some Kinects, the driver cannot read the serial number. Therefore, the file created during the calibration is `rgb_00000000000000.yaml`.
 
-### Example of usage
+### Example of usage:
 
 After launching the camera driver (e.g., `roslaunch detection openni.launch`), in a separate terminal, run:
 
@@ -15,7 +15,7 @@ For a step-by-step tutorial on performing intrinsic calibration, please refer to
 
 **N.B.:** In order to avoid singularities in the automatic estimation of checkerboard orientation, use a checkerboard with an even number of squares in one direction and an odd number of squares in the other direction. The more numerous and bigger the squares, the better the calibration.
 
-### Move calibration files to the OpenPTrack folder
+### Move calibration files to the OpenPTrack folder.
 
 After a successful calibration (if the Kinect has a serial number), to move the calibration file to `opt_calibration/camera_info/rgb_<serial>.yaml`, run:
 
