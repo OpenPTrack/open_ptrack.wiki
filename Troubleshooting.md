@@ -10,11 +10,11 @@ The most significant parameter is `min_confidence_initialization` (for both trac
 
 **N.B.:** Each sensor may need it’s own thresholds based on the installation -- angle, lighting, interference from other kinects, etc. 
 
-it can help to see each sensor’s detection individually - inspect each sensor with
+It may help to see each sensor’s detection individually. To inspect each sensor:
 
     rostopic hz /<camera_name>/ground_based_people_detector_<camera_name>/detections
 
-### poor calibration
+### Poor Calibration
 
 * be sure that your checkerboard is rigid, otherwise transformations between cameras are badly estimated.
 * be sure that your checkerboard has an even number of squares in one direction and an odd number of squares in the other direction. Otherwise, the checkerboard position can be flipped by the algorithm.
