@@ -1,4 +1,4 @@
-### Update to Latest Version
+### Updating to Latest Version
 
 To update to the latest version without losing the `camera_network.yaml`:
 
@@ -15,7 +15,7 @@ To update to the latest version without losing the `camera_network.yaml`:
 
 **N.B.:** Two `--pkg opt_msgs` commands are included above, as sometimes it must be performed twice for all interdependent submodules to compile completely.
 
-### Quit a Process
+### Quitting a Process
 
 ROS has many layers. Simply hitting `ctrl-c` in a sensor window will often not entirely stop a detection node. Rather than rebooting to ensure a clean start, one may simply:
 
