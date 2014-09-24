@@ -60,7 +60,7 @@ OpenPTrack multi-camera integration requires time synchronization on every host 
 For the target platform (Ubuntu), using NTP in the following configuration is recommended. 
 Once a machine is chosen to be the server, the other CPUs will listen for time synchronization. 
 
-**server: /etc/ntp.conf**:
+**server: /etc/ntp.conf:**
 
     server 0.north-america.pool.ntp.org iburst
     server 127.127.1.0
@@ -74,8 +74,7 @@ If you just want other nodes to sync to this master, and the master is not onlin
 
 **client: /etc/ntp.conf:**
 
-note there is a lot of other stuff - get rid of it, on the client. Some settings interfere w/ the ultimately very simple goal we have, of syncing the slave/client to a master on the LAN. 
-To that end, we simply replace /etc/ntp.conf file entirely with the following:
+There is a lot of other "stuff" on the client that has to be removed. Some settings interfere with the ultimately simple goal of syncing the slave/client to a master on the LAN. To that end, replace the `/etc/ntp.conf` file entirely with the following:
 
     # /etc/ntp.conf, configuration for ntpd; see ntp.conf(5) for help
     driftfile /var/lib/ntp/ntp.drift
@@ -90,9 +89,9 @@ To that end, we simply replace /etc/ntp.conf file entirely with the following:
     disable auth
     broadcastclient
 
-make sure to change 192.168.100.101 to the IP of your chosen master / LAN time server. 
+192.168.100.101 must be changed to the IP of the chosen master / LAN time server. 
 
-add this client ntp.conf to all other non-master nodes. 
+The client `ntp.conf` needs to be added to all other non-master nodes. 
 
 OK ! you're configured. how to be certain you're synchronized ? 
 
