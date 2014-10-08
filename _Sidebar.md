@@ -1,15 +1,15 @@
 ### [About OpenPTrack](http://github.com/OpenPTrack/open_ptrack/wiki)
 
 ### How to Use
-
-1. [Installation](http://github.com/OpenPTrack/open_ptrack/wiki/Installation-Guide)
-2. [Configuration](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network#1-connect-every-pc-to-the-network-and-configure-them)
-3. Calibration
+1. [Overview](http://github.com/OpenPTrack/open_ptrack/wiki/Overview)
+2. [Installation](http://github.com/OpenPTrack/open_ptrack/wiki/Installation-Guide)
+3. [Configuration](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network#1-connect-every-pc-to-the-network-and-configure-them)
+4. Calibration
     * [Single Kinect](http://github.com/OpenPTrack/open_ptrack/wiki/Single-Kinect-(Intrinsic-Calibration))
     * [Multiple Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network)
     * [Stereo Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Stereo-Camera)
-4. [Tracking](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network#5-perform-multi-sensor-people-tracking)
-5. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
+5. [Tracking](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network#5-perform-multi-sensor-people-tracking)
+6. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
 
 ### [Quickstart](http://github.com/OpenPTrack/open_ptrack/wiki/Quickstart)
 
