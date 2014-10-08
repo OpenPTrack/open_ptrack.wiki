@@ -1,7 +1,11 @@
-Intrinsic camera calibration can be performed with [ROS](http://ros.org) package [camera_calibration](
-http://wiki.ros.org/camera_calibration). It requires moving a rigid checkerboard pattern in front of the camera, as suggested by the GUI, until calibration is complete. The checkerboard must be moved and inclined in all directions until all GUI bars become green. Then, intrinsic parameters are computed by pressing the **Calibrate** button. And by pressing **Commit**, all parameters are saved to the `~/.ros/camera_info/` directory in the `rgb_<serial>.yaml` file, where `<serial>` is the serial number of the camera. This file is loaded whenever the OpenNI camera driver is launched from the computer attached to that camera, in order to use the estimated intrinsic parameters.
+Intrinsic camera calibration of a single Kinect can be performed with [ROS](http://ros.org) package [camera_calibration](
+http://wiki.ros.org/camera_calibration).
+
+Calibration requires moving a rigid checkerboard pattern in front of the camera, as suggested by the GUI, until calibration is complete. The checkerboard must be moved and inclined in all directions until all GUI bars become green. Then, intrinsic parameters are computed by pressing the **Calibrate** button. And by pressing **Commit**, all parameters are saved to the `~/.ros/camera_info/` directory in the `rgb_<serial>.yaml` file, where `<serial>` is the serial number of the camera. This file is loaded whenever the OpenNI camera driver is launched from the computer attached to that camera, in order to use the estimated intrinsic parameters.
 
 **N.B.:** For some Kinects, the driver cannot read the serial number. Therefore, the file created during the calibration is `rgb_00000000000000.yaml`.
+
+**N.B.:** Intrinsic Calibration is not yet possible with the Mesa Imager. 
 
 ### Example of usage:
 
