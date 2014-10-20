@@ -12,7 +12,7 @@ To update to the latest version:
 
 **N.B.:** Two `--pkg opt_msgs` commands are included above, as sometimes it must be performed twice for all interdependent submodules to compile completely.
 
-**N.B.:** to do so without losing the `camera_network.yaml`: From ~/open_ptrack - if you want to retain local yaml settings (like camera_network.yaml, or any other sensor config yaml - one can:
+**N.B.:** to update without losing the `camera_network.yaml` or other local config changes: From ~/open_ptrack, one can:
 
     git stash save
     git pull
