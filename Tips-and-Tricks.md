@@ -1,11 +1,8 @@
 ### Updating to Latest Version
 
-To update to the latest version without losing the `camera_network.yaml`:
+To update to the latest version:
 
     cd ~/open_ptrack
-    git stash save
-    git pull
-    git stash apply
     cd ~/workspace/ros/catkin
     catkin_make --pkg opt_msgs
     catkin_make --pkg opt_msgs
@@ -14,6 +11,14 @@ To update to the latest version without losing the `camera_network.yaml`:
 **Now you've got the latest code!**
 
 **N.B.:** Two `--pkg opt_msgs` commands are included above, as sometimes it must be performed twice for all interdependent submodules to compile completely.
+
+**N.B.:** to do so without losing the `camera_network.yaml`: From ~/open_ptrack - if you want to retain local yaml settings (like camera_network.yaml, or any other sensor config yaml - one can:
+
+    git stash save
+    git pull
+    git stash apply
+
+but take care to merge any conflicts manually, as you will want to ensure that any *new* parameters or settings in config files are retained from latest source, without over-writing your local parameters. 
 
 ### Quitting a Process
 
