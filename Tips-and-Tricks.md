@@ -23,6 +23,11 @@ ROS has many layers. Simply hitting `ctrl-c` in a sensor window will often not e
 
 ### ROS Tricks
 
+**record** a given kinect sensor:
+
+roslaunch opt_calibration sensor_<kinect_name>.launch
+rosbag record -b0 /tf <kinect_name>/depth_registered/image_raw <kinect_name>/depth_registered/camera_info <kinect_name>/rgb/image_raw <kinect_name>/rgb/camera_info <kinect_name>/depth_registered/disparity 
+
 **fps** of a given topic:
 
     rostopic hz /Kinect1/rgb/image_rect_color
