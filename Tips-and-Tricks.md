@@ -28,6 +28,10 @@ ROS has many layers. Simply hitting `ctrl-c` in a sensor window will often not e
 
 ### ROS Tricks
 
+**record** tracking and detection:
+
+    rosbag record -b0 /tf /detector/detections /tracker/tracks
+
 **record** a given kinect sensor:
 
     roslaunch opt_calibration sensor_<kinect_name>.launch
