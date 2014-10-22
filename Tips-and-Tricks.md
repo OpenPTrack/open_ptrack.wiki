@@ -95,6 +95,10 @@ OpenPTrack multi-camera integration requires time synchronization on every host 
 For the target platform (Ubuntu), using NTP in the following configuration is recommended. 
 Once a machine is chosen to be the server, the other CPUs will listen for time synchronization. 
 
+first, install NTP:
+
+    sudo apt-get install ntp
+
 **server: /etc/ntp.conf:**
 
     server 0.north-america.pool.ntp.org iburst
