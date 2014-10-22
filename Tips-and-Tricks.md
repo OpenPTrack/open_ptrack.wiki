@@ -99,6 +99,8 @@ first, install NTP:
 
     sudo apt-get install ntp
 
+then edit the client & server config files as follows:
+
 **server: /etc/ntp.conf:**
 
     server 0.north-america.pool.ntp.org iburst
