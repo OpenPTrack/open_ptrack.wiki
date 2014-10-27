@@ -41,6 +41,10 @@ ROS has many layers. Simply hitting `ctrl-c` in a sensor window will often not e
 
     rosbag record -b0 /tf <swissranger_name>/confidence/image_raw <swissranger_name>/camera_info <swissranger_name>/pointcloud2_raw
 
+**play back** a 'rosbag' recording:
+
+    rosbag play <filename>.bag
+
 **fps** of a given topic:
 
     rostopic hz /Kinect1/rgb/image_rect_color
