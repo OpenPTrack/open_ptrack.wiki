@@ -45,11 +45,11 @@ ROS has many layers. Simply hitting `ctrl-c` in a sensor window will often not e
 
     rosbag play <filename>.bag
 
-** view ** all topics being published:
+**view all topics** being published:
 
     rostopic list
 
-** view info ** of any rosbag:
+**view info** of any rosbag:
 
     rosbag info <bag_name> 
 
