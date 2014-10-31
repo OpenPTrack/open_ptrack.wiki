@@ -38,7 +38,7 @@ This way, the calibration file will be renamed as `rgb_<camera_id>.yaml` and mov
 
 After intrinsic calibration (above), with Microsoft Kinect for XBOX360 connnected, run:
 
-roslaunch tracking detection_and_tracking.launch
+    roslaunch tracking detection_and_tracking.launch
 
 You should see an RGB image with people detections surrounded by white rectangles and ROS visualizer showing a top view of people centroids.
 
