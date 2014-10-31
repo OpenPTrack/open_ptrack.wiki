@@ -1,5 +1,7 @@
 This guide explains how to calibrate a camera network composed of Microsoft Kinect sensors (XBOX version) and Mesa Swiss Rangers (type SR4500) and how to perform people tracking in a distributed configuration.
 
+For person tracking with just a single sensor, please see the sensor page ([single Kinect](https://github.com/OpenPTrack/open_ptrack/wiki/Single-Kinect-(Intrinsic-Calibration)#people-tracking-test-with-one-kinect-and-without-extrinsic-calibration), for example). 
+
 There are two existing models of the Kinect for XBOX (the model number can be read under the Kinect):
 
 * 1414: old firmware. Open source drivers can read its serial number.
