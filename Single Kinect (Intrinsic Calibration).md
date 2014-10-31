@@ -32,3 +32,13 @@ If unsuccessful, i.e., the driver does not acquire the serial number, run:
 This way, the calibration file will be renamed as `rgb_<camera_id>.yaml` and moved to `opt_calibration/camera_info/`.
 
 **N.B.:** `<camera_id>` must be the ID of the sensor as reported in `camera_network.yaml`.
+
+
+## People tracking test with one Kinect and without extrinsic calibration
+
+After intrinsic calibration (above), with Microsoft Kinect for XBOX360 connnected, run:
+
+roslaunch tracking detection_and_tracking.launch
+
+You should see an RGB image with people detections surrounded by white rectangles and ROS visualizer showing a top view of people centroids.
+
