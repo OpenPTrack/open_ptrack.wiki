@@ -2,7 +2,7 @@
 
 To update to the latest version:
 
-    cd ~/workspace/ros/catkin/src/open_ptrack ( or just ~/open_ptrack if you have it symlinked)
+    cd ~/open_ptrack (or ~/workspace/ros/catkin/src/open_ptrack if you do not have it symlinked)
     git pull
     cd ~/workspace/ros/catkin
     catkin_make --pkg opt_msgs
