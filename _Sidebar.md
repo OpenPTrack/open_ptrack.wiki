@@ -12,8 +12,6 @@
 5. [Tracking](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network#5-perform-multi-sensor-people-tracking)
 6. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
 
-### [Quickstart](http://github.com/OpenPTrack/open_ptrack/wiki/Quickstart)
-
 ### [Troubleshooting](http://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting)
 
 ### [Developers](http://github.com/OpenPTrack/open_ptrack/wiki/Developers)
