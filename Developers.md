@@ -18,7 +18,7 @@ see [docs/assets/node-ptrack.js](https://github.com/OpenPTrack/open_ptrack/blob/
 
 One can use a 'Script DAT' to receive data and populate a DAT, or likewise for CHOP. 
 
-For a drag-and-drop solution, use the touch component in [docs/assets/openPTrack.tox](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/openPTrack.tox)
+For an example of this in a drag-and-drop solution, use the touch component in [docs/assets/openPTrack.tox](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/openPTrack.tox)
 
 it will publish an X, Y that is the average of all tracks. Modify as desired. 
 
