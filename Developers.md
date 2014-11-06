@@ -6,7 +6,7 @@ When OpenPTrack is running, data is published via UDP, to the port and IP addres
 
 a single track data looks like this:
 
-"{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"\/world"},"tracks":[{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837}]}"
+   "{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"\/world"},"tracks":[{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837}]}"
 
 ## receiving UDP data in Python
 
