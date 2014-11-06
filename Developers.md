@@ -1,5 +1,3 @@
-This page is for developers looking to use the person tracks published by OpenPTrack in other applications. For development of 
-
 ## Publishing UDP data from OpenPTrack
 
 When OpenPTrack is running, data is published via UDP, to the port and IP address listed in the config file opt_utils/conf/json_udp.yaml
@@ -10,8 +8,20 @@ a single track data looks like this:
 
 ## receiving UDP data in Python
 
+see docs/assets/udp_example.py for a basic example of using python to receive and parse openptrack json 
+
 ## receiving UDP data in NodeJS
+
+see docs/assets/node-ptrack.js for a basic example of using nodejs to receive opt data in node-js. All track parsing is done in the client. 
 
 ## receiving UDP data in Touch Designer
 
+One can use a 'Script DAT' to receive data and populate a DAT, or likewise for CHOP. 
+
+For a drag-and-drop solution, use the touch component in docs/assets/openPTrack.tox
+
+it will publish an X, Y that is the average of all tracks. Modify as desired. 
+
 ## Contributing to OpenPTrack
+
+OpenPTrack is open source. If you find optimizations or have a feature you'd like to contribute, make a branch for your feature, and submit a pull request. 
