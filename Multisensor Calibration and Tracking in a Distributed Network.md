@@ -174,7 +174,35 @@ And on every PC (including the master), run:
 
     roslaunch opt_calibration listener.launch
 
-## 5. Perform multi-sensor people tracking.
+## 5. (Optional) Perform multi-sensor calibration refinement based on people detection
+
+After performing multi-sensor calibration with the checkerboard (step 3 of this guide), it is possible to perform a refinement of the calibration by exploiting the output of the detection nodes.
+
+This procedure requires one person to move in the whole area where tracking has to be performed.
+
+In particular, in every PC attached to a sensor, the launch file `detection_node_<sensor_id>.launch` saved previously should be run as follows:
+
+    roslaunch detection detection_node_<sensor_id>.launch
+
+then, in the master PC, run:
+
+    roslaunch opt_calibration opt_calibration_refinement.launch
+
+At this point, a person (**ONLY ONE!**) is requested to move in all the tracking area, performing different trajectories.
+When all the area has been covered (also more than once), run this to start the calibration refinement algorithm:
+
+    rostopic pub /opt_calibration/action std_msgs/String "save" -1
+
+The optimization will start and the refinement matrices will be saved in files  `registration_<sensor_id>.txt` in the `opt_calibration/conf` folder.
+
+In order to use this refinement at tracking time, be sure that the `calibration_refinement` flag in `tracking/conf` folder is set to `true`.
+You can also enable/disable this refinement in real time via dynamic reconfigure GUI by running
+
+    rosrun rqt_reconfigure rqt_reconfigure
+
+and selecting the tracking node.
+
+## 6. Perform multi-sensor people tracking.
 
 First, ctl-c to quit all `roslaunch opt_calibration sensor_[name].launch` per node. 
 
