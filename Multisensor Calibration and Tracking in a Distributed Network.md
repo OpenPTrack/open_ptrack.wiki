@@ -188,7 +188,7 @@ then, in the master PC, run:
 
     roslaunch opt_calibration opt_calibration_refinement.launch
 
-At this point, a person (**ONLY ONE!**) is requested to move in all the tracking area, performing different trajectories. You should see people detections appearing in the visualizer (NB: if you don't see anything, try to decrease the zoom in the visualizer).
+At this point, a person (**ONLY ONE!**) is requested to move in all the tracking area, performing different trajectories. You should see people detections appearing in the visualizer (NB: if you don't see anything, try to zoom out in the visualizer).
 When all the area has been covered (also more than once), run this to start the calibration refinement algorithm:
 
     rostopic pub /opt_calibration/action std_msgs/String "save" -1
