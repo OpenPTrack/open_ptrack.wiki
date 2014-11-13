@@ -6,6 +6,10 @@ a single track data looks like this:
 
 `"{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"\/world"},"tracks":[{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837}]}"`
 
+## viewing tracking json data on tracking host:
+
+    roslaunch opt_utils udp_listener.launch
+
 ## receiving UDP data in Python
 
 see [docs/assets/udp_example.py](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/udp_example.py) for a basic example of using python to receive and parse openptrack json 
