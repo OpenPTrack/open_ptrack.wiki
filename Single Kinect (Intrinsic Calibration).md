@@ -5,7 +5,7 @@ Calibration requires moving a rigid checkerboard pattern in front of the camera,
 
 **N.B.:** For some Kinects, the driver cannot read the serial number. Therefore, the file created during the calibration is `rgb_00000000000000.yaml`.
 
-**N.B.:** Intrinsic Calibration is not yet possible with the Mesa Imager. 
+**N.B. 2:** Intrinsic Calibration is not yet possible with the Mesa Imager. 
 
 ### Example of usage:
 
