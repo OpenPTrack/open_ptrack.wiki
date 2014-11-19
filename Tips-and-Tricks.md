@@ -40,31 +40,31 @@ ROS has many layers. Simply using `Ctrl-c` in a sensor window will often not sto
 
 * **record** a given swiss ranger:
 
-    rosbag record -b0 /tf <swissranger_name>/confidence/image_raw <swissranger_name>/camera_info <swissranger_name>/pointcloud2_raw
+        rosbag record -b0 /tf <swissranger_name>/confidence/image_raw <swissranger_name>/camera_info <swissranger_name>/pointcloud2_raw
 
 * **play back** a 'rosbag' recording:
 
-    rosbag play <filename>.bag
+        rosbag play <filename>.bag
 
 * **view all topics** being published:
 
-    rostopic list
+        rostopic list
 
 * **view info** of any rosbag:
 
-    rosbag info <bag_name> 
+        rosbag info <bag_name> 
 
 * **fps** of a given topic:
 
-    rostopic hz /Kinect1/rgb/image_rect_color
+        rostopic hz /Kinect1/rgb/image_rect_color
 
 * **view** tracking broadcast / json data:
 
-    roslaunch opt_utils udp_listener.launch
+        roslaunch opt_utils udp_listener.launch
 
 * **inspect** each sensor’s detection:
 
-    rostopic hz /<camera_name>/ground_based_people_detector_<camera_name>/detections
+        rostopic hz /<camera_name>/ground_based_people_detector_<camera_name>/detections
 
 **N.B.:** It is also possible to subscribe to a `detections` topic, and then the Rviz view is correlated with a sensor by color. See **Multi-Camera Detection Visualization**.
 
