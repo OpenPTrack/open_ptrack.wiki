@@ -1,6 +1,6 @@
 # Supported Sensors
 
-Supported sensors as of writing are:
+Sensors currently supported:
 
 * [Kinect](http://www.microsoftstore.com/store/msusa/en_US/pdp/Kinect-for-Xbox-360/productID.253169000) (xBox - not Kinect for Windows)
 * [Mesa Imager 4500](http://www.mesa-imaging.ch/products/sr4500/)
