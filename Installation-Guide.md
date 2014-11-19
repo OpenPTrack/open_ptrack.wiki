@@ -37,9 +37,9 @@ To use stereo pairs composed of Point Grey cameras with OpenPTrack, install and 
     cd ~/workspace/ros/catkin
     catkin_make --force-cmake
 
-### 6. Configure Time Synchronization on all hosts.
+### 6. Configure time synchronization on all hosts.
 
-OpenPtrack requires times synchronization to a millisecond or better. To enable time synchronization, follow [this guide](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#time-synchronization)
+OpenPtrack requires times synchronization to a millisecond or better. To enable time synchronization, follow [this guide](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#time-synchronization).
 
 After initial installation, to periodically update to the latest release, follow [these steps](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#update-to-latest-version).
 
