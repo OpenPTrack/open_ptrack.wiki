@@ -196,15 +196,13 @@ When the entire area has been covered (more than once), to start the calibration
 
     rostopic pub /opt_calibration/action std_msgs/String "save" -1
 
-The optimization will start and the refinement matrices will be saved in `registration_<sensor_id>.txt` files in the `opt_calibration/conf` folder.
-Moreover, you should see a visualizer showing people detections before and after the refinement process.
+The optimization will start, and the refinement matrices will be saved in `registration_<sensor_id>.txt` files in the `opt_calibration/conf` folder. Moreover, a visualizer showing people detections before and after the refinement process should be displayed.
 
-In order to use this refinement at tracking time, be sure that the `calibration_refinement` flag in `tracking/conf` folder is set to `true`.
-You can also enable/disable this refinement in real time via dynamic reconfigure GUI by running
+In order to use this refinement at tracking time, be sure that the `calibration_refinement` flag in the `tracking/conf` folder is set to `true`. Also, to enable/disable this refinement in real time via **dynamic reconfigure GUI**, run:
 
     rosrun rqt_reconfigure rqt_reconfigure
 
-and selecting the tracking node.
+And select the tracking node.
 
 ## 6. Perform multi-sensor people tracking.
 
