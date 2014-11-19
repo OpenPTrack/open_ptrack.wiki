@@ -78,7 +78,7 @@ network:
 A PC is added to the network with the parameter `pc: "<ROS_PC_NAME>"` preceded by a minus that indicates that it belongs to a list (see yaml documentation above). In this case, `<ROS_PC_NAME>` must match the name given to the PC in Step 1.
 Then, for each PC, the list of the connected sensors is added with the parameter sensors.
 For each sensor, two to four parameters can be defined:
-* `type` (mandatory) defines the type of the sensor. It must be `kinect1` for the 1st Kinect version, `sr4500` for Swiss Rangers SR4500, and `stereo_pg` for custom stereo pairs composed of PointGrey cameras. 
+* `type` (mandatory) defines the type of the sensor. It must be `kinect1` for the 1st Kinect version, `sr4500` for Swiss Rangers SR4500, and `stereo_pg` for custom stereo pairs composed of Point Grey cameras. 
 * `id` (mandatory) is the unique name to identify the sensor in the network.
 * `serial` (optional, for Kinects only) defines the serial number of the Kinects to make them distinguishable in the same PC.
 * `ip` (mandatory, for SwissRangers only) is the local IP address of the SwissRanger (can be the same for each one if connected to different PCs).
