@@ -26,7 +26,7 @@ source /opt/ros/indigo/setup.bash
 ### 4. Install OpenPTrack.
     ./openptrack_install.sh
 
-**N.B.:** For all interdependencies to compile without error, sometimes Step 4 mt be run twice. 
+**N.B.:** For all interdependencies to compile without error, sometimes Step 4 must be run twice. 
 
 
 #### 5. PointGrey Stereo Cameras: (OPTIONAL)
