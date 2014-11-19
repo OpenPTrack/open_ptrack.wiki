@@ -23,7 +23,7 @@ It is important to merge any conflicts manually, in order to ensure that any *ne
 
 ### Quitting a Process
 
-ROS has many layers. Simply hitting `ctrl-c` in a sensor window will often not entirely stop a detection node. Rather than rebooting to ensure a clean start, one may simply:
+ROS has many layers. Simply using `Ctrl-c` in a sensor window will often not stop a detection node entirely. Rather than rebooting to ensure a clean start, one may simply:
 
     pkill -f ros; pkill -f nodelet; pkill -f XnSensor  
 
