@@ -95,7 +95,7 @@ checkerboard:
   cell_height: 0.12
 ```
 
-These parameters define the number of chess intersections in rows and cols and the width and height of every square.
+These parameters define the number of chess intersections in rows and columns and the width and height of every square.
 
 Now that a custom camera_network.yaml has been created, the files must be distributed to all the nodes, so the network can be calibrated. 
 
