@@ -176,15 +176,15 @@ And on every PC (including the master), run:
 
 ## 5. Perform multi-sensor calibration refinement based on people detection (optional). 
 
-After performing multi-sensor calibration with the checkerboard (step 3 of this guide), it is possible to perform a refinement of the calibration by exploiting the output of the detection nodes.
+After performing multi-sensor calibration with the checkerboard (Step 3 of this guide), it is possible to perform a refinement of the calibration by exploiting the output of the detection nodes.
 
-This procedure requires one person to move in the whole area where tracking has to be performed.
+This procedure requires one person to move throughout the entire area where tracking is to be performed.
 
-In particular, in every PC attached to a sensor, the launch file `detection_node_<sensor_id>.launch` saved previously should be run as follows:
+In particular, in every PC attached to a sensor, the previously-saved launch file `detection_node_<sensor_id>.launch` should be run as follows:
 
     roslaunch detection detection_node_<sensor_id>.launch
 
-then, in the master PC, run:
+Then, in the master PC, run:
 
     roslaunch opt_calibration opt_calibration_refinement.launch
 
