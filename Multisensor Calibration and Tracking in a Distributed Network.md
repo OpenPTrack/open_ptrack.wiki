@@ -225,6 +225,6 @@ After running the tracking node, Rviz is opened, people positions are plotted in
 **N.B.:** While running multi-sensor tracking based on multi-sensor extrinsic calibration, the `extrinsic_calibration` flag in `tracking/conf/tracker_multisensor.yaml` must be set to true. If set to false, the camera reference frame is used as a global reference frame, and no extrinsic calibration information is used.
 All parameters used for tracking are in `tracking/conf/tracker_multicamera.yaml`.
 
-**N.B. 2:** It is important that all PCs are synchronized in time. The Internet can be used to update clock information. Future works includes implementation of an alternative option for synchronization. If the PCs are not synchronized in time, an error will appear in the tracking command line, such as:
+**N.B. 2:** It is important that all PCs are synchronized in time. The Internet can be used to update clock information. Future work includes implementation of an alternative option for synchronization. If the PCs are not synchronized in time, an error will appear in the tracking command line, such as:
 
     [ERROR] [1396947072.332131826]: transform exception: Lookup would require extrapolation into the past.
