@@ -2,10 +2,10 @@ This guide explains how to calibrate a camera network composed of Microsoft Kine
 
 **N.B.:** For person tracking with a single sensor, please see the sensor page (for example, [single Kinect] (https://github.com/OpenPTrack/open_ptrack/wiki/Single-Kinect-(Intrinsic-Calibration)#people-tracking-test-with-one-kinect-and-without-extrinsic-calibration)). Otherwise, instructions for multisensor detection follow.
 
-There are two existing models of the Kinect for XBOX (the model number can be read under the Kinect):
+There are two existing models of the Kinect for XBOX:
 
-* 1414: old firmware. Open source drivers can read its serial number.
-* 1473: new firmware. Open source drivers cannot read its serial number and return a list of zeros. 
+* 1414: Old firmware; open source drivers can read its serial number.
+* 1473: New firmware; open source drivers cannot read its serial number and return a list of zeros. 
 
 The disadvantages of using Type 1473: No custom intrinsic calibration and only one Kinect can be attached to every computer. With Type 1414, serial numbers can be used to identify cameras in the network, thus more than one Kinect can be used per computer.
 
