@@ -8,7 +8,7 @@ The most significant parameter is `min_confidence_initialization` (for both trac
     detection/conf/ground_based_people_detector.yaml:ground_based_people_detection_min_confidence -1.75
     detection/conf/haar_disp_ada_detector.yaml:haar_disp_ada_min_confidence = 2.0
 
-**N.B.:** Each sensor may need it’s own thresholds based on the installation -- angle, lighting, interference from other Kinects, etc. 
+**N.B.:** Each sensor may need its own thresholds based on the installation: angle, lighting, interference from other Kinects, etc. 
 
 It may help to see each sensor’s detection individually. To inspect each sensor:
 
@@ -21,19 +21,19 @@ It may help to see each sensor’s detection individually. To inspect each senso
 
 ### Significant `doubling` (two IDs for one person)
 
-This problem is increasingly rare, but can still occur. It can be caused, in part, by a non-perfect result of calibration and, in part, by the Kinect's non-perfect depth estimation. The error in depth estimation increases quadratically with the distance from the sensor (as for stereo cameras). Thus, doubling occurs when detections are far from at least one of the cameras. There are two ways to fix this.
+This problem is increasingly rare, but can still occur. It can be caused, in part, by a non-perfect result of calibration and, in part, by the Kinect's non-perfect depth estimation. The error in depth estimation increases quadratically with the distance from the sensor (as for stereo cameras). Thus, doubling occurs when detections are far from one (or more) of the cameras. There are two ways to fix this.
 
 First, one can simply clip the offending sensor and not let it detect past the range of good detections. 
 
 [edit]
 
-Secondly, one can tune the Kalman filter so that the Kalman filter takes those detections as belonging to the same person even if they are not that close.
+Second, one can tune the Kalman filter so that it takes those detections as belonging to the same person, even if that person is not that close.
 
      tracking/conf/tracker_multicamera.yaml: 
      - increase 'acceleration_variance' to something like 200 or 500
      - decrease 'gate_distance_probability' to something like 0.9
 
-These values depends on your particular scenario, thus it is hard to tell the best value. Also because changing these parameters this way could have the side effect that people close to each other are merged to the same track. Hopefully you won't have to do this ! but just in case... 
+These values depend on your particular scenario, thus it is difficult to tell the best value. Also because changing these parameters this way could have the side effect that people close to each other are merged to the same track. Hopefully you won't have to do this ! but just in case... 
 
 ### Kinect Serial Numbers
 
