@@ -31,7 +31,7 @@ ROS has many layers. Simply using `Ctrl-c` in a sensor window will often not sto
 
 * **record** tracking and detection:
 
-    rosbag record -b0 /tf /detector/detections /tracker/tracks
+           rosbag record -b0 /tf /detector/detections /tracker/tracks
 
 * **record** a given Kinect sensor:
 
