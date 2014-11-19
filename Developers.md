@@ -4,7 +4,7 @@ When OpenPTrack is running, data are published via UDP, to the port and IP addre
 
 A single track data should appear as:
 
-`"{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"\/world"},"tracks":[{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837}]}"`
+    `"{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"\/world"},"tracks":[{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837}]}"`
 
 To view tracking json data on tracking host:
 
