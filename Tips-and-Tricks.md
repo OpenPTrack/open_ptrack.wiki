@@ -91,8 +91,8 @@ https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_mult
 Now the "lock_ground" flag can be set to "true" in: 
 
     detection/conf/ground_based_people_detector.yaml
-detection/conf/ground_based_people_detector_sr.yaml
-detection/conf/ground_based_people_detector_sr_multicamera.yaml
+    detection/conf/ground_based_people_detector_sr.yaml
+    detection/conf/ground_based_people_detector_sr_multicamera.yaml
 
 in order to lock the ground plane update to the first estimate (be aware that it is set to false by default!).
 
