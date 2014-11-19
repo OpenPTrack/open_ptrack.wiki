@@ -88,13 +88,13 @@ https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_mult
 
 ### Ground Plane Loss / Drift
 
-Now the "lock_ground" flag can be set to "true" in: 
+Now the `lock_ground` flag can be set to `true` in: 
 
     detection/conf/ground_based_people_detector.yaml
     detection/conf/ground_based_people_detector_sr.yaml
     detection/conf/ground_based_people_detector_sr_multicamera.yaml
 
-in order to lock the ground plane update to the first estimate (be aware that it is set to false by default!).
+This locks the ground plane update to the first estimate. It is set to false by default.
 
 I checked the automatic ground plane estimation based on the point cloud and it works more or less up to 45 degrees of sensor tilt.
 I would suggest you to keep the ground plane estimation mode to automatic (3), so that the ground plane obtained from calibration is used.
