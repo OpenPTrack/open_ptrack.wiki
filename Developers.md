@@ -10,15 +10,15 @@ To view JSON tracking data on tracking host:
 
     roslaunch opt_utils udp_listener.launch
 
-# Receiving UDP data in Python
+### Receiving UDP data in Python
 
 Please see [docs/assets/udp_example.py](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/udp_example.py) for a basic example of using Python to receive and parse OpenPTrack JSON data. 
 
-# Receiving UDP data in Node.js
+### Receiving UDP data in Node.js
 
 Please see [docs/assets/node-ptrack.js](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/node-ptrack.js) for a basic example of using Node.js. All parsing is done in the client. 
 
-# Receiving UDP data in Touch Designer
+### Receiving UDP data in Touch Designer
 
 One can use a 'Script DAT' to receive data and populate a DAT, or likewise for CHOP. 
 
@@ -26,6 +26,6 @@ For an example of this in a drag-and-drop solution, use the touch component in [
 
 it will publish an X, Y that is the average of all tracks. Modify as desired. 
 
-# Contributing to OpenPTrack
+### Contributing to OpenPTrack
 
 OpenPTrack is open source. If you find optimizations or have a feature you'd like to contribute, make a branch for your feature, and submit a pull request. 
