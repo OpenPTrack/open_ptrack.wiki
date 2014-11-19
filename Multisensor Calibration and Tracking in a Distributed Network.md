@@ -188,12 +188,15 @@ Then, in the master PC, run:
 
     roslaunch opt_calibration opt_calibration_refinement.launch
 
-At this point, a person (**ONLY ONE!**) is requested to move in all the tracking area, performing different trajectories. You should see people detections appearing in the visualizer (NB: if you don't see anything, try to zoom out in the visualizer).
-When all the area has been covered (also more than once), run this to start the calibration refinement algorithm:
+At this point, it is requested that one person (**only one!**) move throughout the tracking area, performing different trajectories. People detections should appear in the visualizer. 
+
+**N.B.:** If people detections are not seen, try to zoom out in the visualizer.
+
+When the entire area has been covered (more than once), to start the calibration refinement algorithm, run:
 
     rostopic pub /opt_calibration/action std_msgs/String "save" -1
 
-The optimization will start and the refinement matrices will be saved in files  `registration_<sensor_id>.txt` in the `opt_calibration/conf` folder.
+The optimization will start and the refinement matrices will be saved in `registration_<sensor_id>.txt` files in the `opt_calibration/conf` folder.
 Moreover, you should see a visualizer showing people detections before and after the refinement process.
 
 In order to use this refinement at tracking time, be sure that the `calibration_refinement` flag in `tracking/conf` folder is set to `true`.
