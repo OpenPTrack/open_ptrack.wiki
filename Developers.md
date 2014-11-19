@@ -1,4 +1,4 @@
-## Publishing UDP data from OpenPTrack
+### Publishing UDP data from OpenPTrack
 
 When OpenPTrack is running, data are published via UDP, to the port and IP address listed in the configuration file [opt_utils/conf/json_udp.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/opt_utils/conf/json_udp.yaml).
 
@@ -10,15 +10,15 @@ To view JSON tracking data on tracking host:
 
     roslaunch opt_utils udp_listener.launch
 
-## Receiving UDP data in Python.
+## Receiving UDP data in Python
 
 Please see [docs/assets/udp_example.py](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/udp_example.py) for a basic example of using Python to receive and parse OpenPTrack JSON data. 
 
-## Receiving UDP data in Node.js.
+## Receiving UDP data in Node.js
 
 Please see [docs/assets/node-ptrack.js](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/node-ptrack.js) for a basic example of using Node.js. All parsing is done in the client. 
 
-## Receiving UDP data in Touch Designer.
+## Receiving UDP data in Touch Designer
 
 One can use a 'Script DAT' to receive data and populate a DAT, or likewise for CHOP. 
 
