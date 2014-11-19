@@ -38,11 +38,11 @@ ROS has many layers. Simply using `Ctrl-c` in a sensor window will often not sto
         roslaunch opt_calibration sensor_<kinect_name>.launch
         rosbag record -b0 /tf <kinect_name>/depth_registered/image_raw <kinect_name>/depth_registered/camera_info <kinect_name>/rgb/image_raw <kinect_name>/rgb/camera_info <kinect_name>/depth_registered/disparity 
 
-* **record** a given swiss ranger:
+* **record** a given Swiss Ranger:
 
         rosbag record -b0 /tf <swissranger_name>/confidence/image_raw <swissranger_name>/camera_info <swissranger_name>/pointcloud2_raw
 
-* **play back** a 'rosbag' recording:
+* **playback** a `rosbag` recording:
 
         rosbag play <filename>.bag
 
