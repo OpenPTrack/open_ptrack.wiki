@@ -11,9 +11,9 @@ To update to the latest version:
 
 **Now you've got the latest code!**
 
-**N.B.:** Two `--pkg opt_msgs` commands are included above, as sometimes it must be performed twice for all interdependent submodules to compile completely.
+**N.B.:** Two `--pkg opt_msgs` commands are included above, as sometimes this must be performed twice for all interdependent submodules to compile completely.
 
-**N.B.:** to update without losing local config changes: From ~/open_ptrack, one can:
+**N.B.:** To update without losing local config changes: From ~/open_ptrack, one can:
 
     git stash save
     git pull
