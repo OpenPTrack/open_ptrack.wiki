@@ -96,11 +96,11 @@ Now the `lock_ground` flag can be set to `true` in:
 
 This locks the ground plane update to the first estimate. It is set to `false` by default.
 
-I checked the automatic ground plane estimation based on the point cloud and it works more or less up to 45 degrees of sensor tilt.
+--------------------edit ----------------- I checked the automatic ground plane estimation based on the point cloud and it works more or less up to 45 degrees of sensor tilt.
 I would suggest you to keep the ground plane estimation mode to automatic (3), so that the ground plane obtained from calibration is used.
 Anyway, since the ground plane estimated from calibration can be a bit off, we added an automatic refinement which starts from the calibration ground plane and tries to refine it based on the point cloud. 
 It works as an automatic ground plane estimation based on the point cloud but with a strong prior given by the calibration. This is automatically done, thus no flags to set.
-Even if you lock the ground plane update, this refinement is done at startup and then the ground is locked.
+Even if you lock the ground plane update, this refinement is done at startup and then the ground is locked.-----------
 
 ### Time Synchronization
 
