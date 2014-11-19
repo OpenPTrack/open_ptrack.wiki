@@ -2,7 +2,7 @@
 
 Sensors currently supported:
 
-* [Kinect](http://www.microsoftstore.com/store/msusa/en_US/pdp/Kinect-for-Xbox-360/productID.253169000) (xBox - not Kinect for Windows)
+* [Kinect](http://www.microsoftstore.com/store/msusa/en_US/pdp/Kinect-for-Xbox-360/productID.253169000) (XBOX, not Kinect for Windows)
 * [Mesa Imager 4500](http://www.mesa-imaging.ch/products/sr4500/)
 * [Stereo Camera](http://wwx.ptgrey.com//USB3/Blackfly) (Point Grey BlackFly - USB or IP)
 * [Kinect One](http://support.xbox.com/en-US/browse/xbox-one/kinect?icid=furl_xboxone-kinect) (early support)
