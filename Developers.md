@@ -20,12 +20,12 @@ Please see [docs/assets/node-ptrack.js](https://github.com/OpenPTrack/open_ptrac
 
 ### Receiving UDP data in Touch Designer
 
-One can use a 'Script DAT' to receive data and populate a DAT, or likewise for CHOP. 
+One can use a `Script DAT` to receive data and populate a DAT, or similarly for CHOP. 
 
 For an example of this in a drag-and-drop solution, use the touch component in [docs/assets/openPTrack.tox](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/openPTrack.tox)
 
-it will publish an X, Y that is the average of all tracks. Modify as desired. 
+It will publish an X, Y that is the average of all tracks. Modify as desired. 
 
 ### Contributing to OpenPTrack
 
-OpenPTrack is open source. If you find optimizations or have a feature you'd like to contribute, make a branch for your feature, and submit a pull request. 
+OpenPTrack is open source. If you find optimizations or there is a feature you'd like to contribute, make a branch for your feature, and submit a pull request. 
