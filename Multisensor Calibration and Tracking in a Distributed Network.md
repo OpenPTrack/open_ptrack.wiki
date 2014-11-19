@@ -174,7 +174,7 @@ And on every PC (including the master), run:
 
     roslaunch opt_calibration listener.launch
 
-## 5. (Optional) Perform multi-sensor calibration refinement based on people detection
+## 5. Perform multi-sensor calibration refinement based on people detection (optional). 
 
 After performing multi-sensor calibration with the checkerboard (step 3 of this guide), it is possible to perform a refinement of the calibration by exploiting the output of the detection nodes.
 
