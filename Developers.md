@@ -1,4 +1,4 @@
-### Publishing UDP data from OpenPTrack
+# Publishing UDP data from OpenPTrack
 
 When OpenPTrack is running, data are published via UDP, to the port and IP address listed in the configuration file [opt_utils/conf/json_udp.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/opt_utils/conf/json_udp.yaml).
 
