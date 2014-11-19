@@ -163,8 +163,8 @@ Here `lock_world_frame:=true` informs the calibration procedure to read the prev
 
 If not already done, perform:
 
-* ctrl-c to exit `roslaunch opt_calibration detection_initializer.launch` before continuing.
-* ctrl-c to exit all `roslaunch opt_calibration listener.launch` on all hosts before continuing.
+* Ctrl-c to exit `roslaunch opt_calibration detection_initializer.launch` before continuing.
+* Ctrl-c to exit all `roslaunch opt_calibration listener.launch` on all hosts before continuing.
 
 To copy the `detection/launch/camera_poses.txt` file to the `detection/launch` folder of every PC, run:
 
@@ -206,7 +206,7 @@ And select the tracking node.
 
 ## 6. Perform multi-sensor people tracking.
 
-First, ctl-c to quit all `roslaunch opt_calibration sensor_[name].launch` per node. 
+First, Ctrl-c to quit all `roslaunch opt_calibration sensor_[name].launch` per node. 
 
 **N.B.:** Repeated sensor starts can hang in memory. It is occasionally necessary to [restart all processes](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#quit-a-process) or simply reboot host.
 
