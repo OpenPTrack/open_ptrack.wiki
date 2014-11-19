@@ -13,13 +13,13 @@ To update to the latest version:
 
 **N.B.:** Two `--pkg opt_msgs` commands are included above, as sometimes this must be performed twice for all interdependent submodules to compile completely.
 
-**N.B. 2:** To update without losing local config changes: From `~/open_ptrack`:
+**N.B. 2:** To update without losing local config changes, from `~/open_ptrack`:
 
     git stash save
     git pull
     git stash apply
 
-but take care to merge any conflicts manually, as you will want to ensure that any *new* parameters or settings in config files are retained from latest source, without over-writing your local parameters. 
+It is important to merge any conflicts manually, in order to ensure that any *new* parameters or settings in configuration files are retained from the latest source, without overwriting local parameters. 
 
 ### Quitting a Process
 
