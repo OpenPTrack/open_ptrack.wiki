@@ -30,14 +30,14 @@ source /opt/ros/indigo/setup.bash
 
 
 #### 5. Point Grey Stereo Cameras (optional):
-To use stereo pairs composed of Point Grey cameras with OpenPTrack, install and build (from source) the ROS wrapper for Point Grey cameras from the 'OpenPTrack/pointgrey_camera_driver' repository:
+To use stereo pairs composed of Point Grey cameras with OpenPTrack, install and build (from source) the ROS wrapper for Point Grey cameras from the `OpenPTrack/pointgrey_camera_driver` repository:
 
     cd ~/workspace/ros/catkin/src
     git clone https://github.com/OpenPTrack/pointgrey_camera_driver.git
     cd ~/workspace/ros/catkin
     catkin_make --force-cmake
 
-### 6. Configure Time Synchronization on all hosts
+### 6. Configure Time Synchronization on all hosts.
 
 OpenPtrack requires millisecond or better time synchronization. Follow the guide [here to enable time synchronization. ](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#time-synchronization)
 
