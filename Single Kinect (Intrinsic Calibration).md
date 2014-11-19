@@ -7,7 +7,7 @@ Calibration requires moving a rigid checkerboard pattern in front of the camera,
 
 **N.B. 2:** Intrinsic Calibration is not yet possible with the Mesa Imager. 
 
-### Example of usage.
+### Example of usage:
 
 After launching the camera driver (e.g., `roslaunch detection openni.launch`), in a separate terminal, run:
 
@@ -19,7 +19,7 @@ For a step-by-step tutorial on performing intrinsic calibration, please refer to
 
 **N.B.:** In order to avoid singularities in the automatic estimation of checkerboard orientation, use a checkerboard with an even number of squares in one direction and an odd number of squares in the other direction. The more numerous and bigger the squares, the better the calibration.
 
-### Move calibration files to the OpenPTrack folder.
+### Move calibration files to the OpenPTrack folder:
 
 After a successful calibration (if the Kinect has a serial number), to move the calibration file to `opt_calibration/camera_info/rgb_<serial>.yaml`, run:
 
@@ -34,7 +34,7 @@ This way, the calibration file will be renamed as `rgb_<camera_id>.yaml` and mov
 **N.B.:** `<camera_id>` must be the ID of the sensor as reported in `camera_network.yaml`.
 
 
-### People tracking test with one Kinect and without extrinsic calibration.
+### People tracking test with one Kinect and without extrinsic calibration:
 
 After intrinsic calibration (above), with a Microsoft Kinect for XBOX360 connnected, run:
 
