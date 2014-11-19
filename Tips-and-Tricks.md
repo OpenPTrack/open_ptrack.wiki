@@ -88,9 +88,9 @@ https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_mult
 
 ### Ground Plane Loss / Drift
 
-Now you can set the "lock_ground" flag to "true" in 
+Now the "lock_ground" flag can be set to "true" in: 
 
-detection/conf/ground_based_people_detector.yaml
+    detection/conf/ground_based_people_detector.yaml
 detection/conf/ground_based_people_detector_sr.yaml
 detection/conf/ground_based_people_detector_sr_multicamera.yaml
 
