@@ -145,7 +145,7 @@ Moreover, a text file with all camera poses (`camera_poses.txt`) and a launch fi
 
 ### 3.1 Perform a new calibration maintaining the previously-estimated floor.
 
-Once a multi-sensor calibration has been performed, a new one can be performed keeping the previously-estimated floor as the world reference frame (i.e., there is no need to put the checkerboard on the floor again). To perform the calibration while keeping the previously-estimated floor, do not run:
+Once a multi-sensor calibration has been performed, a new one can be performed keeping the previously-estimated floor as the world reference frame. (There is no need to put the checkerboard on the floor again.) To perform the calibration while keeping the previously-estimated floor, do not run:
 
     roslaunch opt_calibration opt_calibration_master.launch
 
@@ -163,8 +163,8 @@ Here `lock_world_frame:=true` informs the calibration procedure to read the prev
 
 If not already done, perform:
 
-* ctrl-c to exit 'roslaunch opt_calibration detection_initializer.launch' before continuing.
-* ctrl-c to exit all 'roslaunch opt_calibration listener.launch' on all hosts before continuing.
+* ctrl-c to exit `roslaunch opt_calibration detection_initializer.launch` before continuing.
+* ctrl-c to exit all `roslaunch opt_calibration listener.launch` on all hosts before continuing.
 
 To copy the `detection/launch/camera_poses.txt` file to the `detection/launch` folder of every PC, run:
 
