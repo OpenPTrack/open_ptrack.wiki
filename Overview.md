@@ -13,5 +13,4 @@ Ubuntu 14.04
 
 # Supported Hardware
 
-We have systems currently running well on numerous modest i7 (two sensors), i5 (one sensor) with 4 GB RAM.
-We can't suggest running on hardware older than 2011. 
+We currently have numerous systems running well on modest deployments: i7 (two sensors), i5 (one sensor) with 4 GB RAM. We cannot recommend running on hardware older than 2011. 
