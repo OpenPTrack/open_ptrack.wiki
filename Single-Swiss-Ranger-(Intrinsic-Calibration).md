@@ -8,7 +8,7 @@ You can perform the calibration by running:
 
     roslaunch opt_calibration sr4500_calibration.launch device_ip:=192.168.1.31 size:=5x6 square:=0.12 camera_id:=swiss_ranger
 
-where
+For the above:
 * `192.168.1.31` is the IP address of the Swiss Ranger
 * `5x6` is the number of interior vertex points of the checkerboard (not the number of squares!) in the two dimensions
 * `0.12` is the dimension of the squares in meters.
