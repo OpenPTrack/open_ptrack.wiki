@@ -1,12 +1,12 @@
 ## Publishing UDP data from OpenPTrack
 
-When OpenPTrack is running, data are published via UDP, to the port and IP address listed in the configuration file [opt_utils/conf/json_udp.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/opt_utils/conf/json_udp.yaml)
+When OpenPTrack is running, data are published via UDP, to the port and IP address listed in the configuration file [opt_utils/conf/json_udp.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/opt_utils/conf/json_udp.yaml).
 
-a single track data looks like this:
+A single track data should appear as:
 
 `"{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"\/world"},"tracks":[{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837}]}"`
 
-to view tracking json data on tracking host:
+To view tracking json data on tracking host:
 
     roslaunch opt_utils udp_listener.launch
 
