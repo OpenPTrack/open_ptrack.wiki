@@ -19,7 +19,7 @@ To update to the latest version:
     git pull
     git stash apply
 
-It is important to merge any conflicts manually, in order to ensure that any *new* parameters or settings in configuration files are retained from the latest source, without overwriting local parameters. 
+It is important to merge any conflicts manually, in order to ensure that any *new* parameters or settings in configuration files are retained from the latest source without overwriting local parameters. 
 
 ### Quitting a Process
 
