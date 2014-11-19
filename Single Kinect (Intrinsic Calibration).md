@@ -13,7 +13,7 @@ After launching the camera driver (e.g., `roslaunch detection openni.launch`), i
 
     rosrun camera_calibration cameracalibrator.py --size 6x5 --square 0.080 image:=/camera/rgb/image_color camera:=/camera/rgb 
 
-For the above, 6x5 is the number of interior vertex points of the checkerboard (not the number of squares!) in the two dimensions, and 0.080 is the dimension of the squares in meters.
+For the above, 6x5 is the number of interior vertex points of the checkerboard (not the number of squares) in the two dimensions, and 0.080 is the dimension (in meters) of the squares.
 
 For a step-by-step tutorial on performing intrinsic calibration, please refer to this [page](http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration).
 
