@@ -29,8 +29,8 @@ source /opt/ros/indigo/setup.bash
 **N.B.:** For all interdependencies to compile without error, sometimes Step 4 must be run twice. 
 
 
-#### 5. Point Grey Stereo Cameras: (OPTIONAL)
-To use stereo pairs composed of Point Grey cameras with OpenPTrack, you need to install and build from source the ROS wrapper for PointGrey cameras from 'OpenPTrack/pointgrey_camera_driver' repository:
+#### 5. Point Grey Stereo Cameras (optional):
+To use stereo pairs composed of Point Grey cameras with OpenPTrack, install and build (from source) the ROS wrapper for Point Grey cameras from the 'OpenPTrack/pointgrey_camera_driver' repository:
 
     cd ~/workspace/ros/catkin/src
     git clone https://github.com/OpenPTrack/pointgrey_camera_driver.git
