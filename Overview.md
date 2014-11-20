@@ -13,4 +13,4 @@ Ubuntu 14.04
 
 # Supported Hardware
 
-We currently have numerous, modest systems running well with i7 (two sensors), i5 (one sensor), and with 4 GB RAM. We cannot recommend running on hardware older than 2011. 
+We currently have numerous, modest systems running well with i7 (two sensors), i5 (one sensor), and with 4 GB RAM. We cannot recommend running on hardware older than 2011, and OPT will not compile on anything w/ less than 2.7 GB RAM. 
