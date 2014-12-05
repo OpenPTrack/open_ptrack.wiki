@@ -1,4 +1,4 @@
-### Kinect doesn't load
+### Kinect doesn't start
 
 The openptrack installer pulls down the latest drivers for the kinect - both openni and freenect. On rare occasions, these drivers do not work. If neither sensor loads, it may be necessary to do the following:
 
