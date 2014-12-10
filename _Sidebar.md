@@ -14,7 +14,7 @@
 
 ### [Troubleshooting](http://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting)
 
-### [Users](http://github.com/OpenPTrack/open_ptrack/wiki/Developers)
+### [Users](http://github.com/OpenPTrack/open_ptrack/wiki/Users)
 
 How to receive tracking data in:
 * [Python](http://github.com/OpenPTrack/open_ptrack/wiki/Developers#receiving-udp-data-in-python)
