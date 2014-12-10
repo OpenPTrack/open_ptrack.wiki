@@ -1,6 +1,6 @@
 ### [About OpenPTrack](http://github.com/OpenPTrack/open_ptrack/wiki)
 
-### How to Use
+### How to Set Up
 1. [Overview](http://github.com/OpenPTrack/open_ptrack/wiki/Overview)
 2. [Installation](http://github.com/OpenPTrack/open_ptrack/wiki/Installation-Guide)
 3. [Configuration](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network#1-connect-every-pc-to-the-network-and-configure-them)
