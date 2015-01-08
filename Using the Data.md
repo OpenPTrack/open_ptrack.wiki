@@ -30,7 +30,7 @@ For an example of this in a drag-and-drop solution, use the touch component in [
 
 It will publish an X, Y that is the average of all tracks. Modify as desired. 
 
-### Publishing and Receiving Data over Named Data Networking (NDN)
+## Publishing and Receiving Data over Named Data Networking (NDN)
 
 see [Ros 2 NDN publisher](https://github.com/named-data/ndn-opt/tree/master/publisher) for a utility to publish tracking data over NDN ([More Information](http://named-data.net))
 
