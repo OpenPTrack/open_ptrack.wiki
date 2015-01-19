@@ -6,6 +6,8 @@ The project contains numerous state-of-the-art algorithms for RGB and/or depth t
 
 OpenPTrack is led by [UCLA REMAP](http://remap.ucla.edu/) and [Open Perception](http://www.openperception.org/). Key collaborators include the [University of Padova](http://robotics.dei.unipd.it), [Electroland] (http://www.electroland.net/), and [Indiana University Bloomington](http://www.iub.edu/). Code is available under a BSD license. Portions of the work are supported by the National Science Foundation (IIS-1323767).
 
+Follow us on Twitter: [@openptrack](https://twitter.com/openptrack). 
+
 # Guides
 
 See documentation on [github wiki](https://github.com/OpenPTrack/open_ptrack/wiki) or the equivalent HTML in /doc (coming soon).
