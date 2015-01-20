@@ -17,10 +17,10 @@
 ### [How to use the tracking data](http://github.com/OpenPTrack/open_ptrack/wiki/Using The Data)
 
 How to receive tracking data in:
-* [Python](http://github.com/OpenPTrack/open_ptrack/wiki/Developers#receiving-udp-data-in-python)
-* [NodeJS](https://github.com/OpenPTrack/open_ptrack/wiki/Developers#receiving-udp-data-in-nodejs)
-* [Touch Designer](https://github.com/OpenPTrack/open_ptrack/wiki/Developers#receiving-udp-data-in-touch-designer)
+* [Python](https://github.com/OpenPTrack/open_ptrack/wiki/Using%20The%20Data#receiving-udp-data-in-python)
+* [NodeJS](https://github.com/OpenPTrack/open_ptrack/wiki/Using%20The%20Data#receiving-udp-data-in-nodejs)
+* [Touch Designer](https://github.com/OpenPTrack/open_ptrack/wiki/Using%20The%20Data#receiving-udp-data-in-touch-designer)
 
-Notes on [contributing to OPT](https://github.com/OpenPTrack/open_ptrack/wiki/Developers#contributing-to-openptrack) itself.
+Notes on [contributing to OPT](https://github.com/OpenPTrack/open_ptrack/wiki/Using%20The%20Data#contributing-to-openptrack) itself.
 
 ### [OpenPTrack Website](http://openptrack.org)
