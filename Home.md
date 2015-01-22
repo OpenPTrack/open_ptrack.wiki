@@ -1,6 +1,6 @@
 [OpenPTrack](http://openptrack.org/) is an open source project launched in 2013 to create a scalable, multi-camera solution for person tracking to support applications in _education, art, and culture_.
 
-Our objective is to enable “creative coders” to create body-based interfaces for large groups of people – for classrooms, art projects and beyond.
+Our objective is to enable “creative coders” to create body-based interfaces for large groups of people&mdash;for classrooms, art projects and beyond.
 
 Based on the widely used, open source Robot Operating System ([ROS](http://www.ros.org/)), OpenPTrack provides:
 * user-friendly camera network **calibration**;
