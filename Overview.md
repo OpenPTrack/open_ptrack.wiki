@@ -13,4 +13,4 @@ Ubuntu 14.04
 
 # Supported Hardware
 
-We currently have modest systems running well with i7 (two sensors) and i5 (one sensor), and with 4 GB RAM. Running on hardware older than 2011 is not recommended. OpenPTrack will not compile on anything with less than 2.7GB RAM. 
+We currently have modest systems running well with i7 (two sensors) and i5 (one sensor) CPUs, and with 4 GB RAM. Running on hardware from before 2011 is not recommended. OpenPTrack will not compile on a machine with less than 2.7GB RAM. 
