@@ -25,7 +25,7 @@ source /opt/ros/indigo/setup.bash
 
 there is a udev issue w/ some kinects - to prevent / fix, follow [the instructions here](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
 
-### 5. Point Grey Stereo Cameras (optional).
+### 6. Point Grey Stereo Cameras (optional).
 To use stereo pairs composed of Point Grey cameras with OpenPTrack, install and build (from source) the ROS wrapper for Point Grey cameras from the `OpenPTrack/pointgrey_camera_driver` repository:
 
     cd ~/workspace/ros/catkin/src
@@ -33,7 +33,7 @@ To use stereo pairs composed of Point Grey cameras with OpenPTrack, install and 
     cd ~/workspace/ros/catkin
     catkin_make --force-cmake
 
-### 6. Configure time synchronization on all hosts.
+### 7. Configure time synchronization on all hosts.
 
 OpenPtrack requires times synchronization to a millisecond or better. To enable time synchronization, follow [this guide](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#time-synchronization).
 
