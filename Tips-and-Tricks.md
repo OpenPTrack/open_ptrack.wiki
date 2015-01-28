@@ -17,6 +17,9 @@ To update to the latest version:
 
     git stash save
     git pull
+
+then, after above: 
+
     git stash apply
 
 It is important to merge any conflicts manually, in order to ensure that any *new* parameters or settings in configuration files are retained from the latest source without overwriting local parameters. 
