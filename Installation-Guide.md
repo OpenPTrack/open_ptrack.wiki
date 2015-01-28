@@ -21,6 +21,9 @@ source /opt/ros/indigo/setup.bash
 
 **N.B.:** For all interdependencies to compile without error, sometimes Step 4 must be run twice. 
 
+### 5. Allow Kinect to work 
+
+there is a udev issue w/ some kinects - to prevent / fix, follow [the instructions here](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
 
 ### 5. Point Grey Stereo Cameras (optional).
 To use stereo pairs composed of Point Grey cameras with OpenPTrack, install and build (from source) the ROS wrapper for Point Grey cameras from the `OpenPTrack/pointgrey_camera_driver` repository:
