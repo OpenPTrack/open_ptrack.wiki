@@ -11,12 +11,6 @@ The following steps will install both [ROS](http://ros.org) ([Hydro](http://wiki
     chmod +x *.sh
     ./ros_install.sh
 
-### 3. Configure ROS.
-* **Ubuntu 13.04**  
-```
-source /opt/ros/hydro/setup.bash
-./ros_configure.sh
-```
 * **Ubuntu 14.04**  
 ```
 source /opt/ros/indigo/setup.bash
