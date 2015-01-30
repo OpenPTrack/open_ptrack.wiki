@@ -19,7 +19,11 @@ source /opt/ros/indigo/setup.bash
 ### 4. Install OpenPTrack.
     ./openptrack_install.sh
 
-**N.B.:** For all interdependencies to compile without error, sometimes Step 4 must be run twice. 
+**N.B.:** For all interdependencies to compile without error, sometimes Step 4 must be run twice. The error will generally look like:
+
+    [ 98%] Built target tracker
+    make: *** [all] Error 2
+    Invoking "make" failed
 
 ### 5. Configure Kinect
 There is a udev issue with some kinects - to prevent / fix, follow [the instructions here](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
