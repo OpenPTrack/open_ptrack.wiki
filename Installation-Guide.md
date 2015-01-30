@@ -22,8 +22,10 @@ source /opt/ros/indigo/setup.bash
 **N.B.:** For all interdependencies to compile without error, sometimes Step 4 must be run twice. 
 
 ### 5. Configure Kinect
+There is a udev issue with some kinects - to prevent / fix, follow [the instructions here](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
 
-there is a udev issue w/ some kinects - to prevent / fix, follow [the instructions here](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
+You will need to complete the above step if you receive this error upon starting a Kinect sensor for calibration
+    [ INFO] [1414031641.954680151]: No devices connected.... waiting for devices to be connected
 
 ### 6. Configure Point Grey Stereo Cameras (optional).
 To use stereo pairs composed of Point Grey cameras with OpenPTrack, install and build (from source) the ROS wrapper for Point Grey cameras from the `OpenPTrack/pointgrey_camera_driver` repository:
