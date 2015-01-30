@@ -7,7 +7,7 @@ There are two existing models of the Kinect for XBOX:
 * 1414: Old firmware; open source drivers can read its serial number.
 * 1473: New firmware; open source drivers cannot read its serial number and return a list of zeros. 
 
-The disadvantages of using Model 1473: No custom intrinsic calibration, and only one Kinect can be attached to each computer. With Model 1414, serial numbers can be used to identify cameras in the network, thus more than one Kinect can be used per computer.
+**N.B:** On any one CPU we have found that it is best practice to only to connect (1) Kinect and (1) Swiss Ranger for best performance
 
 **Let's start!**
 
