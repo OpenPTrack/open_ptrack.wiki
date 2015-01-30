@@ -53,67 +53,6 @@ Second, one can tune the Kalman filter so that it takes those detections as belo
 
 These values depend on your particular scenario, thus it is difficult to tell the best value. Also because changing these parameters this way could have the side effect that people close to each other are merged to the same track. Hopefully you won't have to do this ! but just in case... 
 
-### Kinect Serial Numbers
-
-there is an issue with the openni driver - result depends on kinect model. 
-
-if dmesg reports all zeroes for kinect camera, then you have to follow ‘no serial’ calibration and are limited to one kinect per node. 
-
-however if dmesg returns a serial - great ! you can have N cameras per node 
-
-however - still limited only by cpu and USB bus - one Kinect per 2.0 bus!
-
-Ideally you want all serial #s, no error - yet sometimes you need to get fancy, see ‘hybrid kinect’
-
-note the you don’t have to do intrinsic calibration just to get the serial #s - they’re visible in dmesg / syslog when you plug the cameras in.
-
-
-### Hybrid Kinects
-
-For a ‘hybrid’ install - that is, a network with both model 1414 and 1473 (i.e., with kinects that give valid serial #s (visible in dmesg), and those that show 00000 (an error)), note there is some manual editing involved:
-
-First, setup calibration normally. Set up camera_network.yaml to your network, ie - 
-
-    num_cameras: 5
-    camera0_id: "A00365819196040A"	#normal serial 
-    camera1_id: "B00363711241052B"	#normal serial
-    camera2_id: "Kinect2"			#no serial 
-    ...
-    calibration_with_serials:	true
-
-then run 
-
-    roslaunch opt_calibration calibration_initializer.launch
-
-then before launching calibration, change one line in the file opt_calibration_master.launch:
-( in ~/workspace/ros/catkin/src/open_ptrack/opt_calibration/launch) 
-
-    <param name="calibration_with_serials" value="false" />
-
-set to true, if it’s not already. 
-
-also, before launching the sensor_KinectX.launch (or anything without serial) first remove line 9:
-
-    <arg name="device_id" value="$(arg camera_id)" />
-
-
-then, launch, and calibrate per normal.  
-
-    roslaunch opt_calibration opt_calibration_master.launch
-    launch all sensors... etc
-
-after calibration is saved, inspect every detection_node launch file - 
-
-if it’s a kinect with serial, make sure it is:
-
-    <include file="$(find detection)/launch/detector_serial.launch">
-
-if it’s a kinect without serial, make sure it is: 
-
-    <include file="$(find detection)/launch/detector_with_name.launch">
-
-then launch detection per normal.
-
 ### Mesa Imager 
 
 they often forget themselves and/or it’s hard to find IP. 
