@@ -20,6 +20,8 @@ How to receive tracking data in:
 * [Python](https://github.com/OpenPTrack/open_ptrack/wiki/Using%20The%20Data#receiving-udp-data-in-python)
 * [NodeJS](https://github.com/OpenPTrack/open_ptrack/wiki/Using%20The%20Data#receiving-udp-data-in-nodejs)
 * [Touch Designer](https://github.com/OpenPTrack/open_ptrack/wiki/Using%20The%20Data#receiving-udp-data-in-touch-designer)
+* [Processing](https://github.com/OpenPTrack/open_ptrack/wiki/Using%20The%20Data#receiving-udp-data-in-processing)
+* [Named Data Networking](https://github.com/OpenPTrack/open_ptrack/wiki/Using%20The%20Data#publishing-and-receiving-data-over-named-data-networking-ndn)
 
 Notes on [contributing to OPT](https://github.com/OpenPTrack/open_ptrack/wiki/Using%20The%20Data#contributing-to-openptrack) itself.
 
