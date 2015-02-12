@@ -30,9 +30,13 @@ For an example of this in a drag-and-drop solution, use the touch component in [
 
 It will publish an X, Y that is the average of all tracks. Modify as desired. 
 
+### Receiving UDP data in Processing
+
+Please see [docs/assets/p5_opt_udp.pde](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/p5_opt_udp.pde) for a basic example of using Processing to receive, parse, and plot OpenPTrack JSON track data. 
+
 ## Publishing and Receiving Data over Named Data Networking (NDN)
 
-see [Ros 2 NDN publisher](https://github.com/OpenPTrack/ndn-opt/tree/master/publisher) for a utility to publish tracking data over NDN ([More Information](http://named-data.net))
+see [Ros 2 NDN publisher](https://github.com/OpenPTrack/ndn-opt/tree/master/publisher) for a ROS plugin to publish tracking data over NDN ([More Information](http://named-data.net))
 
 ### Contributing to OpenPTrack
 
