@@ -10,7 +10,7 @@
     * [Single Swiss Ranger](https://github.com/OpenPTrack/open_ptrack/wiki/Single-Swiss-Ranger-(Intrinsic-Calibration))
     * [Multiple Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network)
     * [Stereo Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Stereo-Camera)
-    * [Best Practices]
+    * [Best Practices](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-Best-Practices)
 6. [Tracking](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network#5-perform-multi-sensor-people-tracking)
 7. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
 
