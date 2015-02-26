@@ -32,6 +32,10 @@ ROS has many layers. Simply using `Ctrl-c` in a sensor window will often not sto
 
 ### ROS Tricks
 
+* **realtime** parametric modification:
+
+        rosrun rqt_reconfigure rqt_reconfigure
+
 * **record** tracking and detection:
 
         rosbag record -b0 /tf /detector/detections /tracker/tracks
