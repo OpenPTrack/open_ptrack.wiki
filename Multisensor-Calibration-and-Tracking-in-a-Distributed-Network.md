@@ -130,7 +130,7 @@ And on every PC (including the master), run:
 
     roslaunch opt_calibration listener.launch
 
-## 5. Perform multi-sensor people tracking.
+## 4. Perform multi-sensor people tracking.
 
 First, Ctrl-c to quit all `roslaunch opt_calibration sensor_[name].launch` per node. 
 
