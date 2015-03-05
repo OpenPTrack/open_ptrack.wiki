@@ -113,20 +113,6 @@ The origin of the global (`/world`) reference frame is set at the top-left squar
 All extrinsic calibration data are saved to the `opt_calibration_results.launch` file in the `opt_calibration/launch` folder. 
 Moreover, a text file with all camera poses (`camera_poses.txt`) and a launch file (`detection_node_<sensor_id>.launch`) for every sensor are created in the `detection/launch` folder of the master PC. These detection_node files can be used directly to perform distributed people detection after they have been moved to the `detection/launch` folder of the computer attached to the sensor with `<sensor_id>` name. 
 
-### 2.1. Perform a new calibration maintaining the previously-estimated floor.
-
-Once a multi-sensor calibration has been performed, a new one can be performed keeping the previously-estimated floor as the world reference frame. (There is no need to put the checkerboard on the floor again.) To perform the calibration while keeping the previously-estimated floor, do not run:
-
-    roslaunch opt_calibration opt_calibration_master.launch
-
-Instead, on the master PC, run:
-
-    roslaunch opt_calibration opt_calibration_master.launch lock_world_frame:=true fixed_sensor_id:=<sensor_id>
-
-Here `lock_world_frame:=true` informs the calibration procedure to read the previously-estimated camera poses, while `fixed_sensor_id:=<sensor_id>` defines the sensor that has not been moved since the previous calibration.
-
-**N.B.:** At least one sensor, `fixed_sensor_id`, must be kept fixed. All the others can be moved or removed, and new sensors can be added.
-
 **N.B. 2:** The calibration is completely redone. Only the transformation `world`-`fixed_sensor_id` is maintained.
 
 ## 3. Create files for multi-sensor people tracking.
