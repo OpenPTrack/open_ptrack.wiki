@@ -13,7 +13,7 @@
     * [Stereo Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Stereo-Camera)
     * [Best Practices](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-Best-Practices)
 6. [Tracking](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network#5-perform-multi-sensor-people-tracking)
-    *[Tracking Refinement](https://github.com/OpenPTrack/open_ptrack/wiki/Tracking-Refinement)
+    * [Tracking Refinement](https://github.com/OpenPTrack/open_ptrack/wiki/Tracking-Refinement)
 7. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
 
 ### [Troubleshooting](http://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting)
