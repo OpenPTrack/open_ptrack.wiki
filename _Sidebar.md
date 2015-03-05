@@ -8,6 +8,7 @@
 5. [Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration)
     * [Single Kinect](http://github.com/OpenPTrack/open_ptrack/wiki/Single-Kinect-(Intrinsic-Calibration))
     * [Single Swiss Ranger](https://github.com/OpenPTrack/open_ptrack/wiki/Single-Swiss-Ranger-(Intrinsic-Calibration))
+    *[Kinect v2](https://github.com/OpenPTrack/open_ptrack/wiki/Kinect-v2)
     * [Multiple Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network)
         * [Recalibration Save Ground Plane](https://github.com/OpenPTrack/open_ptrack/wiki/Recalibration-Maintain-Ground-Plane)
     * [Stereo Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Stereo-Camera)
