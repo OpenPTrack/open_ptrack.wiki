@@ -11,7 +11,7 @@ The entire procedure can be summed up with the following steps:
 
 It is also important to ensure time synchronization between hosts. See instructions [here](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#time-synchronization).
 
-## 2. Create files for multi-sensor calibration.
+## 1. Create files for multi-sensor calibration.
 
 Multi-sensor calibration is performed by running a calibration node in the master PC and a sensor driver in every PC attached to a sensor (one driver node for every sensor). The network must be configured in the `opt_calibration/conf/camera_network.yaml` file. 
 
@@ -83,7 +83,7 @@ Additionally, a launch file with the name `detection_node_<sensor_id>.launch` is
 
 **We are ready to calibrate!**
 
-## 3. Perform multi-sensor calibration.
+## 2. Perform multi-sensor calibration.
 
 The calibration initialization described above creates a main launch file for calibration (`opt_calibration_master.launch`) to be run on the master PC and a launch file for every sensor (`sensor_<sensor_id>.launch`) which launches the driver for the sensor with `id: "<sensor_id>"`.
 
@@ -113,7 +113,7 @@ The origin of the global (`/world`) reference frame is set at the top-left squar
 All extrinsic calibration data are saved to the `opt_calibration_results.launch` file in the `opt_calibration/launch` folder. 
 Moreover, a text file with all camera poses (`camera_poses.txt`) and a launch file (`detection_node_<sensor_id>.launch`) for every sensor are created in the `detection/launch` folder of the master PC. These detection_node files can be used directly to perform distributed people detection after they have been moved to the `detection/launch` folder of the computer attached to the sensor with `<sensor_id>` name. 
 
-### 3.1. Perform a new calibration maintaining the previously-estimated floor.
+### 2.1. Perform a new calibration maintaining the previously-estimated floor.
 
 Once a multi-sensor calibration has been performed, a new one can be performed keeping the previously-estimated floor as the world reference frame. (There is no need to put the checkerboard on the floor again.) To perform the calibration while keeping the previously-estimated floor, do not run:
 
@@ -129,7 +129,7 @@ Here `lock_world_frame:=true` informs the calibration procedure to read the prev
 
 **N.B. 2:** The calibration is completely redone. Only the transformation `world`-`fixed_sensor_id` is maintained.
 
-## 4. Create files for multi-sensor people tracking.
+## 3. Create files for multi-sensor people tracking.
 
 If not already done, perform:
 
@@ -144,7 +144,7 @@ And on every PC (including the master), run:
 
     roslaunch opt_calibration listener.launch
 
-## 5. Perform multi-sensor calibration refinement based on people detection (optional). 
+## 4. Perform multi-sensor calibration refinement based on people detection (optional). 
 
 After performing multi-sensor calibration with the checkerboard (Step 3 of this guide), it is possible to perform a refinement of the calibration by exploiting the output of the detection nodes.
 
@@ -174,7 +174,7 @@ In order to use this refinement at tracking time, be sure that the `calibration_
 
 And select the tracking node.
 
-## 6. Perform multi-sensor people tracking.
+## 5. Perform multi-sensor people tracking.
 
 First, Ctrl-c to quit all `roslaunch opt_calibration sensor_[name].launch` per node. 
 
