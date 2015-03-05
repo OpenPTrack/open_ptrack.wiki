@@ -1,4 +1,4 @@
-## This allows real-time configuration of the sensor parameteres: 
+## This allows real-time configuration of the sensor parameters: 
 
 To enable/disable this refinement in real time via **dynamic reconfigure GUI**, run:
 
