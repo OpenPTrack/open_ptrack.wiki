@@ -130,12 +130,6 @@ And on every PC (including the master), run:
 
     roslaunch opt_calibration listener.launch
 
- Also, to enable/disable this refinement in real time via **dynamic reconfigure GUI**, run:
-
-    rosrun rqt_reconfigure rqt_reconfigure
-
-And select the tracking node.
-
 ## 5. Perform multi-sensor people tracking.
 
 First, Ctrl-c to quit all `roslaunch opt_calibration sensor_[name].launch` per node. 
