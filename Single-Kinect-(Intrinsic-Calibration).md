@@ -13,6 +13,12 @@ After launching the camera driver
 
     roslaunch detection openni.launch
 
+or
+
+    roslaunch detection freenect.launch
+
+depending on which driver your system uses. 
+
 in a separate terminal, run:
 
     rosrun camera_calibration cameracalibrator.py --size 6x5 --square 0.080 image:=/camera/rgb/image_color camera:=/camera/rgb 
