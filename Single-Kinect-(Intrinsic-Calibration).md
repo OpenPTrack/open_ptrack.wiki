@@ -9,7 +9,11 @@ Calibration requires moving a rigid checkerboard pattern in front of the camera,
 
 ### Example of usage:
 
-After launching the camera driver (e.g., `roslaunch detection openni.launch`), in a separate terminal, run:
+After launching the camera driver
+
+   roslaunch detection openni.launch
+
+in a separate terminal, run:
 
     rosrun camera_calibration cameracalibrator.py --size 6x5 --square 0.080 image:=/camera/rgb/image_color camera:=/camera/rgb 
 
