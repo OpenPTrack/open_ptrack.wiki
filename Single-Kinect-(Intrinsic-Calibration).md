@@ -11,7 +11,7 @@ Calibration requires moving a rigid checkerboard pattern in front of the camera,
 
 After launching the camera driver
 
-   roslaunch detection openni.launch
+    roslaunch detection openni.launch
 
 in a separate terminal, run:
 
