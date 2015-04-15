@@ -32,3 +32,16 @@ Kinect:
 **Drop Ceiling Example:**
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Kinect_ceiling_mount.jpg?raw=true)
+
+**General Camera Placement and Field of View Considerations:** 
+
+When determining sensor placement a few things should be taken into consideration per imager:
+- Access to Power
+- Access to associated computer 
+- Direct sunlight, or lighting the produces large amounts of IR. Both of these should be avoided.
+- The ability for the imager’ s field of view (FOV) to overlap with at least one other imager’s FOV for calibration purposes
+- The max distance from the sensor that is expected to be tracked should be no greater then:
+     -Kinect v1: 4.5 meters
+     -Kinect v2: 10 meters
+     -Mesa SwissRanger: 8 meters
+We have found for Kinect v1 that placing the sensors about 10ft -12ft apart in parallel, then overlapping the FOV produces reliable tracking results. When placing the sensors one should also consider that imagers should be placed at all of the corners of tracking area, then additional images should be placed along the edges to fill in gaps as needed. This will allow for the greatest FOV coverage and overlap
