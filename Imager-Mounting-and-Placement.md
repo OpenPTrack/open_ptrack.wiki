@@ -12,4 +12,19 @@ If your installation is temporary using the [Manfrotto 1004BAC](http://www.manfr
 
 For permanent installations, using camera mounts with integrated ball heads will give you the most flexibility for modifying the sensor’s FOV after installation, such as the [Manfrotto 356](http://www.manfrotto.com/wall-mount-camera-support).
  
-Kinect Wall Mounted:
+**Kinect Wall Mounted:**
+![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Kinect_wall_mount.jpg?raw=true)
+
+**Sensors can also be mounted to a drop ceiling with the parts:**
+
+SwissRanger:
+
+- [Matthews Drop Ceiling Scissor Clamp with Baby (5/8") Pin](http://www.bhphotovideo.com/c/product/33229-REG/Matthews_429678_Drop_Ceiling_Scissor_Clamp.html)
+- [Manfrotto 016 Broncolor Adapter](http://www.manfrotto.us/product/0/016/_/Broncolor_Adapter,_Converts_58%27%27Female-38%27%27_Tip_w12mm_Shaft)
+
+Kinect:
+
+- [Matthews Drop Ceiling Scissor Clamp with Baby (5/8") Pin](http://www.bhphotovideo.com/c/product/33229-REG/Matthews_429678_Drop_Ceiling_Scissor_Clamp.html)
+- [Manfrotto 016 Broncolor Adapter](http://www.manfrotto.us/product/0/016/_/Broncolor_Adapter,_Converts_58%27%27Female-38%27%27_Tip_w12mm_Shaft)
+- [Manfrotto 014-38 Rapid Adapter](http://www.manfrotto.us/rapid-adapt-converts-5-8-light-stand-tip-17mm-3-8m-thread?product_only=1)
+- [Manfrotto 492](http://www.manfrotto.com/492-micro-ball-head)
