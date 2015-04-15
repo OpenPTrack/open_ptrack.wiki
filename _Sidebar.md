@@ -1,5 +1,7 @@
 ### [About OpenPTrack](http://github.com/OpenPTrack/open_ptrack/wiki)
 
+###[Deployment Guide](https://github.com/OpenPTrack/open_ptrack/wiki/Deployment-Guide)
+
 ### How to build and run an OpenPTrack system:
 1. [Overview](http://github.com/OpenPTrack/open_ptrack/wiki/Overview)
 2. [Installation](http://github.com/OpenPTrack/open_ptrack/wiki/Installation-Guide)
