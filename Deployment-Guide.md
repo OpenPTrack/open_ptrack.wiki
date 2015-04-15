@@ -3,3 +3,18 @@
 **Note: Everything in this deployment guide has worked well for us. This does mean that this is the only hardware that will work with OpenPTrack, or is the only way to implement an installation. This is owhat has worked for us; please experiment with other hardware and methods then share what has worked for your OpenPTrack implementation or installation.**
 
 ## Tested Hardware
+
+**Computer Configurations**
+
+Note: For any computer being used in the OpenPtrack system we suggest these hardware specifications be used at minimum:
+- Intel i7 processor (Fastest that is within budget)
+- 8GB of RAM
+- 40GB Internal Hard drive, SSD if possible
+- NVIDIA GPU
+
+**Computer Manufacturers Tested Successfully:**
+- Axiomtek Fanless
+     -IPC912-213-FL
+     -IPC932-230-FL
+- Shuttle
+     -SZ87R6
