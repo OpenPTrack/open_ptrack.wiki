@@ -36,4 +36,12 @@ Note: For any computer being used in the OpenPtrack system we suggest these hard
 - USB 3.0 Extension Cables
      - [Tripp Lite U328-025 (25ft)](http://www.tripplite.com/usb-3.0-superspeed-active-repeater-cable-a-b-male-25-ft~U328025/)
      - [SIIG USB JU-CB0811-S1 (20meters)](http://www.siig.com/usb-3-0-active-repeater-cable-20m.html)
-          - **Note: The use of the included power supply is needed**
+          - **Note: The use of the included power supply is necessary**
+
+**Miscellaneous Hardware:**
+
+- [Kinect v1 - 1/4-20 Mount](http://www.monoprice.com/Product?p_id=8682&catargetid=320013720000066114&cadevice=c&kpid=108682&gclid=Cj0KEQjwmLipBRC59O_EqJ_E0asBEiQATYdNh2CZOkHuAMUaFKSUPQ_OTOkFkdZk6OJCBlfh4l1txBQaAgR08P8HAQ)
+- [Manfrotto 492 Ball head for SwissRanger](http://www.manfrotto.com/492-micro-ball-head)
+- Harting Male M12 to Female Ethernet Adapter for SwissRanger
+- Camera mounts or tripods to mount the imagers
+- VGA or DVI KVM
