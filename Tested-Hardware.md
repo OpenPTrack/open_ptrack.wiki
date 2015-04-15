@@ -17,11 +17,11 @@ Note: For any computer being used in the OpenPtrack system we suggest these hard
 
 **Networking Hardware:**
 - Router
-     - TP-LINK TL-ER6120
-     - TP-LINK TL-R600VPN
+     - [TP-LINK TL-ER6120](http://www.tp-link.com/lk/Products/details/?model=TL-ER6120)
+     - [TP-LINK TL-R600VPN](http://www.tp-link.com/lk/products/details/?model=tl-r600vpn)
 - Switch
-     - Netgear JGS516
-     - Netgear GS116E
+     - [Netgear JGS516](http://support.netgear.com/product/JGS516)
+     - [Netgear GS116E](http://support.netgear.com/product/gs116e)
 - Access Point
      - Ubiquiti UAP-LR-US
      - EnGenius EAP600
