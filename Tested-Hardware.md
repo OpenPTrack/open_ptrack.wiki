@@ -34,5 +34,6 @@ Note: For any computer being used in the OpenPtrack system we suggest these hard
      - [Gefen EXT-USB2-0-LR](http://www.gefen.com/kvm/ext-usb2.0-lr.jsp?prod_id=5529)
      - [Black Box IC400A](http://www.blackbox.com/Store/Detail.aspx/USB-Ultimate-Extender-over-UTP-4-Port/IC400A)
 - USB 3.0 Extension Cables
-     - Tripp Lite U328-025 (25ft)
-     - SIIG USB JU-CB0811-S1 (20meters)
+     - [Tripp Lite U328-025 (25ft)](http://www.tripplite.com/usb-3.0-superspeed-active-repeater-cable-a-b-male-25-ft~U328025/)
+     - [SIIG USB JU-CB0811-S1 (20meters)](http://www.siig.com/usb-3-0-active-repeater-cable-20m.html)
+          - **Note: The use of the included power supply is needed**
