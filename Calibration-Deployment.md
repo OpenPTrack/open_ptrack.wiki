@@ -13,3 +13,13 @@ Then, while having one person watching the camera video feeds, have another pers
 - The sensors FOV is level as possible with the ground plane
 - The image does not flicker, if it does this generally is an artifact of a CPU overload
 - The FOV can be locked and secured in place, any movement will effect and degrade tracking
+
+**Calibration Best Practices:**
+Before starting the calibration process one should have the largest checkerboard printed that is readily available, the larger the checkers the less error will be introduced into tracking. The checkerboard also needs to be printed on half inch or thicker foam core or Garboard. Any bending or shifting of the checkerboard during calibration will degrade tracking. The general calibration process is:
+
+- Cover the checkerboard so it cannot be identified by the sensors
+![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Calibartion_one.jpg?raw=true)
+- Being close as possible to the initial sensor that will be calibrated, and the least amount of skew of the checkerboard in relation to the sensor being calibrated, place the checkerboard on the floor, with the checkers facing the sensors and covered
+     - Standing in front of the checkerboard is a good technique to cover the checkers while working to place the checkerboard properly.
+
+
