@@ -1,5 +1,8 @@
 ## Tested Hardware
 
+**General Hardware Configuration:**
+We have found that one computer can only drive a single Kinect paired with a Mesa SwissRanger. We strongly suggest each imager has a dedicated computer, otherwise tracking will degrade in terms of density of the tracked path, or the ability to detect at all. It is also important to watch each computer’s system resources to ensure that there is available headroom on the CPU, a minimum of 20%, otherwise tracking will degrade as well. Lastly, we recommend that Rviz is run on a computer that is not associated with any sensor, e.g., have a dedicated computer for tracking visualization. 
+
 **Computer Configurations**
 
 Note: For any computer being used in the OpenPtrack system we suggest these hardware specifications be used at minimum:
