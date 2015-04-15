@@ -10,19 +10,20 @@ Note: For any computer being used in the OpenPtrack system we suggest these hard
 
 **Computer Manufacturers:**
 - Axiomtek Fanless:
-     -[IPC912-213-FL](http://us.axiomtek.com/Default.aspx?MenuId=Products&FunctionId=ProductView&ItemId=7444&upcat=261)
-     -[IPC932-230-FL](http://us.axiomtek.com/Default.aspx?MenuId=Products&FunctionId=ProductView&ItemId=7545&upcat=261)
-- Shuttle: [SZ87R6](http://www.shuttle.eu/products/mini-pc/sz87r6/)
+     - [IPC912-213-FL](http://us.axiomtek.com/Default.aspx?MenuId=Products&FunctionId=ProductView&ItemId=7444&upcat=261)
+     - [IPC932-230-FL](http://us.axiomtek.com/Default.aspx?MenuId=Products&FunctionId=ProductView&ItemId=7545&upcat=261)
+- Shuttle: 
+     - [SZ87R6](http://www.shuttle.eu/products/mini-pc/sz87r6/)
 
 **Networking Hardware:**
 - Router
      - TP-LINK TL-ER6120
      - TP-LINK TL-R600VPN
 - Switch
-- Netgear JGS516
-- Netgear GS116E
+     - Netgear JGS516
+     - Netgear GS116E
 - Access Point
-- Ubiquiti UAP-LR-US
-- EnGenius EAP600
+     - Ubiquiti UAP-LR-US
+     - EnGenius EAP600
 - Power Conditioner
-- Furman PL-PLUS C 15 Amp
+     - Furman PL-PLUS C 15 Amp
