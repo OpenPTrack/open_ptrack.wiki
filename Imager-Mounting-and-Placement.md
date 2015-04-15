@@ -28,3 +28,7 @@ Kinect:
 - [Manfrotto 016 Broncolor Adapter](http://www.manfrotto.us/product/0/016/_/Broncolor_Adapter,_Converts_58%27%27Female-38%27%27_Tip_w12mm_Shaft)
 - [Manfrotto 014-38 Rapid Adapter](http://www.manfrotto.us/rapid-adapt-converts-5-8-light-stand-tip-17mm-3-8m-thread?product_only=1)
 - [Manfrotto 492](http://www.manfrotto.com/492-micro-ball-head)
+
+**Drop Ceiling Example:**
+
+![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Kinect_ceiling_mount.jpg?raw=true)
