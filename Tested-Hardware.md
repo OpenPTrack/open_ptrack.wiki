@@ -8,7 +8,14 @@ Note: For any computer being used in the OpenPtrack system we suggest these hard
 - 40GB Internal Hard drive, SSD if possible
 - NVIDIA GPU
 
+**Imagers**
+
+- Kinect v1
+- [Kinect v2](http://www.xbox.com/en-US/xbox-one/accessories/kinect-for-xbox-one)
+- [Mesa SwissRanger 4500](http://www.mesa-imaging.ch/products/sr4500/)
+
 **Computer Manufacturers:**
+
 - Axiomtek Fanless:
      - [IPC912-213-FL](http://us.axiomtek.com/Default.aspx?MenuId=Products&FunctionId=ProductView&ItemId=7444&upcat=261)
      - [IPC932-230-FL](http://us.axiomtek.com/Default.aspx?MenuId=Products&FunctionId=ProductView&ItemId=7545&upcat=261)
@@ -42,6 +49,6 @@ Note: For any computer being used in the OpenPtrack system we suggest these hard
 
 - [Kinect v1 - 1/4-20 Mount](http://www.monoprice.com/Product?p_id=8682&catargetid=320013720000066114&cadevice=c&kpid=108682&gclid=Cj0KEQjwmLipBRC59O_EqJ_E0asBEiQATYdNh2CZOkHuAMUaFKSUPQ_OTOkFkdZk6OJCBlfh4l1txBQaAgR08P8HAQ)
 - [Manfrotto 492 Ball head for SwissRanger](http://www.manfrotto.com/492-micro-ball-head)
-- Harting Male M12 to Female Ethernet Adapter for SwissRanger
+- [Harting Male M12 to Female Ethernet Adapter for SwissRanger](https://b2b.harting.com/ebusiness/app/displayApp/(fwrd=frwd0&layout=7.0-12_132_124_140_130_1&uiarea=1&carea=0001350551&cquery=21033711420&citem=00013505510001360359&zSearchCategory=zPartnrs)/.do?rf=y)
 - Camera mounts or tripods to mount the imagers
 - VGA or DVI KVM
