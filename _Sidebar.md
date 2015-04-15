@@ -3,6 +3,7 @@
 ###[Deployment Guide](https://github.com/OpenPTrack/open_ptrack/wiki/Deployment-Guide)
 1. [Tested Hardware](https://github.com/OpenPTrack/open_ptrack/wiki/Tested-Hardware)
 2. [Network Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Network-Configuration)
+3. [Imager Mounting and Placement](Note: The SwissRanger is on a second network interface (NIC) card, allowing it to be on a separate subnet)
 
 ### How to build and run an OpenPTrack system:
 1. [Overview](http://github.com/OpenPTrack/open_ptrack/wiki/Overview)
