@@ -10,6 +10,6 @@ If your installation is temporary using the [Manfrotto 1004BAC](http://www.manfr
 
 **Permanent Installation**
 
-For permanent installations, using camera mounts with integrated ball heads will give you the most flexibility for modifying the sensor’s FOV after installation, such as the Manfrotto 356.
+For permanent installations, using camera mounts with integrated ball heads will give you the most flexibility for modifying the sensor’s FOV after installation, such as the [Manfrotto 356](http://www.manfrotto.com/wall-mount-camera-support).
  
 Kinect Wall Mounted:
