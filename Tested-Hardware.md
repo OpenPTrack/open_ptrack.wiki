@@ -8,7 +8,7 @@ Note: For any computer being used in the OpenPtrack system we suggest these hard
 - 40GB Internal Hard drive, SSD if possible
 - NVIDIA GPU
 
-**Imagers**
+**Imagers:**
 
 - Kinect v1
 - [Kinect v2](http://www.xbox.com/en-US/xbox-one/accessories/kinect-for-xbox-one)
@@ -52,3 +52,12 @@ Note: For any computer being used in the OpenPtrack system we suggest these hard
 - [Harting Male M12 to Female Ethernet Adapter for SwissRanger](https://b2b.harting.com/ebusiness/app/displayApp/(fwrd=frwd0&layout=7.0-12_132_124_140_130_1&uiarea=1&carea=0001350551&cquery=21033711420&citem=00013505510001360359&zSearchCategory=zPartnrs)/.do?rf=y)
 - Camera mounts or tripods to mount the imagers
 - VGA or DVI KVM
+
+**Cables To have on Hand:**
+
+- Bulk Cat-5e/Cat-6
+- Extension Cords
+- Cube Taps
+- Extra USB A to B Cables
+- Power Strips
+- IEC Cables
