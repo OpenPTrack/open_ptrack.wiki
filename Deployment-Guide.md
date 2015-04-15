@@ -13,8 +13,8 @@ Note: For any computer being used in the OpenPtrack system we suggest these hard
 - NVIDIA GPU
 
 **Computer Manufacturers Tested Successfully:**
-- Axiomtek Fanless
-     -IPC912-213-FL
-     -IPC932-230-FL
+- Axiomtek Fanless:
+     -[IPC912-213-FL](http://us.axiomtek.com/Default.aspx?MenuId=Products&FunctionId=ProductView&ItemId=7444&upcat=261)
+     -[IPC932-230-FL](http://us.axiomtek.com/Default.aspx?MenuId=Products&FunctionId=ProductView&ItemId=7545&upcat=261)
 - Shuttle
      -SZ87R6
