@@ -27,3 +27,12 @@ Note: For any computer being used in the OpenPtrack system we suggest these hard
      - [EnGenius EAP600](http://www.engeniustech.com/business-networking/indoor-access-points-client-bridges/16598-eap600-new)
 - Power Conditioner
      - [Furman PL-PLUS C 15 Amp](http://www.furmansound.com/product.php?div=01&id=PL-PLUSC)
+
+**USB Cable Extenders:**
+
+- USB 2.0 over Ethernet Extenders
+     - [Gefen EXT-USB2-0-LR](http://www.gefen.com/kvm/ext-usb2.0-lr.jsp?prod_id=5529)
+     - [Black Box IC400A](http://www.blackbox.com/Store/Detail.aspx/USB-Ultimate-Extender-over-UTP-4-Port/IC400A)
+- USB 3.0 Extension Cables
+     - Tripp Lite U328-025 (25ft)
+     - SIIG USB JU-CB0811-S1 (20meters)
