@@ -23,7 +23,7 @@ Note: For any computer being used in the OpenPtrack system we suggest these hard
      - [Netgear JGS516](http://support.netgear.com/product/JGS516)
      - [Netgear GS116E](http://support.netgear.com/product/gs116e)
 - Access Point
-     - Ubiquiti UAP-LR-US
-     - EnGenius EAP600
+     - [Ubiquiti UAP-LR-US](https://www.ubnt.com/unifi/unifi-ap/)
+     - [EnGenius EAP600](http://www.engeniustech.com/business-networking/indoor-access-points-client-bridges/16598-eap600-new)
 - Power Conditioner
-     - Furman PL-PLUS C 15 Amp
+     - [Furman PL-PLUS C 15 Amp](http://www.furmansound.com/product.php?div=01&id=PL-PLUSC)
