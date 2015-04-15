@@ -33,3 +33,6 @@ In this way you can change the detection settings interactively, while someone w
 
 **Note:** Any changes in this GUI are not saved – they must be manually updated in the appropriate file per host and sensor.
 
+**Calibration Refinement:**
+
+We have also found that running calibration refinement, roslaunch opt_calibration opt_calibration_refinement.launch, after each new calibration is essential to having all the sensors have a uniform, flat, ground plane, and helps reduce ghost and/or spurious tracks. Note this can be attempted **once** per calibration. 
