@@ -1,13 +1,5 @@
 ### [About OpenPTrack](http://github.com/OpenPTrack/open_ptrack/wiki)
 
-###[Deployment Guide](https://github.com/OpenPTrack/open_ptrack/wiki/Deployment-Guide)
-1. [Tested Hardware](https://github.com/OpenPTrack/open_ptrack/wiki/Tested-Hardware)
-2. [Network Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Network-Configuration)
-3. [Imager Mounting and Placement](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Mounting-and-Placement)
-4. [Calibration Deployment](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-Deployment)
-5. [Sensor Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings)
-6. [Troubleshooting](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting-Deployment)
-
 ### How to build and run an OpenPTrack system:
 1. [Overview](http://github.com/OpenPTrack/open_ptrack/wiki/Overview)
 2. [Installation](http://github.com/OpenPTrack/open_ptrack/wiki/Installation-Guide)
@@ -27,6 +19,14 @@
 7. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
 
 ### [Troubleshooting](http://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting)
+
+###[Deployment Guide](https://github.com/OpenPTrack/open_ptrack/wiki/Deployment-Guide)
+1. [Tested Hardware](https://github.com/OpenPTrack/open_ptrack/wiki/Tested-Hardware)
+2. [Network Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Network-Configuration)
+3. [Imager Mounting and Placement](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Mounting-and-Placement)
+4. [Calibration Deployment](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-Deployment)
+5. [Sensor Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings)
+6. [Troubleshooting](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting-Deployment)
 
 ### [How to use the tracking data](http://github.com/OpenPTrack/open_ptrack/wiki/Using The Data)
 
