@@ -18,4 +18,4 @@ Follow us on Twitter: [@openptrack](https://twitter.com/openptrack).
 
 # Guides
 
-See documentation on our [github wiki](https://github.com/OpenPTrack/open_ptrack/wiki). 
+See further documentation in the navigation bar to the right. 
