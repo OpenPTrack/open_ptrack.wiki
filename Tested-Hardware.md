@@ -13,7 +13,7 @@ Note: For any computer being used in the OpenPtrack system we suggest these hard
 
 **Imagers:**
 
-- Kinect v1
+- Kinect v1 for XBox 360
 - [Kinect v2](http://www.xbox.com/en-US/xbox-one/accessories/kinect-for-xbox-one)
 - [Mesa SwissRanger 4500](http://www.mesa-imaging.ch/products/sr4500/)
 
