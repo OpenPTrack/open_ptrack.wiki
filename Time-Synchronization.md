@@ -16,7 +16,7 @@ First, install NTP:
 
 Then, edit the client & server configuration files. 
 
-**We have successfully used two NTP configurations. The first configuration has been used in smaller networks, five or less CPUs. This configuration also normalizes the time on each CPU faster; the offset converges quickly. The second configuration has been used in larger networks, above five CPUs. This configuration is more stable over the larger network, the offset is less likely to drift, but the time across the network take longer to converge. Either configuration can be used in any configuration regardless:** 
+**We have successfully used two NTP configurations. The first configuration has been used in smaller networks, five or less CPUs. This configuration also normalizes the time on each CPU faster; the offset converges quickly. The second configuration has been used in larger networks, above five CPUs. We have found this configuration to be more stable over larger networks, the offset is less likely to drift, but the time across the network takes longer to converge. Either configuration can be used in any configuration interchangeably if you find one configuration to work better in your installation:** 
 
 ## Configuration 1:
 
@@ -55,7 +55,7 @@ The client `ntp.conf` needs to be added to all other non-master nodes.
 
 ## Configuration 2
 
-**Server**
+**Server /etc/ntp.conf**
 
     driftfile /var/lib/ntp/ntp.drift
     
@@ -92,6 +92,55 @@ The client `ntp.conf` needs to be added to all other non-master nodes.
     # Needed for ntpq if we use restrict default ignore
     restrict 127.0.0.1
     restrict ::1
+
+**N.B:** In the above configuration two portions of the code need to be changed:
+
+ ### One
+    # Do not use a low minpoll/maxpoll, to keep things typical to outside world
+    server time1.ucla.edu iburst
+    server time2.ucla.edu iburst
+The two UCLA NTP servers should be changed to the closest NTP servers to where your installation is located.
+
+### Two 
+    peer 192.168.100.102 minpoll 4 maxpoll 6 iburst
+    peer 192.168.100.103 minpoll 4 maxpoll 6 iburst
+    peer 192.168.100.104 minpoll 4 maxpoll 6 iburst
+    peer 192.168.100.105 minpoll 4 maxpoll 6 iburst
+    peer 192.168.100.106 minpoll 4 maxpoll 6 iburst
+The peers should reflect the CPUs in your network that are not acting as the client machine. The network this reflects has six CPUs the master's IP address is 192.168.100.101, the peers IP addresses are 192.168.100.102 - .106.
+
+**Client /etc/ntp.conf**
+    #/etc/ntp.conf, configuration for ntpd; see ntp.conf(5) for help
+    
+    driftfile /var/lib/ntp/ntp.drift
+    
+    # Enable this if you want statistics to be logged.
+    statsdir /var/log/ntpstats/
+    statistics loopstats peerstats clockstats
+    filegen loopstats file loopstats type day enable
+    filegen peerstats file peerstats type day enable
+    filegen clockstats file clockstats type day enable
+    
+    # Restrict what we listen to
+    restrict default ignore
+    
+    # We are a peer so allow devices on the subnet to modify
+    restrict 192.168.100.0 mask 255.255.255.0
+    
+    # Local users may interrogate the ntp server more closely.
+    # Needed for ntpq if we use restrict default ignore
+    restrict 127.0.0.1
+    restrict ::1
+    
+    # Sync with our peers
+    ## NOTE THIS MUST BE EDITED PER MACHINE
+    ## TO LIST OTHER PEERS, THIS IS AN EXAMPLE
+    ## FOR 102
+    peer 192.168.100.101 minpoll 4 maxpoll 6 iburst
+    peer 192.168.100.103 minpoll 4 maxpoll 6 iburst
+    peer 192.168.100.104 minpoll 4 maxpoll 6 iburst
+    peer 192.168.100.105 minpoll 4 maxpoll 6 iburst
+    peer 192.168.100.106 minpoll 4 maxpoll 6 iburst
     
 **OK, configuration is complete.** But to confirm synchronization (after configuration): 
     
