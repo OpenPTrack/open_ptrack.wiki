@@ -35,7 +35,7 @@ Additionally, a launch file with the name `detection_node_<sensor_id>.launch` is
 
 ## 1. Perform multi-sensor calibration.
 
-The calibration initialization described above creates a main launch file for calibration (`opt_calibration_master.launch`) to be run on the master PC and a launch file for every sensor (`sensor_<sensor_id>.launch`) which launches the driver for the sensor with `id: "<sensor_id>"`.
+The calibration initialization described above creates a main launch file for calibration (`opt_calibration_master.launch`) to be run on the master PC and a launch file for every sensor (`sensor_<sensor_id>.launch`) which launches the driver for the sensor with `id: "<sensor_id>"`. the `sensor_id` was set per machine in the `camera_network.yaml`.
 
 To perform the multi-sensor calibration, run (on the master PC):
 
