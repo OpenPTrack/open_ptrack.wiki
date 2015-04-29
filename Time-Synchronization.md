@@ -4,9 +4,84 @@ Currently, detections must have a window of no greater than 1 video frame (at 30
 
 A common symptom of poor host synchronization is 'splitting' - that is, one person being shown as two detections. 
 
-Historically we've used this procedure for time synchronization:
-https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#time-synchronization
+### Time Synchronization
 
-We are currently testing improvements, as well as making the tracking process more robust to timing differences between detection nodes, and will update documentation after more thorough testing. 
+OpenPTrack multi-camera integration requires time synchronization on every host CPU. 
+For the target platform (Ubuntu), using NTP in the following configuration is recommended. 
+Once a machine is chosen to be the server, the other CPUs will listen for time synchronization. 
 
-More to come. 
+First, install NTP:
+
+    sudo apt-get install ntp
+
+Then, edit the client & server configuration files as follows:
+
+**server: /etc/ntp.conf:**
+
+    server 0.north-america.pool.ntp.org iburst
+    server 127.127.1.0
+    fudge 127.127.1.0 stratum 10
+    …  (skip ahead in file until you see ‘restrict’ - make sure following is only uncommented)
+    restrict 192.168.100.0 mask 255.255.255.0 nomodify notrap
+    …. (skip ahead in file until you see ‘restrict’ - make sure following is only uncommented)
+    broadcast 192.168.100.255
+
+For other nodes to sync to this master, and if the master is not online, comment out the first external server. Please note that this assumes a 192.168.100.X network (if necessary, change the broadcast to match the network).
+
+**client: /etc/ntp.conf:**
+
+There is a lot of other "stuff" on the client that has to be removed. Some settings interfere with the ultimately simple goal of syncing the slave/client to a master on the LAN. To that end, replace the `/etc/ntp.conf` file entirely with the following:
+
+    # /etc/ntp.conf, configuration for ntpd; see ntp.conf(5) for help
+    driftfile /var/lib/ntp/ntp.drift
+    # Enable this if you want statistics to be logged.
+    #statsdir /var/log/ntpstats/
+    statistics loopstats peerstats clockstats
+    filegen loopstats file loopstats type day enable
+    filegen peerstats file peerstats type day enable
+    filegen clockstats file clockstats type day enable
+    # Specify one or more NTP servers.
+    server 192.168.100.101 iburst
+    disable auth
+    broadcastclient
+
+192.168.100.101 must be changed to the IP of the chosen master / LAN time server. 
+
+The client `ntp.conf` needs to be added to all other non-master nodes. 
+
+**OK, configuration is complete.** But to confirm synchronization (after configuration): 
+
+NTP reconciliation is gradual, but the `iburst` setting above accelerates convergence to 5-10 seconds. Although not necessary, if impatient: 
+
+    sudo service ntp stop
+    sudo ntpd -gq
+    sudo service ntp start
+   
+And while also not necessary, to start every time on system start (which will add a few seconds to boot time), in `/etc/rc.local`, put:
+
+    /etc/init.d/ntp stop
+    until ping -nq -c3 8.8.8.8; do
+    echo "Waiting for network..."
+    done
+    ntpd -gq
+    /etc/init.d/ntp start )&
+
+Regardless, to confirm time synchronization, per host type:
+
+    ntpq --peers
+
+The master should display the following or similar:
+
+     	remote       	refid  	st t when poll reach   delay   offset  jitter
+    ==============================================================================
+    *0.north-america.p  .GPS.        	1 u	8   64  377   25.118   -2.756   2.843
+     LOCAL(0)    	.LOCL.      	10 l 1164   64	0	0.000	0.000   0.000
+     192.168.100.255 .BCST.      	16 u	-   64	0	0.000	0.000   0.000
+
+Peers should display the following or similar:
+
+    	remote       	refid  	st t when poll reach   delay   offset  jitter
+    ==============================================================================
+    *opt-node-4.loca 164.67.62.199	2 u	2   64   37	0.078   -1.867   1.670
+
+**Phew! Nodes are now synced.** It was worth the effort: The better the synchronization, the better the tracking. 
