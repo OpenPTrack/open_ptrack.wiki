@@ -1,3 +1,5 @@
+This section will describe how to install OpenPTrack and the associated ROS software
+
 ## Ubuntu 14.04 (64-bit, desktop version)
 
 The following steps will install both [ROS](http://ros.org) ([Indigo](http://wiki.ros.org/indigo) and [OpenPTrack](http://openptrack.org) on your PC. The installation process takes about 30 minutes per CPU.
