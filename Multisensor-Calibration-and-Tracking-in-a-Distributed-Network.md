@@ -33,7 +33,7 @@ Additionally, a launch file with the name `detection_node_<sensor_id>.launch` is
 
 **We are ready to calibrate!**
 
-## 2. Perform multi-sensor calibration.
+## 1. Perform multi-sensor calibration.
 
 The calibration initialization described above creates a main launch file for calibration (`opt_calibration_master.launch`) to be run on the master PC and a launch file for every sensor (`sensor_<sensor_id>.launch`) which launches the driver for the sensor with `id: "<sensor_id>"`.
 
