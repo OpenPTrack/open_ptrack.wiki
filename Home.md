@@ -18,7 +18,7 @@ Follow us on Twitter: [@openptrack](https://twitter.com/openptrack).
 
 # Guides
 
-See further documentation in the navigation bar to the right. 
+For further documentation, please see the navigation bar to the right. 
 
 # Contributing to OpenPTrack
 
