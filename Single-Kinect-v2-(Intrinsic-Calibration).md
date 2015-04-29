@@ -65,7 +65,7 @@ Create the folder that contains Kinect 2 calibration data:
      roscd kinect2_bridge
      mkdir pdata/<serial>
 
-The <serial> is the serial number of the Kinect 2 sensor. You can read it in the console output
+The      '<serial>' is the serial number of the Kinect 2 sensor. You can read it in the console output
 after launching the driver:
      
      roslaunch kinect2_bridge kinect2_bridge.launch
