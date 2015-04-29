@@ -96,17 +96,21 @@ The client `ntp.conf` needs to be added to all other non-master nodes.
 **N.B:** In the above configuration two portions of the code need to be changed:
 
  ### One
+
     # Do not use a low minpoll/maxpoll, to keep things typical to outside world
     server time1.ucla.edu iburst
     server time2.ucla.edu iburst
+
 The two UCLA NTP servers should be changed to the closest NTP servers to where your installation is located.
 
 ### Two 
+
     peer 192.168.100.102 minpoll 4 maxpoll 6 iburst
     peer 192.168.100.103 minpoll 4 maxpoll 6 iburst
     peer 192.168.100.104 minpoll 4 maxpoll 6 iburst
     peer 192.168.100.105 minpoll 4 maxpoll 6 iburst
     peer 192.168.100.106 minpoll 4 maxpoll 6 iburst
+
 The peers should reflect the CPUs in your network that are not acting as the client machine. The network this reflects has six CPUs the master's IP address is 192.168.100.101, the peers IP addresses are 192.168.100.102 - .106.
 
 **Client /etc/ntp.conf**
