@@ -90,7 +90,7 @@ and change the Topic to:
 
      /kinect2_head/depth_lowres/points
 
-Now the color data and the depth points (the point cloud) should be aligned. If they are not you intrinsic calibration was **not** successful and it will need to be redone.  
+Now the color data and the depth points (the point cloud) should be aligned. If they are not your intrinsic calibration was **not** successful and it will need to be redone.  
 
 
      
