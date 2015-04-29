@@ -111,7 +111,7 @@ The two UCLA NTP servers should be changed to the closest NTP servers to where y
     peer 192.168.100.105 minpoll 4 maxpoll 6 iburst
     peer 192.168.100.106 minpoll 4 maxpoll 6 iburst
 
-The peers should reflect the CPUs in your network that are not acting as the client machine. The network this reflects has six CPUs the master's IP address is 192.168.100.101, the peers IP addresses are 192.168.100.102 - .106.
+The peers should reflect the CPUs in your network that are not acting as the server machine. The network this reflects has six CPUs the master's IP address is 192.168.100.101, the peers IP addresses are 192.168.100.102 - .106.
 
 **Client /etc/ntp.conf**
     #/etc/ntp.conf, configuration for ntpd; see ntp.conf(5) for help
