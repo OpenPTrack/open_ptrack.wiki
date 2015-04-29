@@ -1,12 +1,12 @@
-## Publishing UDP data from OpenPTrack
+## UDP track data format 
 
-OpenPTrack detects and tracks people in a space. It broadcasts these 'tracks' via UDP, to the port and IP address listed in the configuration file [opt_utils/conf/json_udp.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/opt_utils/conf/json_udp.yaml).
+OpenPTrack detects and tracks people in a space. It sends these 'tracks' via UDP, to the port and IP address listed in the configuration file [opt_utils/conf/json_udp.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/opt_utils/conf/json_udp.yaml).  
 
-A single data track should appear as:
+A single track will appear as:
 
 `"{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"\/world"},"tracks":   [{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837}]}"`
 
-To view JSON tracking data on tracking host:
+To view JSON tracking data on the host running the tracking process:
 
     roslaunch opt_utils udp_listener.launch
 
@@ -22,7 +22,7 @@ Please see [docs/assets/udp_example.py](https://github.com/OpenPTrack/open_ptrac
 
 Please see [docs/assets/node-ptrack.js](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/node-ptrack.js) for a basic example of using Node.js. All parsing is done in the client. 
 
-### Receiving UDP data in Touch Designer
+### Receiving UDP data in TouchDesigner
 
 One can use a `Script DAT` to receive data and populate a DAT, or similarly for CHOP. 
 
@@ -36,13 +36,9 @@ Please see [docs/assets/p5_opt_udp.pde](https://github.com/OpenPTrack/open_ptrac
 
 ## Publishing and Receiving Data over Named Data Networking (NDN)
 
-see [Ros 2 NDN publisher](https://github.com/OpenPTrack/ndn-opt/tree/master/publisher) for a ROS plugin to publish tracking data over NDN ([More Information](http://named-data.net))
+Please see [Ros 2 NDN publisher](https://github.com/OpenPTrack/ndn-opt/tree/master/publisher) for a ROS plugin to publish tracking data over NDN ([More Information](http://named-data.net))
 
-### Contributing to OpenPTrack
-
-OpenPTrack is open source project. If you find optimizations or there is a feature you'd like to contribute, make a branch for your feature, and submit a pull request. 
-
-## Track Format Detail 
+## Track Format Detail (incomplete) 
 
 ID is the 'person ID'. It does not wrap, and has a 32 bit INT - so it's maximum value is 2147483647. 
 
@@ -70,3 +66,7 @@ UDP data are also subject to the "tracking filter" node, which adds a further pa
 
 With this parameter you can choose for how long you want to see "not visible" tracks in the UDP data ("not visible" means with no detection associated at the current frame). If a track is not visible, what is published is its predicted position.
 This parameter does not influence tracking, but only UDP data. Tracking can still continue to estimate where a person should be for "sec_before_old" seconds (hoping to find it again), but you could want to remove tracks that are not visible for more than "track_lifetime_with_no_detections" from visualization and the UDP data.
+
+### Contributing to OpenPTrack
+
+OpenPTrack is open source project. If you find optimizations or there is a feature you'd like to contribute, make a branch for your feature, and submit a pull request. 
