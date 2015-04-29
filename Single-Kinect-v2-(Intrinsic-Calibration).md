@@ -28,4 +28,7 @@ all the operations described in this guide.**
 Move the checkerboard at different positions and distances from the sensor making sure that the
 checkerboard is correctly detected, that is some colored lines appear on the checkerboard.
 
-**5. End Color Calibration:** Kill the color calibration process.
+**5. End Color Calibration:** Kill the color calibration process. The files are automatically saved to the ~/tmp/ folder.
+
+**6. Calibrate Infrared**
+     rosrun kinect2_calibration kinect2_calibration record ir chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
