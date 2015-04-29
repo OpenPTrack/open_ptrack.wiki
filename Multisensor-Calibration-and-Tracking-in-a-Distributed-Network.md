@@ -15,9 +15,7 @@ The entire procedure can be summed up with the following steps:
 
 It is also important to ensure time synchronization between hosts. See instructions [here](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
 
-## 1. Modify The .bashrc
 
-Every sensor should be connected to a PC on the same Gigabit Ethernet network. One PC will be the master, where the calibration code and the tracking code will run, while the other PCs will run the sensor drivers (during calibration), and the people detection code (during distributed detection and tracking). To allow communication between software nodes in different computers, the environment variable ROS_MASTER_URI on every client PC must be set to the IP address of the master PC. Additionally, the ROS_IP and ROS_PC_NAME environment variables must be set on every PC. This can be done temporarily on a terminal by typing the following commands:
 
 
 
