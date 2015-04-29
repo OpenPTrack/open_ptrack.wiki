@@ -93,9 +93,9 @@ The client `ntp.conf` needs to be added to all other non-master nodes.
     restrict 127.0.0.1
     restrict ::1
 
-**N.B:** In the above configuration two portions of the code need to be changed:
+**N.B:** In the above configuration three portions of the code need to be changed:
 
- ### One
+### One
 
     # Do not use a low minpoll/maxpoll, to keep things typical to outside world
     server time1.ucla.edu iburst
@@ -112,6 +112,17 @@ The two UCLA NTP servers should be changed to the closest NTP servers to where y
     peer 192.168.100.106 minpoll 4 maxpoll 6 iburst
 
 The peers should reflect the CPUs in your network that are not acting as the server machine. The network this reflects has six CPUs the master's IP address is 192.168.100.101, the peers IP addresses are 192.168.100.102 - .106.
+
+### Three
+
+
+     # We are the master, so listen on the subnet but no modification
+     restrict 192.168.100.0 mask 255.255.255.0 
+
+The 192.168.100.0, should reflect the subnet that your network is set to, i.e, if your subnet is .0 your code will be:
+
+     # We are the master, so listen on the subnet but no modification
+     restrict 192.168.0.0 mask 255.255.255.0 
 
 **Client /etc/ntp.conf**
     #/etc/ntp.conf, configuration for ntpd; see ntp.conf(5) for help
