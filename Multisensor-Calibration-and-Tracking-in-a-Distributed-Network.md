@@ -68,9 +68,13 @@ network:
 ```
 
 **N.B.:** Pay particular attention to the leading spaces. Do not use Tab.
+
 **N.B. #2:**: 
+
        - pc: "PC1-Example"
+
 needs to match the .bashrc
+
       ROS_PC_NAME=
 
 A PC is added to the network with the parameter `pc: "<ROS_PC_NAME>"` preceded by a minus that indicates that it belongs to a list (see yaml documentation above). In this case, `<ROS_PC_NAME>` must match the name given to the PC in Step 1.
