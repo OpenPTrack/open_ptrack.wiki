@@ -1,4 +1,4 @@
-**N.B.: The Kinect v2 currently only supported by the Development branch of OpenPTrack.**
+**N.B.: The Kinect v2 is currently only supported by the Development branch of OpenPTrack.**
 
 This section describes how to intrinsically calibrate a single Kinect v2. This information will be used by the OpenPTrack master to determine distortion of this Kinect v2. This should be done to each Kinect v2 in your OpenPTrack network:
 
