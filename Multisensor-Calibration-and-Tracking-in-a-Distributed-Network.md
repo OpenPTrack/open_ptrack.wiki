@@ -1,3 +1,7 @@
+# File Configuration
+
+This section will describe how to configure a few OpenPTrack files that will allow each node to communicate properly across the network, and identify their associated imager.
+
 **Let's start!**
 
 The entire procedure can be summed up with the following steps:
