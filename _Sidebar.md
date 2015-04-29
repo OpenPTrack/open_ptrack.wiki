@@ -24,7 +24,7 @@
 1. [Tested Hardware](https://github.com/OpenPTrack/open_ptrack/wiki/Tested-Hardware)
 2. [Network Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Network-Configuration)
 3. [Imager Mounting and Placement](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Mounting-and-Placement)
-4. [Calibration Deployment](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-Deployment)
+4. [Calibration in Practice](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-in-Practice)
 5. [Sensor Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings)
 6. [Troubleshooting](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting-Deployment)
 
