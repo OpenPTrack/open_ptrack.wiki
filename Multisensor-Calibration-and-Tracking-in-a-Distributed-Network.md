@@ -17,7 +17,7 @@ It is also important to ensure time synchronization between hosts. See instructi
 
 
 
-Now that a custom camera_network.yaml has been created, the files must be distributed to all the nodes, so the network can be calibrated. 
+Now that you have updated the camera_network.yaml and your .bashrc per the [pre-calibration configuration guide](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration), the files must be distributed to all the nodes, so the network can be calibrated. 
 
 To create launch files needed for calibration, run the following on the master PC:
 
