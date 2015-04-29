@@ -84,7 +84,7 @@ The client `ntp.conf` needs to be added to all other non-master nodes.
     peer 192.168.100.106 minpoll 4 maxpoll 6 iburst
 
     # We are the master, so listen on the subnet but no modification
-    restrict 192.168.100.0 mask 255.255.255.0 nomodify notrap
+    restrict 192.168.100.0 mask 255.255.255.0 
 
     # Local users may interrogate the ntp server more closely.
     # Needed for ntpq if we use restrict default ignore
