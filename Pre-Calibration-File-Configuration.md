@@ -1,5 +1,5 @@
 # File Configuration
-This section will explain how to modify a few files that need to be configured per your OpenPtrack network's subnet, computer count, and imager configuration. 
+This section will describe how to configure a few OpenPTrack files that will allow each node to communicate properly across the network, and identify their associated imager.
 
 ## 1. Modify The .bashrc
 
