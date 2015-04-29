@@ -1,8 +1,8 @@
 # Sensor Settings
 
-Now that your camera network is calibrated, all sensors share the same coordinate space. We will now focus on camera detection, so they can contribute robust detections to the tracking process. Before we start the detection processes, let’s first explore how we can tune detection parameters as needed.
+Now that your camera network is calibrated, all sensors share the same coordinate space. We will now focus on configuring each camera's detection process, so they can contribute robust detections to the tracking process. Let’s first explore how we can tune the parameters as needed.
  
-The default detection parameters will almost always work well enough to get detection and tracking working. Yet to get OpenPTrack to work as well as possible, detection settings will require customization for your space and network.
+The default detection parameters will almost always work well enough to get detection and tracking working. Yet to get OpenPTrack to work as well as possible, the parameters will require customization for your space and network.
 
 Each camera has a range of parameters in: 
 
@@ -25,7 +25,7 @@ Make it smaller (-2, 0, 1, etc) to make it more sensitive to people.  Again, too
 
 In each case, the correct setting is one that generates dense/consistent detections when someone is in the space, and no detections whatsoever when the space is unoccupied. 
 
-There is a way to ‘explore’ and change these parameters in realtime, rather than change the config file and restart the sensor to see the result. 
+There is a way to ‘explore’ and change these parameters in real-time, rather than change the config file and restart the sensor to see the result. 
 
     rosrun rqt_reconfigure rqt_reconfigure
 
