@@ -4,7 +4,7 @@
 1. [Overview](http://github.com/OpenPTrack/open_ptrack/wiki/Overview)
 2. [Installation](http://github.com/OpenPTrack/open_ptrack/wiki/Installation-Guide)
 3. [Configuration](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network#1-connect-every-pc-to-the-network-and-configure-them)
-4. [NTP Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/NTP-Configuration)
+4. [Time Synchronization](https://github.com/OpenPTrack/open_ptrack/wiki/Time Synchronization)
 5. [Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration)
     * [Single Kinect](http://github.com/OpenPTrack/open_ptrack/wiki/Single-Kinect-(Intrinsic-Calibration))
     * [Single Swiss Ranger](https://github.com/OpenPTrack/open_ptrack/wiki/Single-Swiss-Ranger-(Intrinsic-Calibration))
