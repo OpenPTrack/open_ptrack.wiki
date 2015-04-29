@@ -56,8 +56,7 @@ checkerboard is correctly detected. The checkerboard is being detected correctly
 
 **12. Color-IR Calibration:**
 
-     rosrun kinect2_calibration kinect2_calibration calibrate sync
-chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
+     rosrun kinect2_calibration kinect2_calibration calibrate sync chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
 
 **13. Move The Calibration Files to the Correct Location:**
 
