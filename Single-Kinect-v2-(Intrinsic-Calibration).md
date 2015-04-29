@@ -77,4 +77,20 @@ At startup, you should see a line similar to this one:
 Copy calibration results from the temporary folder to this folder:
 
      cp ~/tmp/calib_color.yaml ~/tmp/calib_ir.yaml ~/tmp/calib_pose.yaml ~/workspace/ros/catkin/src/iai_kinect2/kinect2_bridge/data/<serial>/
+
+**14.  Verify the Calibration:**
+
+     rviz rivz
+
+Now in Rviz change the Fixed Frame to:
+
+     kinect2_head_rgb_optical_frame
+
+and change the Topic to:
+
+     /kinect2_head/depth_lowres/points
+
+Now the color data and the depth points (the point cloud) should be aligned. If they are not you intrinsic calibration was **not** successful and it will need to be redone.  
+
+
      
