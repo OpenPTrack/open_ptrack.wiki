@@ -1,4 +1,4 @@
-**N.B.: The Kinect v2 is currently only supported by the Development branch of OpenPTrack**
+**N.B.: Kinect v2 installation is currently only supported by the Development branch of OpenPTrack**
 
 **Step 1:**
 Install your graphic card drivers (if not already installed), e.g.:
