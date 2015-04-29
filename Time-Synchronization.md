@@ -14,7 +14,9 @@ First, install NTP:
 
     sudo apt-get install ntp
 
-Then, edit the client & server configuration files. We have successfully used two NTP configurations. The first configuration has been used in smaller networks, five or less CPUs. This configuration also normalizes the time on each CPU faster; the offset converges quickly. The second configuration has been used in larger networks, above five CPUs. This configuration is more stable over the larger network, the offset is less likely to drift, but the time across the network take longer to converge. Either configuration can be used in any configuration regardless: 
+Then, edit the client & server configuration files. 
+
+**We have successfully used two NTP configurations. The first configuration has been used in smaller networks, five or less CPUs. This configuration also normalizes the time on each CPU faster; the offset converges quickly. The second configuration has been used in larger networks, above five CPUs. This configuration is more stable over the larger network, the offset is less likely to drift, but the time across the network take longer to converge. Either configuration can be used in any configuration regardless:** 
 
 ## Configuration 1:
 
