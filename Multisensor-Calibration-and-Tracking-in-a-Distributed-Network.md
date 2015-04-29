@@ -9,7 +9,7 @@ The entire procedure can be summed up with the following steps:
 1. Perform multi-sensor calibration refinement based on people detection (optional).
 1. Perform multi-sensor people tracking.
 
-It is also important to ensure time synchronization between hosts. See instructions [here](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#time-synchronization).
+It is also important to ensure time synchronization between hosts. See instructions [here](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
 
 ## 1. Create files for multi-sensor calibration.
 
