@@ -55,7 +55,7 @@ The client `ntp.conf` needs to be added to all other non-master nodes.
 
 ## Configuration 2
 
-**Server /etc/ntp.conf**
+**Server: /etc/ntp.conf**
 
     driftfile /var/lib/ntp/ntp.drift
     
@@ -123,7 +123,7 @@ The 192.168.100.0, should reflect the subnet that your network is set to, i.e, i
      # We are the master, so listen on the subnet but no modification
      restrict 192.168.0.0 mask 255.255.255.0 
 
-**Client /etc/ntp.conf**
+**Client: /etc/ntp.conf**
 
     #/etc/ntp.conf, configuration for ntpd; see ntp.conf(5) for help
     
@@ -179,6 +179,7 @@ The 192.168.100.0, should reflect the subnet that your network is set to, i.e, i
 
 The peers should reflect the CPUs in your network that are not acting as the server machine. The network this reflects has six CPUs the master's IP address is 192.168.100.101, the peer IP addresses are 192.168.100.102 - .106.
 
+
 **OK, configuration is complete.** But to confirm synchronization (after configuration): 
     
 NTP reconciliation is gradual, but the `iburst` setting above accelerates convergence to 5-10 seconds.         Although not necessary, if impatient: 
@@ -195,6 +196,10 @@ And while also not necessary, to start every time on system start (which will ad
     done
     ntpd -gq
     /etc/init.d/ntp start )&
+
+**To verify that NTP has converged:**
+
+##  Configuration 1
 
 Regardless, to confirm time synchronization, per host type:
 
@@ -213,5 +218,23 @@ Peers should display the following or similar:
     	remote       	refid  	st t when poll reach   delay   offset  jitter
     ==============================================================================
     *opt-node-4.loca 164.67.62.199	2 u	2   64   37	0.078   -1.867   1.670
+
+## Configuration 2
+
+One the server machine run:
+
+    ntpq -peers
+
+The master should display the following or similar:
+
+         remote           refid      st t when poll reach   delay   offset  jitter
+    ==============================================================================
+    +time1.ucla.edu  .GPS.            1 u   13   64    7    1.017    1.382   0.132
+    *time2.ucla.edu  .GPS.            1 u   13   64    7    0.677    1.292   0.159
+     o2              192.168.100.101  3 u   18   16    2    2.745  -24.158  62.103
+     o3              192.168.100.101  3 u    1   16    0    0.000    0.000   0.000
+     o4              192.168.100.101  3 u   21   16    2    0.389   65.593  33.983
+     o5              192.168.100.101  3 u    4   16   77    4.893   -5.649  54.487
+     o6              192.168.100.101  3 u    6   16   76    0.357   25.253  15.913
 
 **Phew! Nodes are now synced.** It was worth the effort: The better the synchronization, the better the tracking. 
