@@ -46,7 +46,7 @@ Below is a `camera_network.yaml` file for a network composed of two PCs with two
 ```
 # Camera network parameters
 network:
-  - pc: "PC1"
+  - pc: "PC1-Example"
     sensors:
       - type: kinect1
         id: "Kinect_Left"
@@ -54,9 +54,9 @@ network:
       - type: kinect1
         id: "Kinect_Right"
         serial: "A00345482325021B"
-  - pc: "PC2"
+  - pc: "PC1-Example"
     sensors:
-      - type: kinect1
+      - type: kinect2
         id: "Kinect_PC2"
       - type: sr4500
         id: "SwissRanger"
@@ -67,7 +67,11 @@ network:
         serial_right: "13310959"
 ```
 
-**N.B.:** Pay particular attention to the leading spaces. Do not use Tab. 
+**N.B.:** Pay particular attention to the leading spaces. Do not use Tab.
+**N.B. #2:**: 
+       - pc: "PC1-Example"
+needs to match the .bashrc
+      ROS_PC_NAME=
 
 A PC is added to the network with the parameter `pc: "<ROS_PC_NAME>"` preceded by a minus that indicates that it belongs to a list (see yaml documentation above). In this case, `<ROS_PC_NAME>` must match the name given to the PC in Step 1.
 Then, for each PC, the list of the connected sensors is added with the parameter sensors.
