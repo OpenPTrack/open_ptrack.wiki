@@ -101,7 +101,7 @@ The client `ntp.conf` needs to be added to all other non-master nodes.
     server time1.ucla.edu iburst
     server time2.ucla.edu iburst
 
-The two UCLA NTP servers should be changed to the closest NTP servers to where your installation is located.
+The two UCLA NTP servers should be changed to the closest NTP servers to where your installation is physically located.
 
 ### Two 
 
