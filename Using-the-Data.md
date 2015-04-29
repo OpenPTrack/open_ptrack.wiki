@@ -66,7 +66,3 @@ UDP data are also subject to the "tracking filter" node, which adds a further pa
 
 With this parameter you can choose for how long you want to see "not visible" tracks in the UDP data ("not visible" means with no detection associated at the current frame). If a track is not visible, what is published is its predicted position.
 This parameter does not influence tracking, but only UDP data. Tracking can still continue to estimate where a person should be for "sec_before_old" seconds (hoping to find it again), but you could want to remove tracks that are not visible for more than "track_lifetime_with_no_detections" from visualization and the UDP data.
-
-### Contributing to OpenPTrack
-
-OpenPTrack is open source project. If you find optimizations or there is a feature you'd like to contribute, make a branch for your feature, and submit a pull request. 
