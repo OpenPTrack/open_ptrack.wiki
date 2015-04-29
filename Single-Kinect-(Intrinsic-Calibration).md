@@ -1,4 +1,4 @@
-This section describes how to calibrate a single Kinect v1:
+This section describes how to intrinsically calibrate a single Kinect v1. This information will be used by the larger OpenPTrack network to determine distortion of this Kinect v1. This should be done to each Kinect v1 in your OpenPTrack network:
 
 Intrinsic camera calibration of a single Kinect can be performed with [ROS](http://ros.org) package [camera_calibration](
 http://wiki.ros.org/camera_calibration).
