@@ -1,4 +1,4 @@
-[OpenPTrack](http://openptrack.org/) is an open source project launched in 2013 to create a scalable, multi-camera solution for person tracking to support applications in _education, art, and culture_.
+[OpenPTrack](http://openptrack.org/) is an open source project launched in 2013 to create a scalable, multi-camera solution for person tracking, to support applications in _education, art, and culture_.
 
 Our objective is to enable “creative coders” to create body-based interfaces for large groups of people&mdash;for classrooms, art projects and beyond.
 
