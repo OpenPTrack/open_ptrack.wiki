@@ -31,4 +31,5 @@ checkerboard is correctly detected, that is some colored lines appear on the che
 **5. End Color Calibration:** Kill the color calibration process. The files are automatically saved to the ~/tmp/ folder.
 
 **6. Calibrate Infrared**
+
      rosrun kinect2_calibration kinect2_calibration record ir chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
