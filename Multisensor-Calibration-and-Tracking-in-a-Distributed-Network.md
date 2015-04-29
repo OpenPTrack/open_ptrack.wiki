@@ -35,7 +35,7 @@ or by:
 
      gedit ~/.bashrc
 
-## 1. Create files for multi-sensor calibration.
+## 2. Create files for multi-sensor calibration.
 
 Multi-sensor calibration is performed by running a calibration node in the master PC and a sensor driver in every PC attached to a sensor (one driver node for every sensor). The network must be configured in the `opt_calibration/conf/camera_network.yaml` file. 
 
@@ -69,7 +69,7 @@ network:
 
 **N.B.:** Pay particular attention to the leading spaces. Do not use Tab.
 
-**N.B. #2:**: 
+**N.B. #2:** In the `opt_calibration/conf/camera_network.yaml`: 
 
        - pc: "PC1-Example"
 
