@@ -77,7 +77,8 @@ needs to match the .bashrc
 
       ROS_PC_NAME=
 
-A PC is added to the network with the parameter `pc: "<ROS_PC_NAME>"` preceded by a minus that indicates that it belongs to a list (see yaml documentation above). In this case, `<ROS_PC_NAME>` must match the name given to the PC in Step 1.
+A PC is added to the network with the parameter `pc: "<ROS_PC_NAME>"` preceded by a minus that indicates that it belongs to a list (see yaml documentation above).
+
 Then, for each PC, the list of the connected sensors is added with the parameter sensors.
 For each sensor, two to four parameters can be defined:
 * `type` (mandatory) defines the type of the sensor. It must be `kinect1` for the 1st Kinect version, `kinect2` for the 2nd Kinect version, `sr4500` for Swiss Rangers SR4500, and `stereo_pg` for custom stereo pairs composed of Point Grey cameras. 
