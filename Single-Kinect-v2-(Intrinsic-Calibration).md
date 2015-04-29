@@ -11,7 +11,7 @@ This section describes how to intrinsically calibrate a single Kinect v2. This i
 
      mkdir ~/tmp
 
-**2. Launch Kinect v2 sensor:**
+**2. Launch Kinect v2 Imager:**
 
      roslaunch kinect2_bridge kinect2_bridge.launch
 
