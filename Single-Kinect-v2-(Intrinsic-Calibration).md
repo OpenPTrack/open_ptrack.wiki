@@ -1,4 +1,4 @@
-**N.B.: This currently will only work if you have the Development branch of OpenPTrack installed.**
+**N.B.: The Kinect v2 currently only supported by the Development branch of OpenPTrack.**
 
 This section describes how to intrinsically calibrate a single Kinect v2. This information will be used by the OpenPTrack master to determine distortion of this Kinect v2. This should be done to each Kinect v2 in your OpenPTrack network:
 
@@ -18,3 +18,8 @@ This section describes how to intrinsically calibrate a single Kinect v2. This i
 **3. Calibrate color:**
  
      rosrun kinect2_calibration kinect2_calibration record color chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
+
+**NB: be sure to insert the right checkerboard parameters in this string “chess6x5x0.12” when
+launching the executable. The first two numbers are the number of horizontal and vertical
+chess intersections, while the third number is the size of a square in meters. This is valid for
+all the operations described in this guide.**
