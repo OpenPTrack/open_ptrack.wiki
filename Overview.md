@@ -14,4 +14,4 @@ Sensors currently supported:
 
 # Supported Hardware
 
-We currently have modest systems running well with i7 CPUs, and with 8 GB RAM. Running on hardware from before 2011 is not recommended. OpenPTrack will not compile on a machine with less than 2.7GB RAM. **i7 CPU and 8 GB RAM or greater is preferred.** Having CPU cycles to spare helps to ensure better tracking performance. 
+We currently have modest systems running well with i7 CPUs, and with 8 GB RAM. Running on hardware from before 2011 is not recommended. OpenPTrack will not compile on a machine with less than 2.7GB RAM.  Having CPU cycles to spare helps to ensure better tracking performance.  Details hardware information can be found in the [Deployment Guide's](https://github.com/OpenPTrack/open_ptrack/wiki/Deployment-Guide) [Tested Hardware](https://github.com/OpenPTrack/open_ptrack/wiki/Tested-Hardware) 
