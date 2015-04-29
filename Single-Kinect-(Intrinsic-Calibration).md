@@ -1,4 +1,4 @@
-This section describes how to calibrate a single Kinect v1 network:
+This section describes how to calibrate a single Kinect v1:
 
 Intrinsic camera calibration of a single Kinect can be performed with [ROS](http://ros.org) package [camera_calibration](
 http://wiki.ros.org/camera_calibration).
