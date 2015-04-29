@@ -14,7 +14,9 @@ First, install NTP:
 
     sudo apt-get install ntp
 
-Then, edit the client & server configuration files as follows:
+Then, edit the client & server configuration files. We have successfully used two NTP configurations. The first configuration has been used in smaller networks, five or less CPUs. This configuration also normalizes the time on each CPU faster; the offset converges quickly. The second configuration has been used in larger networks, above five CPUs. This configuration is more stable over the larger network, the offset is less likely to drift, but the time across the network take longer to converge. Either configuration can be used in any configuration regardless: 
+
+## Configuration 1:
 
 **server: /etc/ntp.conf:**
 
@@ -49,9 +51,49 @@ There is a lot of other "stuff" on the client that has to be removed. Some setti
 
 The client `ntp.conf` needs to be added to all other non-master nodes. 
 
-**OK, configuration is complete.** But to confirm synchronization (after configuration): 
+## Configuration 2
 
-NTP reconciliation is gradual, but the `iburst` setting above accelerates convergence to 5-10 seconds. Although not necessary, if impatient: 
+**Server**
+
+    driftfile /var/lib/ntp/ntp.drift
+    
+    # Enable this if you want statistics to be logged.
+    statsdir /var/log/ntpstats/
+    
+    statistics loopstats peerstats clockstats
+    filegen loopstats file loopstats type day enable
+    filegen peerstats file peerstats type day enable
+    filegen clockstats file clockstats type day enable
+    
+    # Specify one or more NTP servers.
+    
+    # Use servers from the NTP Pool Project. Approved by Ubuntu Technical Board
+    # on 2011-02-08 (LP: #104525). See http://www.pool.ntp.org/join.html for
+    # more information.
+    
+    #server 64.67.62.194 iburst
+    
+    # Do not use a low minpoll/maxpoll, to keep things typical to outside world
+    server time1.ucla.edu iburst
+    server time2.ucla.edu iburst
+    
+    peer 192.168.100.102 minpoll 4 maxpoll 6 iburst
+    peer 192.168.100.103 minpoll 4 maxpoll 6 iburst
+    peer 192.168.100.104 minpoll 4 maxpoll 6 iburst
+    peer 192.168.100.105 minpoll 4 maxpoll 6 iburst
+    peer 192.168.100.106 minpoll 4 maxpoll 6 iburst
+
+    # We are the master, so listen on the subnet but no modification
+    restrict 192.168.100.0 mask 255.255.255.0 nomodify notrap
+
+    # Local users may interrogate the ntp server more closely.
+    # Needed for ntpq if we use restrict default ignore
+    restrict 127.0.0.1
+    restrict ::1
+    
+**OK, configuration is complete.** But to confirm synchronization (after configuration): 
+    
+NTP reconciliation is gradual, but the `iburst` setting above accelerates convergence to 5-10 seconds.         Although not necessary, if impatient: 
 
     sudo service ntp stop
     sudo ntpd -gq
