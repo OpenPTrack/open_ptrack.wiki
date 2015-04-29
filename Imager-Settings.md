@@ -1,4 +1,4 @@
-# Sensor Settings
+# Imager Settings
 
 Now that your camera network is calibrated, all sensors share the same coordinate space. We will now focus on configuring each camera's detection process, so they can contribute robust detections to the tracking process. Let’s first explore how we can tune the parameters as needed.
  
