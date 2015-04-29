@@ -23,3 +23,7 @@ This section describes how to intrinsically calibrate a single Kinect v2. This i
 launching the executable. The first two numbers are the number of horizontal and vertical
 chess intersections, while the third number is the size of a square in meters. This is valid for
 all the operations described in this guide.**
+
+**4. Move The Checkerboard:**
+Move the checkerboard at different positions and distances from the sensor making sure that the
+checkerboard is correctly detected, that is some colored lines appear on the checkerboard.
