@@ -15,7 +15,7 @@ This section describes how to intrinsically calibrate a single Kinect v2. This i
 
      roslaunch kinect2_bridge kinect2_bridge.launch
 
-**3. Calibrate color:**
+**3. Color Image Capture:**
  
      rosrun kinect2_calibration kinect2_calibration record color chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
 
@@ -25,11 +25,28 @@ chess intersections, while the third number is the size of a square in meters. T
 all the operations described in this guide.**
 
 **4. Move The Checkerboard:**
-Move the checkerboard at different positions and distances from the sensor making sure that the
-checkerboard is correctly detected, that is some colored lines appear on the checkerboard.
+Move the checkerboard to different positions, angles, and distances from the sensor ensuring that the
+checkerboard is correctly detected. The checkerboard is being detected correctly when different colored lines overlay the checkerboard's image.
 
-**5. End Color Calibration:** Kill the color calibration process. The files are automatically saved to the ~/tmp/ folder.
+**5. End Color Image Capture:** Kill the color calibration process. The files are automatically saved to the ~/tmp/ folder.
 
-**6. Calibrate Infrared**
+**6. Calibrate Color:**
+
+     rosrun kinect2_calibration kinect2_calibration calibrate color chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
+
+**6. Infrared Image Capture:**
 
      rosrun kinect2_calibration kinect2_calibration record ir chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
+
+**7. Move The Checkerboard:**
+Move the checkerboard to different positions, angles, and distances from the sensor ensuring that the
+checkerboard is correctly detected. The checkerboard is being detected correctly when different colored lines overlay the checkerboard's image.
+
+**8. End Infrared Image capture:** Kill the color calibration process. The files are automatically saved to the ~/tmp/ folder.
+
+**9.  Calibrate IR:**
+
+     rosrun kinect2_calibration kinect2_calibration calibrate ir
+chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
+
+
