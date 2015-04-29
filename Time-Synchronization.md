@@ -180,7 +180,7 @@ The 192.168.100.0, should reflect the subnet that your network is set to, i.e, i
 The peers should reflect the CPUs in your network that are not acting as the server machine. The network this reflects has six CPUs the master's IP address is 192.168.100.101, the peer IP addresses are 192.168.100.102 - .106.
 
 
-**OK, configuration is complete.** But to confirm synchronization (after configuration): 
+**OK, configuration is complete.** But to confirm synchronization (After configuration. This will only work on Configuration 1): 
     
 NTP reconciliation is gradual, but the `iburst` setting above accelerates convergence to 5-10 seconds.         Although not necessary, if impatient: 
 
