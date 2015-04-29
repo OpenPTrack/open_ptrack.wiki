@@ -1,3 +1,5 @@
+This section describes how to calibrate a single SwissRanger:
+
 Intrinsic camera calibration of a single Swiss Ranger can be performed with [ROS](http://ros.org) package [camera_calibration](http://wiki.ros.org/camera_calibration).
 
 Calibration requires moving a rigid checkerboard pattern in front of the camera, as suggested by the GUI, until calibration is complete. The checkerboard must be moved and inclined in all directions until all GUI bars become green. Then, intrinsic parameters are computed by pressing the **Calibrate** button. And by pressing **Commit**, all parameters are saved to a file and loaded whenever the driver is launched, in order to use the estimated intrinsic parameters.
