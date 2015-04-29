@@ -22,4 +22,4 @@ See further documentation in the navigation bar to the right.
 
 # Contributing to OpenPTrack
 
-OpenPTrack is open source project. If you find optimizations or there is a feature you'd like to contribute, make a branch for your feature, and submit a pull request. 
+OpenPTrack is open source project. If you discover optimizations, or if there is a feature you'd like to contribute, make a branch for your feature, and submit a pull request. 
