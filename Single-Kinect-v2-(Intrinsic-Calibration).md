@@ -74,3 +74,7 @@ At startup, you should see a line similar to this one:
 
      [Freenect2Impl] found valid Kinect v2 @4:3 with serial 500258141742
 
+Copy calibration results from the temporary folder to this folder:
+
+     cp ~/tmp/calib_color.yaml ~/tmp/calib_ir.yaml ~/tmp/calib_pose.yaml ~/workspace/ros/catkin/src/iai_kinect2/kinect2_bridge/data/<serial>/
+     
