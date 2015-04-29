@@ -54,4 +54,23 @@ checkerboard is correctly detected. The checkerboard is being detected correctly
 
 **11. Move the Checkerboard:** Move the checkerboard at different positions, angles, and distances from the sensor making sure that the checkerboard is correctly detected in both color and IR images, that is in both images the colored lines overlay the checkerboard image. When the checkerboard is detected, images are automatically saved every second to the destination folder (~/tmp).
 
+**12. Color-IR Calibration:**
+     rosrun kinect2_calibration kinect2_calibration calibrate sync
+chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
+
+**13. Move The Calibration Files to the Correct Location:**
+
+Create the folder that contains Kinect 2 calibration data:
+
+     roscd kinect2_bridge
+     mkdir pdata/<serial>
+
+The <serial> is the serial number of the Kinect 2 sensor. You can read it in the console output
+after launching the driver:
+     
+     roslaunch kinect2_bridge kinect2_bridge.launch
+
+At startup, you should see a line similar to this one:
+
+     [Freenect2Impl] found valid Kinect v2 @4:3 with serial 500258141742
 
