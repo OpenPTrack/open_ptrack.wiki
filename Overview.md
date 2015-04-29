@@ -14,4 +14,4 @@ Sensors currently supported:
 
 # Supported Hardware
 
-We currently have modest systems running well with i7 (two sensors) and i5 (one sensor) CPUs, and with 4 GB RAM. Running on hardware from before 2011 is not recommended. OpenPTrack will not compile on a machine with less than 2.7GB RAM. **i7 CPU and 8 GB RAM or greater is preferred.** Having CPU cycles to spare helps to ensure better tracking performance. 
+We currently have modest systems running well with i7 CPUs, and with 8 GB RAM. Running on hardware from before 2011 is not recommended. OpenPTrack will not compile on a machine with less than 2.7GB RAM. **i7 CPU and 8 GB RAM or greater is preferred.** Having CPU cycles to spare helps to ensure better tracking performance. 
