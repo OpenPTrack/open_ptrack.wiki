@@ -1,4 +1,4 @@
-This section will describe how to install OpenPTrack and the associated ROS software
+This section describes how to install OpenPTrack and the necessary dependencies, such as the Robot Operating System (ROS). 
 
 ## Ubuntu 14.04 (64-bit, desktop version)
 
