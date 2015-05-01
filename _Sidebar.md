@@ -5,7 +5,7 @@
 2. [Installation](http://github.com/OpenPTrack/open_ptrack/wiki/Installation-Guide)
 3. [Time Synchronization](https://github.com/OpenPTrack/open_ptrack/wiki/Time Synchronization)
 4. [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration)
-5. [Single Imager Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration)
+5. [Single Imager Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Single-Imager-Calibration-(Intrinsic-Calibration))
 6. [Multiple Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network)
     * [Save Ground Plane](https://github.com/OpenPTrack/open_ptrack/wiki/Recalibration-Maintain-Ground-Plane)
     * [Stereo Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Stereo-Camera)
