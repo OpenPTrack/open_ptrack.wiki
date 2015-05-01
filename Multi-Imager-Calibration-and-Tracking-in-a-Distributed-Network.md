@@ -127,11 +127,7 @@ All parameters used for tracking are in `tracking/conf/tracker_multicamera.yaml`
 
     [ERROR] [1396947072.332131826]: transform exception: Lookup would require extrapolation into the past.
 
-## 5. Optional Calibration Steps
-
-_These are optional steps that will help improve tracking quality. We have found that completing the calibration refinement process is necessary to resolve splitting of tracks in networks that have (5) sensors or more in the network._
-
-### 5.1 Maintain Ground Plane
+## 5. Maintain Ground Plane - _Optional_ 
 
 *Perform a new calibration maintaining the previously-estimated floor.*
 
