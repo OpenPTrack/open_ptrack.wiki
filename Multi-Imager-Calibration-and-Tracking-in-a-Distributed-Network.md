@@ -21,8 +21,6 @@ There are two existing models of the Kinect for XBOX:
 
 N.B.: On any one CPU we have found that it is best practice to only to connect **(1) Kinect** and **(1) Swiss Ranger** for best performance.
 
-# File Configuration
-
 **Let's start!**
 
 The entire procedure can be summed up with the following steps:
