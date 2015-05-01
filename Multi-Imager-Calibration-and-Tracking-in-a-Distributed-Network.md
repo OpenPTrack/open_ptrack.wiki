@@ -66,10 +66,11 @@ Then, for every sensor, run (on the PC attached to that sensor):
 
     roslaunch opt_calibration sensor_<sensor_id>.launch
 
-When two cameras see the checkerboard, the transformation between the two is estimated. Every sensor is then extrinsically calibrated with respect to another sensor, composing a tree of transformations which describe the whole network.
-Every time a camera is calibrated with respect to another camera, a link appears between the two in Rviz. An output is provided in the console, such as: 
+When two cameras see the checkerboard, the transformation between the two is estimated. Every sensor is then extrinsically calibrated with respect to another sensor, composing a tree of transformations which describe the whole network. Every time a camera is calibrated with respect to another camera, a link appears between the two in Rviz. An output is provided in the console, such as: 
 
     /<sensor_id> added to the tree.
+
+To start the calibration process, first show the checkerboard to any of the imagers in the network. Once the imager is added to the tree as described above, then the checkerboard needs to be shown to the imager that was previously added to the tree, and the next closest imager. Once the second imager is added to the tree, either of the two imagers that we added to the tree, that were calibrated to each other, can be used to calibrate the remaining imagers in the network. Meaning, as an imager is added to the tree is can be used to calibrate any remaining imagers in the network.
 
 When all cameras are calibrated, another output appears:
 
