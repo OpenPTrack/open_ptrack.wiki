@@ -23,9 +23,9 @@ All parameters used for tracking are in `tracking/conf/tracker_multicamera.yaml`
 
     [ERROR] [1396947072.332131826]: transform exception: Lookup would require extrapolation into the past.
 
-## 1.1 Perform multi-sensor calibration refinement based on people detection (optional). 
+## 1.1 Perform Multi-Imager Calibration - _Optional_ 
 
-After performing multi-sensor calibration with the checkerboard (Step 3 of this guide), it is possible to perform a refinement of the calibration by exploiting the output of the detection nodes.
+After performing [multi-imager calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Multi-Imager-Calibration-and-Tracking-in-a-Distributed-Network) with the checkerboard (Step 6 of this guide), it is possible to perform a refinement of the calibration by exploiting the output of the detection nodes.
 
 This procedure requires one person to move throughout the entire area where tracking is to be performed.
 
@@ -48,3 +48,5 @@ When the entire area has been covered (more than once), to start the calibration
 The optimization will start, and the refinement matrices will be saved in `registration_<sensor_id>.txt` files in the `opt_calibration/conf` folder. Moreover, a visualizer showing people detections before and after the refinement process should be displayed.
 
 In order to use this refinement at tracking time, be sure that the `calibration_refinement` flag in the `tracking/conf` folder is set to `true`.
+
+More information on the best practices can be found in the Deployment Guide [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings) page
