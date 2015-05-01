@@ -3,7 +3,6 @@
 ### How to build and run an OpenPTrack system:
 1. [Overview](http://github.com/OpenPTrack/open_ptrack/wiki/Overview)
 2. [Installation](http://github.com/OpenPTrack/open_ptrack/wiki/Installation-Guide)
-    * [Kinect v2](https://github.com/OpenPTrack/open_ptrack/wiki/Kinect-v2-Installation)
 3. [Time Synchronization](https://github.com/OpenPTrack/open_ptrack/wiki/Time Synchronization)
 4. [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration)
 5. [Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration)
