@@ -126,3 +126,7 @@ All parameters used for tracking are in `tracking/conf/tracker_multicamera.yaml`
 **N.B. 2:** It is important that all PCs are synchronized in time. The Internet can be used to update clock information. Future work includes implementation of an alternative option for synchronization. If the PCs are not synchronized in time, an error will appear in the tracking command line, such as:
 
     [ERROR] [1396947072.332131826]: transform exception: Lookup would require extrapolation into the past.
+
+## 5. Optional Calibration Steps
+
+_These steps are optional steps that will help improve tracking quality_
