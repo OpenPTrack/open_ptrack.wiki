@@ -23,7 +23,7 @@ All parameters used for tracking are in `tracking/conf/tracker_multicamera.yaml`
 
     [ERROR] [1396947072.332131826]: transform exception: Lookup would require extrapolation into the past.
 
-## Perform multi-sensor calibration refinement based on people detection (optional). 
+## 1.1 Perform multi-sensor calibration refinement based on people detection (optional). 
 
 After performing multi-sensor calibration with the checkerboard (Step 3 of this guide), it is possible to perform a refinement of the calibration by exploiting the output of the detection nodes.
 
