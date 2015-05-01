@@ -23,7 +23,19 @@ All parameters used for tracking are in `tracking/conf/tracker_multicamera.yaml`
 
     [ERROR] [1396947072.332131826]: transform exception: Lookup would require extrapolation into the past.
 
-## 1.1 Perform Multi-Imager Calibration - _Optional_ 
+## 1.1 Real Time Imager Parameter Adjustment 
+
+This will allow you to change the different parameters for each unique imager in your network. Best practices for this process can be found in the Deployment Guide [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings) page
+
+To enable/disable this refinement in real time via dynamic reconfigure GUI, run:
+
+rosrun rqt_reconfigure rqt_reconfigure
+
+And select the tracking node.
+
+## 1.2 Perform Multi-Imager Calibration - _Optional_ 
+
+_While this step is optional we have found that in OpenPtrack networks with (5) imagers or more, this step is needed to resolve the splitting of a single track._
 
 After performing [multi-imager calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Multi-Imager-Calibration-and-Tracking-in-a-Distributed-Network) with the checkerboard (Step 6 of this guide), it is possible to perform a refinement of the calibration by exploiting the output of the detection nodes.
 
