@@ -103,7 +103,7 @@ And on every PC (including the master), run:
     roslaunch opt_calibration listener.launch
 
 
-## 5. Maintain Ground Plane - _Optional_ 
+## 4. Maintain Ground Plane - _Optional_ 
 
 *Perform a new calibration maintaining the previously-estimated floor.*
 
