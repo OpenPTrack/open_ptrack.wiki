@@ -129,7 +129,7 @@ All parameters used for tracking are in `tracking/conf/tracker_multicamera.yaml`
 
 ## 5. Optional Calibration Steps
 
-_These steps are optional steps that will help improve tracking quality_
+_These steps are optional steps that will help improve tracking quality. We have found that completing the calibration refinement step necessary to resolve splitting of tracks in networks that have above (5) sensors in a network._
 
 ### 5.1 Maintain Ground Plane
 
