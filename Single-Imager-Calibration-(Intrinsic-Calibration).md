@@ -1,22 +1,12 @@
-*Before calibrating, make sure that the clocks of all OpenPTrack nodes are synchronized using NTP.*
-
-This guide explains how to calibrate a camera network composed of Microsoft Kinect v1 (XBOX version), Kinect v2, and Mesa Swiss Rangers (type SR4500) and how to perform people tracking in a distributed configuration.
-
-**N.B.:** For person tracking with a single sensor, please see the sensor page (for example, [single Kinect] (https://github.com/OpenPTrack/open_ptrack/wiki/Single-Kinect-(Intrinsic-Calibration)#people-tracking-test-with-one-kinect-and-without-extrinsic-calibration)). Otherwise, instructions for multi-sensor detection follow.
-
-There are two existing models of the Kinect for XBOX:
-
-* 1414: Old firmware; open source drivers can read its serial number.
-* 1473: New firmware; open source drivers cannot read its serial number and return a list of zeros. 
-
-**N.B.:** On any one CPU we have found that it is best practice to only to connect (1) Kinect and (1) Swiss Ranger for best performance.
+This portion of the guide will go through how to intrinsically calibrate a Kinect v1, Kinect v2, or a Mesa SwissRanger.  This process will allow OpenPTrack to correct any inconsistencies that were introduced during the manufacturing process.
+ 
+Completing this process for each imager before moving on to the [Multi-Imager Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Multi-Imager-Calibration-and-Tracking-in-a-Distributed-Network) is highly recommended to produce the best tracking results 
 
 ## Single Kinect (Intrinsic Calibration)
 
 This section describes how to intrinsically calibrate a single Kinect v1. This information will be used by the OpenPTrack master to determine distortion of this Kinect v1. This should be done to each Kinect v1 in your OpenPTrack network:
 
-Intrinsic camera calibration of a single Kinect can be performed with [ROS](http://ros.org) package [camera_calibration](
-http://wiki.ros.org/camera_calibration).
+Intrinsic camera calibration of a single Kinect can be performed with [ROS](http://ros.org) package [camera_calibration](http://wiki.ros.org/camera_calibration).
 
 Calibration requires moving a rigid checkerboard pattern in front of the camera, as suggested by the GUI, until calibration is complete. The checkerboard must be moved and inclined in all directions until all GUI bars become green. Then, intrinsic parameters are computed by pressing the **Calibrate** button. And by pressing **Commit**, all parameters are saved to the `~/.ros/camera_info/` directory in the `rgb_<serial>.yaml` file, where `<serial>` is the serial number of the camera. This file is loaded whenever the OpenNI camera driver is launched from the computer attached to that camera, in order to use the estimated intrinsic parameters.
 
