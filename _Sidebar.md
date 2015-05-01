@@ -7,7 +7,7 @@
 4. [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration)
 5. [Single Imager Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration)
 6. [Multiple Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network)
-        * [Save Ground Plane](https://github.com/OpenPTrack/open_ptrack/wiki/Recalibration-Maintain-Ground-Plane)
+    * [Save Ground Plane](https://github.com/OpenPTrack/open_ptrack/wiki/Recalibration-Maintain-Ground-Plane)
     * [Stereo Cameras](http://github.com/OpenPTrack/open_ptrack/wiki/Stereo-Camera)
     * [Best Practices](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-Best-Practices)
 7. [Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Multisensor-Calibration-and-Tracking-in-a-Distributed-Network#4-perform-multi-sensor-people-tracking)
