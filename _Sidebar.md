@@ -8,9 +8,7 @@
 5. [Single Imager Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Single-Imager-Calibration-(Intrinsic-Calibration))
 6. [Multi-Imager Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Multi-Imager-Calibration-and-Tracking-in-a-Distributed-Network)
 7. [Multi-Imager Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Multi-Imager-Tracking)
-    * [Tracking Refinement](https://github.com/OpenPTrack/open_ptrack/wiki/Tracking-Refinement)
-    * [Real-Time Parameter Adjustment](https://github.com/OpenPTrack/open_ptrack/wiki/Real-Time-Parameter-Adjustment) 
-7. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
+8. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
 
 ### [Troubleshooting](http://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting)
 
