@@ -1,6 +1,6 @@
-# Supported Sensors
+# Supported Imagers
 
-Sensors currently supported:
+RGB-D Imagers currently supported:
 
 * [Kinect v1](http://www.microsoftstore.com/store/msusa/en_US/pdp/Kinect-for-Xbox-360/productID.253169000) (XBOX, not Kinect for Windows)
 * [Mesa SwissRanger 4500](http://www.mesa-imaging.ch/products/sr4500/)
@@ -13,10 +13,10 @@ Sensors currently supported:
 * Consumers: Any platform that can receive UDP datagrams
 
 # Supported Hardware
-Our deployment experience suggests that modern Linux-compatible machines with i7 CPUs and at least 8 GB RAM is a good setup for each node. Running on hardware from before 2011 is not recommended. OpenPTrack will not compile on a machine with less than 2.7GB RAM.  
+Linux compatible x86 hardware is the main requirement. Our deployment experience suggests that modern Ubuntu-compatible machines with i7 CPUs and at least 8 GB RAM is a good setup for each node. Running on hardware from before 2011 is not recommended. OpenPTrack will not compile on a machine with less than 2.7GB RAM.  
 
 Faster CPU(s) can mean better tracking performance, and also may enable running more than one detection process (i.e., more than one sensor) per node. Do not run any node close to 100% CPU utilization, or you are likely to see tracking performance suffer. 
 
 Kinect v2 support requires a CUDA-capable GPU. 
 
-Detailed hardware information can be found in the [Deployment Guide's](https://github.com/OpenPTrack/open_ptrack/wiki/Deployment-Guide) [Tested Hardware](https://github.com/OpenPTrack/open_ptrack/wiki/Tested-Hardware) 
+The [Deployment Guide](https://github.com/OpenPTrack/open_ptrack/wiki/Deployment-Guide) has additional hardware recommendations in the [Tested Hardware](https://github.com/OpenPTrack/open_ptrack/wiki/Tested-Hardware) section.
