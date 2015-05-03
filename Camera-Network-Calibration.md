@@ -11,7 +11,7 @@ or
      ntpq --p
 
 
-**N.B.**: For person tracking with a single imager, please see the [Single Imager](https://github.com/OpenPTrack/open_ptrack/wiki/Single-Imager-Calibration-(Intrinsic-Calibration)) page (for example, single Kinect). Otherwise, instructions for multi-sensor detection follow.
+**N.B.**: For person tracking with a single imager, please see the [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Intrinsic-Calibration) page (for example, single Kinect). Otherwise, instructions for multi-sensor detection follow.
 
 There are two existing models of the Kinect for XBOX:
 
