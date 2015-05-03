@@ -7,7 +7,7 @@
 4. [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration)
 5. [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Intrinsic-Calibration)
 6. [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration)
-7. [Multi-Imager Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Multi-Imager-Tracking)
+7. [Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Tracking)
 8. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
 
 ### [Troubleshooting](http://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting)
