@@ -13,5 +13,10 @@ Sensors currently supported:
 * Consumers: Any platform that can receive UDP datagrams
 
 # Supported Hardware
+Our deployment experience suggests that modern Linux-compatible machines with i7 CPUs and at least 8 GB RAM is a good setup for each node. Running on hardware from before 2011 is not recommended. OpenPTrack will not compile on a machine with less than 2.7GB RAM.  
 
-We currently have the test beds running well with i7 CPUs, and with 8 GB RAM. Running on hardware from before 2011 is not recommended. OpenPTrack will not compile on a machine with less than 2.7GB RAM.  Having CPU overhead helps to ensure better tracking performance.  Details hardware information can be found in the [Deployment Guide's](https://github.com/OpenPTrack/open_ptrack/wiki/Deployment-Guide) [Tested Hardware](https://github.com/OpenPTrack/open_ptrack/wiki/Tested-Hardware) 
+Faster CPU(s) can mean better tracking performance, and also may enable running more than one detection process (i.e., more than one sensor) per node. Do not run any node close to 100% CPU utilization, or you are likely to see tracking performance suffer. 
+
+Kinect v2 support requires a CUDA-capable GPU. 
+
+Detailed hardware information can be found in the [Deployment Guide's](https://github.com/OpenPTrack/open_ptrack/wiki/Deployment-Guide) [Tested Hardware](https://github.com/OpenPTrack/open_ptrack/wiki/Tested-Hardware) 
