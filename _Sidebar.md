@@ -2,13 +2,14 @@
 
 ### How to build and run an OpenPTrack system:
 1. [Overview](http://github.com/OpenPTrack/open_ptrack/wiki/Overview)
-2. [Installation](http://github.com/OpenPTrack/open_ptrack/wiki/Installation-Guide)
-3. [Time Synchronization](https://github.com/OpenPTrack/open_ptrack/wiki/Time Synchronization)
-4. [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration)
-5. [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Intrinsic-Calibration)
-6. [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration)
-7. [Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Tracking)
-8. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
+2. [Supported Hardware](http://github.com/OpenPtrack/open_ptrack/wiki/Supported-Hardware)
+3. [Installation](http://github.com/OpenPTrack/open_ptrack/wiki/Installation-Guide)
+4. [Time Synchronization](https://github.com/OpenPTrack/open_ptrack/wiki/Time Synchronization)
+5. [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration)
+6. [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Intrinsic-Calibration)
+7. [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration)
+8. [Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Tracking)
+9. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
 
 ### [Troubleshooting](http://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting)
 
