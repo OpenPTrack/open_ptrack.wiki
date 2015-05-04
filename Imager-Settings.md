@@ -32,7 +32,3 @@ There is a way to ‘explore’ and change these parameters in real-time, rather
 In this way you can change the detection settings interactively, while someone walks in the space. Typically someone will walk in a sensor’s field of view, while another person will watch for detections while altering the parameter. 
 
 **Note:** Any changes in this GUI are not saved – they must be manually updated in the appropriate file per host and sensor.
-
-**Calibration Refinement:**
-
-We have also found that running calibration refinement, roslaunch opt_calibration opt_calibration_refinement.launch, after each new calibration is essential to having all the sensors have a uniform, flat, ground plane, and helps reduce ghost and/or spurious tracks. Note this can be attempted **once** per calibration. We have also found that walking a vertical pattern then horizontal pattern which crisscross.
