@@ -19,7 +19,7 @@
 3. [Imager Mounting and Placement](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Mounting-and-Placement)
 4. [Calibration in Practice](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-in-Practice)
 5. [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings)
-6. [Troubleshooting](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting-Deployment)
+6. [Calibration Refinement](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-Refinement)
 
 ### [How to use the tracking data](http://github.com/OpenPTrack/open_ptrack/wiki/Using The Data)
 
