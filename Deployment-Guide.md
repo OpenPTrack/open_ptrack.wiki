@@ -13,4 +13,4 @@ Everything in this deployment guide has worked well for us. However, does not me
 
 [5. Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings)
 
-[6. Troubleshooting Deployment](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings)
+[6. Calibration Refinement](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings)
