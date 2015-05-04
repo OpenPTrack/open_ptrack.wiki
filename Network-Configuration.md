@@ -1,5 +1,7 @@
 # Basic Network Configuration
 
+This section will cover the basic configuration of the Gigabit network which the OpenPTrack master and all peers need to be connected to. Further more the basic best practices to be used regarding networking.  
+
 We have found that using a topology and IP configuration similar to that shown below works reliably:
 ![Networking_Example](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/OPT_Networking_Example.jpg?raw=true)
 
