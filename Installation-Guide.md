@@ -76,6 +76,15 @@ Sometimes the Kinect 2 will not work because the OS parameters are not set corre
 
 This just allows you to perform some operations as super-user. After you launch the executable, an error print in the terminal is normal.
 
+This is the error that will be printed:
+
+     [FATAL] [1430869490.307185716]: ROS_MASTER_URI is not defined in the environment. Either type the     following or (preferrably) add this to your ~/.bashrc file in order set up your local machine as a ROS master:
+
+     export ROS_MASTER_URI=http://localhost:11311
+
+     then, type 'roscore' in another shell to actually launch the master program.
+
+
 **Step 7.5:**
 Test.
 
