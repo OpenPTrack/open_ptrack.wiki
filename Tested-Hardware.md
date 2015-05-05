@@ -15,7 +15,7 @@ It is also important to watch each computer’s system resources so that CPU uti
 
 We highly recommend that the RViz visualization component is run on a separate computer that is not running detection or tracking processes. Nodes running detection and/or tracking should *only* perform those functions.
 
-**Recommended Configurations**
+**Recommended Configurations:**
 
 Based on our experience, we suggest any computer being used in an OpenPtrack system meet the following minimum hardware specifications:
 
@@ -44,7 +44,7 @@ We have tested the following hardware:
 
 **USB Cable Extenders:**
 
-USB Cable extenders are critical to being able to locate Kinects and other imagers away from compute nodes.  Not all work well!  We have tested the following. 
+USB Cable extenders are critical to locating Kinects and other imagers away from compute nodes. Not all work well!  We have tested the following: 
 
 - USB 2.0 over Ethernet Extenders
      - [Gefen EXT-USB2-0-LR](http://www.gefen.com/kvm/ext-usb2.0-lr.jsp?prod_id=5529)
@@ -56,7 +56,7 @@ USB Cable extenders are critical to being able to locate Kinects and other image
 
 **Networking Hardware:**
 
-There is nothing special about the networking hardware. However, it is advisable to have a dedicated, gigabit switch connecting all of the OpenPTrack nodes. We recommend a firewall / VPN router as the interface to the internet or any other general purpose network. 
+There is nothing particularly special about the networking hardware. However, we suggest having a dedicated gigabit switch connecting all of the OpenPTrack nodes. We recommend a firewall / VPN router as the interface to the Internet or any other general purpose network. 
 
 - Router
      - [TP-LINK TL-ER6120](http://www.tp-link.com/lk/Products/details/?model=TL-ER6120)
@@ -82,9 +82,9 @@ We often use the following parts in our installations:
 
 **Cables To have on Hand:**
 
-- Bulk Cat-5e/Cat-6
-- Extension Cords
-- Cube Taps
-- Extra USB A to B Cables
-- Power Strips
-- IEC Cables
+- bulk Cat-5e/Cat-6;
+- extension cords;
+- cube taps;
+- extra USB A to B cables;
+- power strips;
+- IEC cables.
