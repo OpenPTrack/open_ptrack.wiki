@@ -57,7 +57,7 @@ The client `ntp.conf` needs to be added to all other non-master nodes.
 
 ## Configuration 2
 
-**Server: /etc/ntp.conf**
+**Server: /etc/ntp.conf:**
 
     driftfile /var/lib/ntp/ntp.drift
     
@@ -95,7 +95,7 @@ The client `ntp.conf` needs to be added to all other non-master nodes.
     restrict 127.0.0.1
     restrict ::1
 
-**N.B:** In the above configuration three portions of the code need to be changed:
+**N.B:** In the above configuration, three portions of the code need to be changed:
 
 ### One
 
@@ -103,7 +103,7 @@ The client `ntp.conf` needs to be added to all other non-master nodes.
     server time1.ucla.edu iburst
     server time2.ucla.edu iburst
 
-The two UCLA NTP servers should be changed to the closest NTP servers to where your installation is physically located.
+The two UCLA NTP servers should be changed to the NTP servers closest to where your installation is physically located.
 
 ### Two 
 
@@ -113,19 +113,19 @@ The two UCLA NTP servers should be changed to the closest NTP servers to where y
     peer 192.168.100.105 minpoll 4 maxpoll 6 iburst
     peer 192.168.100.106 minpoll 4 maxpoll 6 iburst
 
-The peers should reflect the CPUs in your network that are not acting as the server machine. The network this reflects has six CPUs the master's IP address is 192.168.100.101, the peer IP addresses are 192.168.100.102 - .106.
+The peers should reflect the CPUs in your network that are not acting as the server machine. The network this reflects has six CPUs; the master's IP address is 192.168.100.101; the peer IP addresses are 192.168.100.102 - .106.
 
 ### Three
 
      # We are the master, so listen on the subnet but no modification
      restrict 192.168.100.0 mask 255.255.255.0 
 
-The 192.168.100.0, should reflect the subnet that your network is set to, i.e, if your subnet is .0 your code will be:
+The 192.168.100.0 should reflect the subnet that your network is set to, i.e, if your subnet is .0, your code will be:
 
      # We are the master, so listen on the subnet but no modification
      restrict 192.168.0.0 mask 255.255.255.0 
 
-**Client: /etc/ntp.conf**
+**Client: /etc/ntp.conf:**
 
     #/etc/ntp.conf, configuration for ntpd; see ntp.conf(5) for help
     
@@ -159,14 +159,14 @@ The 192.168.100.0, should reflect the subnet that your network is set to, i.e, i
     peer 192.168.100.105 minpoll 4 maxpoll 6 iburst
     peer 192.168.100.106 minpoll 4 maxpoll 6 iburst
 
-**N.B.** Again there are two changes that need to be made
+**N.B.:** Again, there are two changes that need to be made:
 
 ### One
 
      # We are the master, so listen on the subnet but no modification
      restrict 192.168.100.0 mask 255.255.255.0 
 
-The 192.168.100.0, should reflect the subnet that your network is set to, i.e, if your subnet is .0 your code will be:
+The 192.168.100.0 should reflect the subnet that your network is set to, i.e, if your subnet is .0, your code will be:
 
      # We are the master, so listen on the subnet but no modification
      restrict 192.168.0.0 mask 255.255.255.0
@@ -179,12 +179,11 @@ The 192.168.100.0, should reflect the subnet that your network is set to, i.e, i
     peer 192.168.100.105 minpoll 4 maxpoll 6 iburst
     peer 192.168.100.106 minpoll 4 maxpoll 6 iburst
 
-The peers should reflect the CPUs in your network that are not acting as the server machine. The network this reflects has six CPUs the master's IP address is 192.168.100.101, the peer IP addresses are 192.168.100.102 - .106.
+The peers should reflect the CPUs in your network that are not acting as the server machine. The network this reflects has six CPUs; the master's IP address is 192.168.100.101; the peer IP addresses are 192.168.100.102 - .106.
 
-
-**OK, configuration is complete.** But to confirm synchronization (After configuration. This will only work on Configuration 1): 
+**Configuration is complete!** But to confirm synchronization (after configuration, this will only work on Configuration 1): 
     
-NTP reconciliation is gradual, but the `iburst` setting above accelerates convergence to 5-10 seconds.         Although not necessary, if impatient: 
+NTP reconciliation is gradual, but the `iburst` setting above accelerates convergence to 5-10 seconds.         Although not necessary, but if impatient: 
 
     sudo service ntp stop
     sudo ntpd -gq
@@ -223,7 +222,7 @@ Peers should display the following or similar:
 
 ## Configuration 2
 
-One the server machine run:
+One the server machine, run:
 
     ntpq -peers
 
