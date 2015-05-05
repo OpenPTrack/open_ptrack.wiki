@@ -1,5 +1,5 @@
 # File Configuration
-This section will describe how to configure a few OpenPTrack files that will allow each node to communicate properly across the network, and identify their associated imager.
+This section describes how to configure a few OpenPTrack files that will allow each node to communicate properly across the network, and identify their associated imager.
 
 ## 1. Modify The .bashrc
 
