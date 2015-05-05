@@ -1,7 +1,6 @@
 # OpenPTrack Deployment Guide 
 
-**Note: **
-Everything in this deployment guide has worked well for us. However, does not mean this is the only hardware that will work. This is just meant as a complete guide to system provisioning and configuration that has worked for us at UCLA. Please experiment with other hardware and methods, then share what has worked for your OpenPTrack implementation or installation.
+What has been included in this deployment guide has worked well for us at UCLA. What may work is not limited to this guide's contents. Experiment with other hardware and methods, and please share these details of your OpenPTrack implementation or installation.
 
 [1. Tested Hardware](https://github.com/OpenPTrack/open_ptrack/wiki/Tested-Hardware)
  
