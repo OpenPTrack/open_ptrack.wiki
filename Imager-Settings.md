@@ -2,9 +2,9 @@
 
 This section covers basic real-time parameter changes that we have found to be the most effective in resolving spurious tracks, making a single imager more sensitive, or making an entire OpenPTrack system more sensitive to detecting and tracking people. 
 
-Now that your camera network is calibrated, all sensors share the same coordinate space. We will now focus on configuring each camera's detection process, so they can contribute robust detections to the tracking process. Let’s first explore how we can tune the parameters as needed.
+Now that your camera network is calibrated, all sensors share the same coordinate space. You can now focus on configuring each camera's detection process, in order for them to contribute robust detections to the tracking process. First, you can tune the parameters as needed.
  
-The default detection parameters will almost always work well enough to get detection and tracking working. Yet to get OpenPTrack to work as well as possible, the parameters will require customization for your space and network.
+The default detection parameters will almost always work well enough to get detection and tracking working, yet for OpenPTrack to work as well as possible, the parameters will require customization for your space and network.
 
 Each camera has a range of parameters in: 
 
