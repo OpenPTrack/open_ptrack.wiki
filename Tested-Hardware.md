@@ -46,10 +46,10 @@ We have tested the following hardware:
 
 USB Cable extenders are critical to locating Kinects and other imagers away from compute nodes. Not all work well!  We have tested the following: 
 
-- USB 2.0 over Ethernet Extenders
+- USB 2.0 over Ethernet Extenders:
      - [Gefen EXT-USB2-0-LR](http://www.gefen.com/kvm/ext-usb2.0-lr.jsp?prod_id=5529)
      - [Black Box IC400A](http://www.blackbox.com/Store/Detail.aspx/USB-Ultimate-Extender-over-UTP-4-Port/IC400A)
-- USB 3.0 Extension Cables
+- USB 3.0 Extension Cables:
      - [Tripp Lite U328-025 (25ft)](http://www.tripplite.com/usb-3.0-superspeed-active-repeater-cable-a-b-male-25-ft~U328025/)
      - [SIIG USB JU-CB0811-S1 (20meters)](http://www.siig.com/usb-3-0-active-repeater-cable-20m.html)
           - **Note: The use of the included power supply is necessary**
@@ -58,13 +58,13 @@ USB Cable extenders are critical to locating Kinects and other imagers away from
 
 There is nothing particularly special about the networking hardware. However, we suggest having a dedicated gigabit switch connecting all of the OpenPTrack nodes. We recommend a firewall / VPN router as the interface to the Internet or any other general purpose network. 
 
-- Router
+- Router:
      - [TP-LINK TL-ER6120](http://www.tp-link.com/lk/Products/details/?model=TL-ER6120)
      - [TP-LINK TL-R600VPN](http://www.tp-link.com/lk/products/details/?model=tl-r600vpn)
-- Switch
+- Switch:
      - [Netgear JGS516](http://support.netgear.com/product/JGS516)
      - [Netgear GS116E](http://support.netgear.com/product/gs116e)
-- Access Point
+- Access Point:
      - [Ubiquiti UAP-LR-US](https://www.ubnt.com/unifi/unifi-ap/)
      - [EnGenius EAP600](http://www.engeniustech.com/business-networking/indoor-access-points-client-bridges/16598-eap600-new)
 
@@ -75,8 +75,8 @@ We often use the following parts in our installations:
 - [Kinect v1 - 1/4-20 Mount](http://www.monoprice.com/Product?p_id=8682&catargetid=320013720000066114&cadevice=c&kpid=108682&gclid=Cj0KEQjwmLipBRC59O_EqJ_E0asBEiQATYdNh2CZOkHuAMUaFKSUPQ_OTOkFkdZk6OJCBlfh4l1txBQaAgR08P8HAQ)
 - [Manfrotto 492 Ball head for SwissRanger](http://www.manfrotto.com/492-micro-ball-head)
 - [Harting Male M12 to Female Ethernet Adapter for SwissRanger](https://b2b.harting.com/ebusiness/app/displayApp/(fwrd=frwd0&layout=7.0-12_132_124_140_130_1&uiarea=1&carea=0001350551&cquery=21033711420&citem=00013505510001360359&zSearchCategory=zPartnrs)/.do?rf=y)
-- Camera mounts or tripods to mount the imagers
-- VGA or DVI KVM
+- Camera mounts or tripods to mount the imagers;
+- VGA or DVI KVM;
 - Power Conditioner
      - [Furman PL-PLUS C 15 Amp](http://www.furmansound.com/product.php?div=01&id=PL-PLUSC)
 
