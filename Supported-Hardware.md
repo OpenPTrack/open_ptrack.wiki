@@ -10,7 +10,7 @@ RGB-D Imagers currently supported:
 ### Supported Hardware
 The main requirement for each compute node: Linux-compatible x86 hardware capable of running Ubuntu 14.04 and the Robot Operating System (ROS). (You will likely need one compute node per imager in your system.) Our deployment experience suggests that modern Ubuntu-compatible machines with i7 CPUs and at least 8 GB RAM is a good setup for each node. Running on hardware from before 2011 is not recommended. OpenPTrack will not compile on a machine with less than 2.7GB RAM.  
 
-Faster CPU(s) can mean better tracking performance, and also may enable running more than one detection process (i.e., more than one sensor) per node. Do not run any node close to 100% CPU utilization, or you will likely see tracking performance suffer. 
+Faster CPU(s) can mean better tracking performance, and may also enable running more than one detection process (i.e., more than one sensor) per node. Do not run any node close to 100% CPU utilization, or you will likely see tracking performance suffer. 
 
 Kinect v2 support requires a CUDA-capable GPU. 
 
@@ -18,5 +18,5 @@ The [Deployment Guide](https://github.com/OpenPTrack/open_ptrack/wiki/Deployment
 
 ### Supported OS
 
-* Detection and tracking hosts: Ubuntu 14.04 
-* Consumers: Any platform that can receive UDP datagrams
+* Detection and tracking hosts: Ubuntu 14.04. 
+* Consumers: Any platform that can receive UDP datagrams.
