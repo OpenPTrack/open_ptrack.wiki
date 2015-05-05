@@ -14,7 +14,7 @@ Faster CPU(s) can mean better tracking performance, and also may enable running 
 
 Kinect v2 support requires a CUDA-capable GPU. 
 
-The [Deployment Guide](https://github.com/OpenPTrack/open_ptrack/wiki/Deployment-Guide) has additional hardware recommendations in the [Tested Hardware](https://github.com/OpenPTrack/open_ptrack/wiki/Tested-Hardware) section.
+The [Deployment Guide](https://github.com/OpenPTrack/open_ptrack/wiki/Deployment-Guide) contains additional hardware recommendations, in the [Tested Hardware](https://github.com/OpenPTrack/open_ptrack/wiki/Tested-Hardware) section.
 
 ### Supported OS
 
