@@ -31,10 +31,10 @@ Before starting the calibration process, one should have the largest checkerboar
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Calibration_Terminal.jpg)
 
-- Uncover the checkerboard and hold still
-- Verify that OpenPTrack has detected the checkerboard, cover it up.
-- Repeat for all of the sensors
-- Once all the sensors have been calibrated, the ground plane needs to be calibrated as well. Place the checkerboard on the ground so at minimum one sensor can “see” the checkerboard. Then save the calibration. We have found is three sensors can detect the checkerboard while it is placed on the ground the better the calibration will be. 
+- Uncover the checkerboard and hold still.
+- Verify that OpenPTrack has detected the checkerboard, and cover it up.
+- Repeat for all sensors.
+- Once all the sensors have been calibrated, the ground plane needs to be calibrated as well. Place the checkerboard on the ground, so that at a minimum one sensor can “see” the checkerboard. Then, save the calibration. (We have found that if three sensors can detect the checkerboard, while it is placed on the ground, the better the calibration will be. 
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Calibartion_floor.jpg?raw=true)
 
