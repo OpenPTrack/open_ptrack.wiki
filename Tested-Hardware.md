@@ -37,10 +37,10 @@ We have tested the following imagers:
 We have tested the following hardware: 
 
 - Axiomtek Fanless:
-     - [IPC912-213-FL](http://us.axiomtek.com/Default.aspx?MenuId=Products&FunctionId=ProductView&ItemId=7444&upcat=261)
-     - [IPC932-230-FL](http://us.axiomtek.com/Default.aspx?MenuId=Products&FunctionId=ProductView&ItemId=7545&upcat=261)
+     - [IPC912-213-FL](http://us.axiomtek.com/Default.aspx?MenuId=Products&FunctionId=ProductView&ItemId=7444&upcat=261);
+     - [IPC932-230-FL](http://us.axiomtek.com/Default.aspx?MenuId=Products&FunctionId=ProductView&ItemId=7545&upcat=261);
 - Shuttle: 
-     - [SZ87R6](http://www.shuttle.eu/products/mini-pc/sz87r6/)
+     - [SZ87R6](http://www.shuttle.eu/products/mini-pc/sz87r6/).
 
 **USB Cable Extenders:**
 
