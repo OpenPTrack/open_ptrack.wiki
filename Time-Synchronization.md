@@ -18,7 +18,7 @@ First, install NTP:
 
 Then, edit the client & server configuration files. 
 
-**We have successfully used two NTP configurations. The first configuration has been used in smaller networks, five or less CPUs. This configuration also normalizes the time on each CPU faster; the offset converges quickly. The second configuration has been used in larger networks, above five CPUs. We have found this configuration to be more stable over larger networks, the offset is less likely to drift, but the time across the network takes longer to converge. Either configuration can be used in any configuration interchangeably if you find one configuration to work better in your installation:** 
+**N.B.:** We have successfully used two NTP configurations. The first configuration has been used in smaller networks, five or less CPUs. This configuration also normalizes the time on each CPU faster; the offset converges quickly. The second configuration has been used in larger networks, more than five CPUs. We have found this configuration to be more stable over larger networks; the offset is less likely to drift, but the time across the network takes longer to converge. Either configuration can be used in any configuration interchangeably.
 
 ## Configuration 1:
 
