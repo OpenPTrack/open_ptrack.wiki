@@ -10,9 +10,9 @@ To view JSON tracking data on the host running the tracking process:
 
     roslaunch opt_utils udp_listener.launch
 
-There are some code samples below that show you how to use this in various environments. 
+Below, we have included some code samples that demonstrate how to use this in various environments. 
 
-Meanwhile - if you want more detail about track lifetime, see 'track detail' below.
+Meanwhile - if you want more detail about track lifetime, see `track detail` below.
 
 ### Receiving UDP data in Python
 
