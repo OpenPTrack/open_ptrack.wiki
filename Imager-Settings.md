@@ -14,8 +14,7 @@ and
 
     haar_disp_ada_detector.yaml. 
 
-While there are a lot of parameters, two make the largest difference in changing the sensitivity of detection and tracking.
-Let’s look first at the original Kinect, as seen in 
+While there are a lot of parameters, two make the largest difference in changing the sensitivity of detection and tracking. First, the original Kinect as seen in: 
 
     ground_based_people_detector_kinect1.yaml
 
@@ -23,12 +22,12 @@ is
 
     haar_disp_ada_min_confidence: 2.0
 
-Make it smaller (-2, 0, 1, etc) to make it more sensitive to people.  Again, too small and it will create false detections.
+Making it smaller (-2, 0, 1, etc) makes it more sensitive to people.  If it is too small, it will create false detections.
 
-In each case, the correct setting is one that generates dense/consistent detections when someone is in the space, and no detections whatsoever when the space is unoccupied. 
+The correct setting is one that generates dense/consistent detections when someone is in the space and no detections whatsoever when the space is unoccupied. 
 
-There is a way to ‘explore’ and change these parameters in real-time, rather than change the config file and restart the sensor to see the result. 
-
+Rather than have to change the config file and restart the sensor to see the result, there is a way to ‘explore’ and change these parameters in real time:
+ 
     rosrun rqt_reconfigure rqt_reconfigure
 
 In this way you can change the detection settings interactively, while someone walks in the space. Typically someone will walk in a sensor’s field of view, while another person will watch for detections while altering the parameter. 
