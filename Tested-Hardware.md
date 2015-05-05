@@ -77,7 +77,7 @@ We often use the following parts in our installations:
 - [Harting Male M12 to Female Ethernet Adapter for SwissRanger](https://b2b.harting.com/ebusiness/app/displayApp/(fwrd=frwd0&layout=7.0-12_132_124_140_130_1&uiarea=1&carea=0001350551&cquery=21033711420&citem=00013505510001360359&zSearchCategory=zPartnrs)/.do?rf=y)
 - Camera mounts or tripods to mount the imagers;
 - VGA or DVI KVM;
-- Power Conditioner
+- Power Conditioner:
      - [Furman PL-PLUS C 15 Amp](http://www.furmansound.com/product.php?div=01&id=PL-PLUSC)
 
 **Cables To have on Hand:**
