@@ -10,6 +10,7 @@ Each camera has a range of parameters in both of the following:
 
     $ROSHOME/open_ptrack/detection/conf/ground_based_people_detector*.yaml. 
 
+and
 
     haar_disp_ada_detector.yaml. 
 
