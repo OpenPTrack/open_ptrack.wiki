@@ -28,9 +28,9 @@ source /opt/ros/indigo/setup.bash
     Invoking "make" failed
 
 ### 5. Configure Kinect
-There is a udev issue with some kinects - to prevent / fix, follow [the instructions here](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
+There is a udev issue with some Kinects. To prevent / fix this, follow [the instructions here](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
 
-You will need to complete the above step if you receive this error upon starting a Kinect sensor for calibration:
+You will need to complete the step (above) if you receive this error upon starting a Kinect sensor for calibration:
 
     [ INFO] [1414031641.954680151]: No devices connected.... waiting for devices to be connected
 
@@ -44,22 +44,21 @@ To use stereo pairs composed of Point Grey cameras with OpenPTrack, install and 
 
 ### 7. Kinect V2 Installation
 
-**N.B.: Kinect v2 installation is currently only supported by the Development branch of OpenPTrack**
+**N.B.:** Kinect v2 installation is currently only supported by the Development branch of OpenPTrack.
 
-This section will describe how to install the Kinect v2 OpenPTrack dependencies:
+This section describes how to install the Kinect v2 OpenPTrack dependencies:
 
 **Step 7.1:**
 Install your graphic card drivers (if not already installed), e.g.:
   
      sudo apt-get install nvidia-331-dev
 
-After the installation, if you are using an Nvidia card, substitute the default OpenCL
-libraries (old and not standards-compliant) with the working ones:
+After the installation, if you are using an Nvidia card, substitute the default OpenCL libraries (old and not standards-compliant) with the working ones:
 
      sudo apt-get install ocl-icd-opencl-dev
 
 **Step 7.2:**
-Install Kinect 2 driver and ROS package
+Install Kinect 2 driver and ROS package:
 
      roscd open_ptrack/../scripts
      chmod +x kinect2_install.sh
@@ -67,21 +66,18 @@ Install Kinect 2 driver and ROS package
 
 
 **Step 7.3:**
-Reboot
+Reboot.
 
 **Step 7.4:**
-Sometimes the Kinect 2 will not work because the OS parameters are not set correctly.  To set those parameters run:
+Sometimes the Kinect 2 will not work because the OS parameters are not set correctly. To set those parameters, run:
 
      cd ~/workspace/ros/catkin/devel/lib/kinect2_bridge
      sudo ./kinect2_bridge
 
-This step is just to perform some operations as super-user. After you
-launch the executable, an error print in the terminal, this is normal.
-
+This just allows you to perform some operations as super-user. After you launch the executable, an error print in the terminal is normal.
 
 **Step 7.5:**
-
-Test
+Test.
 
 **7.6.1. TEST POINT CLOUD:**
 
@@ -99,7 +95,7 @@ Add a PointCloud2 visualization, and set the topic as:
 
      /kinect2_head/depth_lowres/points
 
-You can test the point cloud framerate with:
+You can test the Point Cloud frame rate with:
 
      rostopic hz /kinect2_head/depth_lowres/points 
 
@@ -107,8 +103,7 @@ You can test the point cloud framerate with:
 
      roslaunch tracking detection_and_tracking_kinect2.launch
 
-
-**NB:** tested with Ubuntu kernel 3.13.0-37-generic. There were some USB3 issues with previous versions of the kernel.
+**N.B.:** This has been tested with Ubuntu kernel 3.13.0-37-generic. There were some USB3 issues with previous versions of the kernel.
 
 ### 8. Configure time synchronization on all hosts.
 
