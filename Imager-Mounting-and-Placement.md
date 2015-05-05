@@ -1,5 +1,7 @@
 # Camera Mounting:
 
+In this section we will describe a few methods of installing and mounting imagers for temporary and permanent installations. We will also cover imager placement in the installation space, the Kinect field of view, and other imager specific specifications that needs to be considered before installing OpenPTrack. 
+
 When considering on how to mount the sensors for your OpenPTrack installation there are a few scenarios to consider; will the installation be temporary or permanent? 
 
 **Temporary Installation:**
