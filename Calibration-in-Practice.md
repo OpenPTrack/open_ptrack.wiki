@@ -6,16 +6,16 @@ Before starting calibration, we have found it best for Rviz to be started and fo
 **Example:**
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Calibartion_Rviz.png?raw=true)
 
-Then, while having one person watching the camera video feeds, have another person walk around predetermined tracking area. What one should watch for while the second person is walking the space is:
-- The person can always be seen by a minimum of two sensors
-- That each sensors FOV overlaps with another camera’s FOV, within the max tracking range specified previously
-- That within the tracking extents the person’s entire body is in frame; the head and feed are not cut off
-- The sensors FOV is level as possible with the ground plane
-- The image does not flicker, if it does this generally is an artifact of a CPU overload
-- The FOV can be locked and secured in place, any movement will effect and degrade tracking
+Then, while one person is watching the camera video feeds, another person walks around the predetermined tracking area. One should watch:
+- That the person being tracked can always be seen by a minimum of two sensors.
+- That each sensor FOV overlaps with another camera’s FOV, within the max tracking range.
+- That, within the tracking extents, the person’s entire body is in frame, and that the head and feed are not cut off.
+- That each sensor FOV is as level as possible with the ground plane.
+- That the image does not flicker (if it does, this is generally an artifact of a CPU overload).
+- That the FOV can be locked and secured in place (any movement will impact and degrade tracking).
 
 **Calibration Best Practices:**
-Before starting the calibration process one should have the largest checkerboard printed that is readily available, the larger the checkers the less error will be introduced into tracking. The checkerboard also needs to be printed on half inch or thicker foam core or Garboard. Any bending or shifting of the checkerboard during calibration will degrade tracking. The general calibration process is:
+Before starting the calibration process, one should have the largest checkerboard printed that they can. The larger the checkers, the less error that will be introduced into tracking. Also, the checkerboard needs to be printed on half-inch or thicker foam core or Garboard. Any bending or shifting of the checkerboard during calibration will degrade tracking. The general calibration process is:
 
 - Cover the checkerboard so it cannot be identified by the sensors
 
