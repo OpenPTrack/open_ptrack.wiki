@@ -1,6 +1,6 @@
 ## UDP track data format 
 
-OpenPTrack detects and tracks people in a space. It sends these 'tracks' via UDP, to the port and IP address listed in the configuration file [opt_utils/conf/json_udp.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/opt_utils/conf/json_udp.yaml).  
+OpenPTrack detects and tracks people in a space. It sends these `tracks` via UDP to the port and IP address listed in the configuration file [opt_utils/conf/json_udp.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/opt_utils/conf/json_udp.yaml).  
 
 A single track will appear as:
 
