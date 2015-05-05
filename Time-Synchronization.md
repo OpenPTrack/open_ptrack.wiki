@@ -6,13 +6,11 @@ Time synchronization between nodes is critical for OpenPtrack to work. NTP daemo
 
 Currently, detections must have a window of no greater than 1 video frame (at 30 fps, about 33 ms), and ideally, far less, to produce valid tracking. In practical systems, we aim for less than 10 ms offset and jitter as reported by NTP, before starting calibration or tracking. 
 
-A common symptom of poor host synchronization is 'splitting' - that is, one person being shown as two detections. 
+A common symptom of poor host synchronization is `splitting`, that is, one person being shown as two detections. 
 
 ### Time Synchronization
 
-OpenPTrack multi-camera integration requires time synchronization on every host CPU. 
-For the target platform (Ubuntu), using NTP in the following configuration is recommended. 
-Once a machine is chosen to be the server, the other CPUs will listen for time synchronization. 
+OpenPTrack multi-camera integration requires time synchronization on every host CPU. For the target platform (Ubuntu), using NTP in the following configuration is recommended. Once a machine is chosen to be the server, the other CPUs will listen for time synchronization. 
 
 First, install NTP:
 
