@@ -1,6 +1,6 @@
 # Imager Settings
 
-This section will cover basic real-time parameter changes that we have found to be the most effective in resolving spurious tracks, making a single imager more sensitive, or making an entire OpenPTrack system more sensitive to detecting and tracking people. 
+This section covers basic real-time parameter changes that we have found to be the most effective in resolving spurious tracks, making a single imager more sensitive, or making an entire OpenPTrack system more sensitive to detecting and tracking people. 
 
 Now that your camera network is calibrated, all sensors share the same coordinate space. We will now focus on configuring each camera's detection process, so they can contribute robust detections to the tracking process. Let’s first explore how we can tune the parameters as needed.
  
