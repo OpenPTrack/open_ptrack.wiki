@@ -5,15 +5,15 @@ This section covers the equipment we have tested, and have found to work reliabl
 **What to run on each computer:**
 
 Our tested configurations include:
-- One computer per Kinect imager, sometimes also running a Swissranger (one to two detection processes)
-- One computer whose CPU utilization is no more than 70% from detection processes also running the tracking process.
+- One computer per Kinect imager, sometimes also running a Swissranger (one to two detection processes).
+- One computer with a CPU utilization of no more than 70% from detection processes also running the tracking process.
 - A separate laptop running RViz visualizations of the tracking. 
 
 We have found that one computer with a single i5 or i7 CPU can only process data from a single Kinect paired with a Mesa SwissRanger. We strongly suggest each imager has a dedicated computer, otherwise tracking is likely to degrade in terms of density of the tracked path, or the ability to detect at all. 
 
-It is also important to watch each computer’s system resources to that CPU utilization per core does not exceed 80%, otherwise tracking is likely to degrade as well. 
+It is also important to watch each computer’s system resources so that CPU utilization per core does not exceed 80%, otherwise tracking is likely to degrade. 
 
-Lastly, we highly recommend that the RViz visualization component is run on a separate computer that is not running detection or tracking processes.  Nodes running detection and/or tracking should *only* perform those functions.
+We highly recommend that the RViz visualization component is run on a separate computer that is not running detection or tracking processes. Nodes running detection and/or tracking should *only* perform those functions.
 
 **Recommended Configurations**
 
