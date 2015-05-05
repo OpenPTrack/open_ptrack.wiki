@@ -6,11 +6,10 @@ Now that your camera network is calibrated, all sensors share the same coordinat
  
 The default detection parameters will almost always work well enough to get detection and tracking working, yet for OpenPTrack to work as well as possible, the parameters will require customization for your space and network.
 
-Each camera has a range of parameters in: 
+Each camera has a range of parameters in both of the following: 
 
     $ROSHOME/open_ptrack/detection/conf/ground_based_people_detector*.yaml. 
 
-and 
 
     haar_disp_ada_detector.yaml. 
 
