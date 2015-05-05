@@ -53,14 +53,15 @@ If a track does not become NORMAL within `sec_remain_new` seconds, it is deleted
 
 ### Where does the ID go when a person exits the system? 
 
-In general, an ID (track) is removed after that no detections are associated with it for "sec_before_old" seconds.
-The "sec_before_old" parameter can be changed here:
+In general, an ID (track) is removed, and then no detections are associated with it for `sec_before_old` seconds.
+The `sec_before_old` parameter can be changed here:
 [[https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml#L53]]
 
-### what about 'tracking filter' topic ?
+### What about `tracking filter` topic ?
 
-UDP data are also subject to the "tracking filter" node, which adds a further parameter on top, that is "track_lifetime_with_no_detections":
+UDP data are also subject to the `tracking filter` node, which adds a further parameter on top, that is `track_lifetime_with_no_detections`:
 [[https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_filter.yaml#L7]]
 
-With this parameter you can choose for how long you want to see "not visible" tracks in the UDP data ("not visible" means with no detection associated at the current frame). If a track is not visible, what is published is its predicted position.
-This parameter does not influence tracking, but only UDP data. Tracking can still continue to estimate where a person should be for "sec_before_old" seconds (hoping to find it again), but you could want to remove tracks that are not visible for more than "track_lifetime_with_no_detections" from visualization and the UDP data.
+With this parameter, you can choose how long you want to see `not visible` tracks in the UDP data (`not visible` means with no detection associated at the current frame). If a track is not visible, what is published is its predicted position.
+
+This parameter does not influence tracking, but only UDP data. Tracking can still continue to estimate where a person should be for `sec_before_old` seconds (hoping to find it again), but you may want to remove tracks that are not visible for more than `track_lifetime_with_no_detections` from visualization and the UDP data.
