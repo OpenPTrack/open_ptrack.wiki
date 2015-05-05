@@ -38,7 +38,7 @@ Please see [Ros 2 NDN publisher](https://github.com/OpenPTrack/ndn-opt/tree/mast
 
 ## Track Format Detail (incomplete) 
 
-ID is the 'person ID'. It does not wrap, and has a 32 bit INT - so it's maximum value is 2147483647. 
+ID is the `person ID`. It does not wrap, and it has a 32 bit INT, so its maximum value is 2147483647. 
 
 ### Where does the ID come from ?
 
