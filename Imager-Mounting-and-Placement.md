@@ -14,10 +14,10 @@ If your installation is temporary, using the [Manfrotto 1004BAC](http://www.manf
 
 For permanent installations, using camera mounts with integrated ball heads will provide the most flexibility for modifying the sensor’s FOV after installation, such as the [Manfrotto 356](http://www.manfrotto.com/wall-mount-camera-support).
  
-**Kinect Wall Mounted:**
+**Kinect Wall-mounted:**
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Kinect_wall_mount.jpg?raw=true)
 
-**Sensors can also be mounted to a drop ceiling with the parts:**
+**Sensors can also be mounted to a drop ceiling with the following parts:**
 
 SwissRanger:
 
@@ -37,18 +37,17 @@ Kinect:
 
 **General Camera Placement and Field of View Considerations:** 
 
-When determining sensor placement a few things should be taken into consideration per imager:
-- Access to Power
+When determining sensor placement, a few things should be taken into consideration per imager:
+- Access to power
 - Access to associated computer 
-- Direct sunlight, or lighting the produces large amounts of IR. Both of these should be avoided.
-- The ability for the imager’ s field of view (FOV) to overlap with at least one other imager’s FOV for calibration purposes
-- The max distance from the sensor that is expected to be tracked should be no greater then:
+- Direct sunlight, or lighting that produces large amounts of IR. Both should be avoided.
+- The ability for the imager’s field of view (FOV) to overlap with at least one other imager’s FOV for calibration purposes
+- The max distance (from the sensor) expected to be tracked should be no greater than:
      - Kinect v1: 4.5 meters
      - Kinect v2: 10 meters
      - Mesa SwissRanger: 8 meters
 
-
-We have found for Kinect v1 that placing the sensors about 10ft -12ft apart in parallel, then overlapping the FOV produces reliable tracking results. When placing the sensors one should also consider that imagers should be placed at all of the corners of tracking area, then additional images should be placed along the edges to fill in gaps as needed. This will allow for the greatest FOV coverage and overlap
+For Kinect v1, we have found that placing the sensors approx. 10ft-12ft apart in parallel, then overlapping the FOV, produces reliable tracking results. When placing the sensors, one should also consider that imagers should be placed at all corners of the tracking area, and then additional imagers should be placed along the edges to fill gaps as needed. This will allow for the greatest FOV coverage and overlap.
 
 **Example Camera Installation:**
 
