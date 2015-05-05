@@ -40,7 +40,7 @@ Please see [Ros 2 NDN publisher](https://github.com/OpenPTrack/ndn-opt/tree/mast
 
 ID is the `person ID`. It does not wrap, and it has a 32 bit INT, so its maximum value is 2147483647. 
 
-### Where does the ID come from ?
+### Where does the ID come from?
 
 There is a different behavior when a track has just been created (NEW). At first, a track is defined as NEW for `sec_remain_new` seconds:
 https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml#L57
@@ -51,7 +51,7 @@ https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_mult
 
 If a track does not become NORMAL within `sec_remain_new` seconds, it is deleted. Once a track is NORMAL, it can be removed only if no detections are associated with it for `sec_before_old" seconds`.
 
-### Where does the ID go when a person exists the system ? 
+### Where does the ID go when a person exits the system? 
 
 In general, an ID (track) is removed after that no detections are associated with it for "sec_before_old" seconds.
 The "sec_before_old" parameter can be changed here:
