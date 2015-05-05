@@ -30,6 +30,6 @@ Rather than have to change the config file and restart the sensor to see the res
  
     rosrun rqt_reconfigure rqt_reconfigure
 
-In this way you can change the detection settings interactively, while someone walks in the space. Typically someone will walk in a sensor’s field of view, while another person will watch for detections while altering the parameter. 
+In this way, you can change the detection settings interactively, while someone is walking in the space. Typically, someone will walk in a sensor’s field of view, as another person is watching for detections while altering the parameter. 
 
-**Note:** Any changes in this GUI are not saved – they must be manually updated in the appropriate file per host and sensor.
+**N.B.:** Changes in this GUI are not saved; they must be manually updated in the appropriate file per host and sensor.
