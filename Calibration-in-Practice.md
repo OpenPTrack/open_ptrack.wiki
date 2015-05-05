@@ -22,12 +22,12 @@ Before starting the calibration process, one should have the largest checkerboar
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Calibartion_one.jpg?raw=true)
 
 - While as close as possible to the initial sensor that will be calibrated, and with the least amount of skew of the checkerboard in relation to the sensor being calibrated, place the checkerboard on the floor (with the checkers facing the sensors and covered).
-     - Standing in front of the checkerboard is a good technique to cover the checkers while working to place the checkerboard properly.
-- Once the checkerboard is in place, uncover the checkerboard and hold it still as possible. Movement in the checkerboard while the sensor is detecting the checkers will cause degrade the tracking.
+     - Standing in front of the checkerboard is a good technique to cover the checkers, while working to place the checkerboard properly.
+- Once the checkerboard is in place, uncover the checkerboard and hold it as still as possible. Movement in the checkerboard while the sensor is detecting the checkers will degrade the tracking.
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Calibartion_two.jpg?raw=true)
 
-- Once OpenPTrack has verified that it has detected the sensor, and added it to the “tree”, cover the checkerboard backup and place the checkerboard close as possible, and with the least amount of skew, showing it to the calibrated sensor and the next sensor to be calibrated.
+- Once OpenPTrack has verified that it has detected the sensor, and has added it to the “tree”, cover the checkerboard backup and place the checkerboard as close as possible, and with the least amount of skew, show it to the calibrated sensor and the next sensor to be calibrated.
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Calibration_Terminal.jpg)
 
