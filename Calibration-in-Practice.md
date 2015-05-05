@@ -15,13 +15,13 @@ Then, while one person is watching the camera video feeds, another person walks 
 - That the FOV can be locked and secured in place (any movement will impact and degrade tracking).
 
 **Calibration Best Practices:**
-Before starting the calibration process, one should have the largest checkerboard printed that they can. The larger the checkers, the less error that will be introduced into tracking. Also, the checkerboard needs to be printed on half-inch or thicker foam core or Garboard. Any bending or shifting of the checkerboard during calibration will degrade tracking. The general calibration process is:
+Before starting the calibration process, one should have the largest checkerboard printed that they can. The larger the checkers, the less error that will be introduced into tracking. Also, the checkerboard needs to be printed on half-inch or thicker foam core or Garboard. Any bending or shifting of the checkerboard during calibration will degrade tracking. The general calibration process is as follows:
 
-- Cover the checkerboard so it cannot be identified by the sensors
+- Cover the checkerboard so it cannot be identified by the sensors.
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Calibartion_one.jpg?raw=true)
 
-- Being close as possible to the initial sensor that will be calibrated, and the least amount of skew of the checkerboard in relation to the sensor being calibrated, place the checkerboard on the floor, with the checkers facing the sensors and covered
+- While as close as possible to the initial sensor that will be calibrated, and with the least amount of skew of the checkerboard in relation to the sensor being calibrated, place the checkerboard on the floor (with the checkers facing the sensors and covered).
      - Standing in front of the checkerboard is a good technique to cover the checkers while working to place the checkerboard properly.
 - Once the checkerboard is in place, uncover the checkerboard and hold it still as possible. Movement in the checkerboard while the sensor is detecting the checkers will cause degrade the tracking.
 
