@@ -1,10 +1,10 @@
-This section will cover how to install the standard network time protocol (NTP), and describe two different NTP configurations that have worked successfully in our test beds. 
+This section covers how to install the standard network time protocol (NTP), and describes two different NTP configurations that have worked successfully in our test beds. 
 
 # NTP
 
-Time synchronization between nodes is critical for OpenPtrack to work.  NTP daemon is sufficient for this.  
+Time synchronization between nodes is critical for OpenPtrack to work. NTP daemon is sufficient for this.  
 
-Currently, detections must have a window of no greater than 1 video frame (at 30 fps, about 33 ms), and ideally far less, to produce valid tracking. In practical systems, we aim for less than 10 ms offset and jitter as reported by NTP, before starting calibration or tracking. 
+Currently, detections must have a window of no greater than 1 video frame (at 30 fps, about 33 ms), and ideally, far less, to produce valid tracking. In practical systems, we aim for less than 10 ms offset and jitter as reported by NTP, before starting calibration or tracking. 
 
 A common symptom of poor host synchronization is 'splitting' - that is, one person being shown as two detections. 
 
