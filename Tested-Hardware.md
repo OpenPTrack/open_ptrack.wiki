@@ -17,20 +17,20 @@ We highly recommend that the RViz visualization component is run on a separate c
 
 **Recommended Configurations**
 
-Note: For any computer being used in an OpenPtrack system we suggest the following minimum hardware specifications, based on our experience:
+Based on our experience, we suggest any computer being used in an OpenPtrack system meet the following minimum hardware specifications:
 
-- Intel i7 processor (as fast as possible)
-- 8GB of RAM
-- At least 40GB free space
-- NVIDIA GPU (for Kinect v2 support)
+- Intel i7 processor (as fast as possible);
+- 8GB of RAM;
+- at least 40GB free space;
+- NVIDIA GPU (for Kinect v2 support).
 
 **Imagers:**
 
 We have tested the following imagers:
 
-- Kinect v1 for XBox 360
-- [Kinect v2](http://www.xbox.com/en-US/xbox-one/accessories/kinect-for-xbox-one)
-- [Mesa SwissRanger 4500](http://www.mesa-imaging.ch/products/sr4500/)
+- Kinect v1 for XBox 360;
+- [Kinect v2](http://www.xbox.com/en-US/xbox-one/accessories/kinect-for-xbox-one);
+- [Mesa SwissRanger 4500](http://www.mesa-imaging.ch/products/sr4500/).
 
 **Computer Manufacturers:**
 
