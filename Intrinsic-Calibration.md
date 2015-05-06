@@ -1,10 +1,10 @@
-This page reviews how to intrinsically calibrate a Kinect v1, Kinect v2, or a Mesa SwissRanger.  This process will allow OpenPTrack to correct for any inconsistencies that were introduced during the manufacturing process.
+This page reviews how to intrinsically calibrate a Kinect v1, Kinect v2, or Mesa SwissRanger. This process will allow OpenPTrack to correct for any inconsistencies that were introduced during the manufacturing process.
  
 _Completing this process for each imager before moving on to [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration) is highly recommended to produce the best tracking results._
 
 ## Single Kinect (Intrinsic Calibration)
 
-This section describes how to intrinsically calibrate a single Kinect v1. This information will be used by the OpenPTrack master to determine distortion of this Kinect v1. This should be done to each Kinect v1 in your OpenPTrack network:
+This section describes how to intrinsically calibrate a single Kinect v1. The information will be used by the OpenPTrack master to determine distortion of the Kinect v1, and this should be done to each Kinect v1 in your OpenPTrack network:
 
 Intrinsic camera calibration of a single Kinect can be performed with [ROS](http://ros.org) package [camera_calibration](http://wiki.ros.org/camera_calibration).
 
@@ -16,17 +16,15 @@ Calibration requires moving a rigid checkerboard pattern in front of the camera,
 
 ### Example of usage:
 
-After launching the camera driver
+After launching the camera driver:
 
     roslaunch detection openni.launch
 
-or
+or (depending on which driver your system uses):
 
     roslaunch detection freenect.launch
 
-depending on which driver your system uses. 
-
-in a separate terminal, run:
+In a separate terminal, run:
 
     rosrun camera_calibration cameracalibrator.py --size 6x5 --square 0.080 image:=/camera/rgb/image_color camera:=/camera/rgb 
 
@@ -59,11 +57,11 @@ After intrinsic calibration (above), with a Microsoft Kinect for XBOX360 connnec
 
 Appearing will be an RGB image with people detections surrounded by white rectangles and an ROS visualizer displaying a top view of people centroids.
 
-## Single Swiss Ranger (Intrinsic Calibration)
+## Single SwissRanger (Intrinsic Calibration)
 
-This section describes how to intrinsically calibrate a single SwissRanger 4500. This information will be used by the OpenPTrack master to determine distortion of this SwissRanger 4500. This should be done to each SwissRanger 4500 in your OpenPTrack network:
+This section describes how to intrinsically calibrate a single SwissRanger 4500. The information will be used by the OpenPTrack master to determine distortion of this SwissRanger 4500, and this should be done to each SwissRanger 4500 in your OpenPTrack network:
 
-Intrinsic camera calibration of a single Swiss Ranger can be performed with [ROS](http://ros.org) package [camera_calibration](http://wiki.ros.org/camera_calibration).
+Intrinsic camera calibration of a single SwissRanger can be performed with [ROS](http://ros.org) package [camera_calibration](http://wiki.ros.org/camera_calibration).
 
 Calibration requires moving a rigid checkerboard pattern in front of the camera, as suggested by the GUI, until calibration is complete. The checkerboard must be moved and inclined in all directions until all GUI bars become green. Then, intrinsic parameters are computed by pressing the **Calibrate** button. And by pressing **Commit**, all parameters are saved to a file and loaded whenever the driver is launched, in order to use the estimated intrinsic parameters.
 
@@ -85,9 +83,9 @@ After a successful calibration, the calibration file created is `opt_calibration
 
 ## Single Kinect v2 (Intrinsic Calibration)
 
-**N.B.: The Kinect v2 is currently only supported by the Development branch of OpenPTrack.**
+**N.B.:** The Kinect v2 is currently only supported by the Development branch of OpenPTrack.
 
-This section describes how to intrinsically calibrate a single Kinect v2. This information will be used by the OpenPTrack master to determine distortion of this Kinect v2. This should be done to each Kinect v2 in your OpenPTrack network:
+This section describes how to intrinsically calibrate a single Kinect v2. The information will be used by the OpenPTrack master to determine distortion of this Kinect v2, and this should be done to each Kinect v2 in your OpenPTrack network:
 
 **N.B.** You may have to execute the following code to run the Kinect v2 commands (you may receive an error when you run this code, but it can be ignored.):
 
@@ -106,16 +104,13 @@ This section describes how to intrinsically calibrate a single Kinect v2. This i
  
      rosrun kinect2_calibration kinect2_calibration record color chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
 
-**NB: be sure to insert the right checkerboard parameters in this string “chess6x5x0.12” when
-launching the executable. The first two numbers are the number of horizontal and vertical
-chess intersections, while the third number is the size of a square in meters. This is valid for
-all the operations described in this guide.**
+**N.B:** Be sure to insert the right checkerboard parameters in the string `chess6x5x0.12` when launching the executable. The first two numbers are the number of horizontal and vertical chess intersections, while the third number is the size of a square in meters. This is valid for all the operations described in this guide.
 
 **4. Move The Checkerboard:**
 Move the checkerboard to different positions, angles, and distances from the sensor ensuring that the
 checkerboard is correctly detected. The checkerboard is being detected correctly when different colored lines overlay the checkerboard's image.
 
-**5. End Color Image Capture:** Kill the color calibration process. The files are automatically saved to the ~/tmp/ folder.
+**5. End Color Image Capture:** Kill the color calibration process. The files are automatically saved to the `~/tmp/` folder.
 
 **6. Calibrate Color:**
 
@@ -129,7 +124,7 @@ checkerboard is correctly detected. The checkerboard is being detected correctly
 Move the checkerboard to different positions, angles, and distances from the sensor ensuring that the
 checkerboard is correctly detected. The checkerboard is being detected correctly when different colored lines overlay the checkerboard's image.
 
-**8. End Infrared Image capture:** Kill the color calibration process. The files are automatically saved to the ~/tmp/ folder.
+**8. End Infrared Image capture:** Kill the color calibration process. The files are automatically saved to the `~/tmp/` folder.
 
 **9.  Calibrate IR:**
 
@@ -139,21 +134,20 @@ checkerboard is correctly detected. The checkerboard is being detected correctly
 
      rosrun kinect2_calibration kinect2_calibration record sync chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
 
-**11. Move the Checkerboard:** Move the checkerboard at different positions, angles, and distances from the sensor making sure that the checkerboard is correctly detected in both color and IR images, that is in both images the colored lines overlay the checkerboard image. When the checkerboard is detected, images are automatically saved every second to the destination folder (~/tmp).
+**11. Move the Checkerboard:** Move the checkerboard to different positions, angles, and distances from the sensor, making sure that the checkerboard is correctly detected in both color and IR images (that is, in both, the colored lines overlay the checkerboard image). When the checkerboard is detected, images are automatically saved every second to the destination folder `~/tmp/`.
 
 **12. Color-IR Calibration:**
 
      rosrun kinect2_calibration kinect2_calibration calibrate sync chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
 
-**13. Move The Calibration Files to the Correct Location:**
+**13. Move Calibration Files to the Correct Location:**
 
 Create the folder that contains Kinect 2 calibration data:
 
      roscd kinect2_bridge
      mkdir pdata/<serial>
 
-The      'serial' is the serial number of the Kinect 2 sensor. You can read it in the console output
-after launching the driver:
+The `serial` is the serial number of the Kinect 2 sensor. You can read it in the console output after launching the driver:
      
      roslaunch kinect2_bridge kinect2_bridge.launch
 
@@ -169,12 +163,12 @@ Copy calibration results from the temporary folder to this folder:
 
      rviz rivz
 
-Now in Rviz change the Fixed Frame to:
+Now, in Rviz, change the Fixed Frame to:
 
      kinect2_head_rgb_optical_frame
 
-and change the Topic to:
+And change the Topic to:
 
      /kinect2_head/depth_lowres/points
 
-Now the color data and the depth points (the point cloud) should be aligned. If they are not your intrinsic calibration was **not** successful and it will need to be redone.  
+Now, the color data and the depth points (the point cloud) should be aligned. If they are not, your intrinsic calibration was **not** successful, and it will need to be redone.  
