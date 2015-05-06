@@ -1,6 +1,6 @@
 ## 1. Perform multi-sensor people tracking.
 
-First, Ctrl-c to quit all `roslaunch opt_calibration sensor_[name].launch` per node. 
+First, **Ctrl-c** to quit all `roslaunch opt_calibration sensor_[name].launch` per node. 
 
 **N.B.:** Repeated sensor starts can hang in memory. It is occasionally necessary to [restart all processes](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#quit-a-process) or simply reboot host.
 
@@ -25,11 +25,11 @@ All parameters used for tracking are in `tracking/conf/tracker_multicamera.yaml`
 
 ## 1.1 Real Time Imager Parameter Adjustment 
 
-This will allow you to change the sensitivity parameters for each unique imager in your network. Best practices for this process can be found in the Deployment Guide [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings) page
+This will allow you to change the sensitivity parameters for each unique imager in your network. Best practices for this process can be found in the Deployment Guide [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings) page.
 
 To enable/disable this refinement in real time via dynamic reconfigure GUI, run:
 
-rosrun rqt_reconfigure rqt_reconfigure
+    rosrun rqt_reconfigure rqt_reconfigure
 
 And select the tracking node.
 
