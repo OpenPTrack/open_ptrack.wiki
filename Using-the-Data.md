@@ -54,7 +54,7 @@ If a track does not become NORMAL within `sec_remain_new` seconds, it is deleted
 
 In general, an ID (track) is removed, and then no detections are associated with it for `sec_before_old` seconds.
 The `sec_before_old` parameter can be changed here:
-[[https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml#L53]]
+[sec_before_old](https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml#L53)
 
 ### What about `tracking filter` topic ?
 
