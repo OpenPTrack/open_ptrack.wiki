@@ -25,7 +25,7 @@ All parameters used for tracking are in `tracking/conf/tracker_multicamera.yaml`
 
 ## 1.1 Real Time Imager Parameter Adjustment 
 
-This will allow you to change the sensitivity parameters for each unique imager in your network. Best practices for this process can be found in the Deployment Guide [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings) page.
+This will allow you to change the sensitivity parameters for each unique imager in your network. Best practices for this process can be found in the Deployment Guide's [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings) page.
 
 To enable/disable this refinement in real time via dynamic reconfigure GUI, run:
 
@@ -61,4 +61,4 @@ The optimization will start, and the refinement matrices will be saved in `regis
 
 In order to use this refinement at tracking time, be sure that the `calibration_refinement` flag in the `tracking/conf` folder is set to `true`.
 
-More information on the best practices can be found in the Deployment Guide [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings) page.
+More information on the best practices can be found in the Deployment Guide's [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings) page.
