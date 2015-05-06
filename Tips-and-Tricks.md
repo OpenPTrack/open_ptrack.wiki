@@ -13,12 +13,12 @@ To update to the latest version:
 
 **N.B.:** Two `--pkg opt_msgs` commands are included above, as sometimes this must be performed twice for all interdependent submodules to compile completely.
 
-**N.B. 2:** To update without losing local configuration changes, from `~/open_ptrack`, before `git pull` above:
+**N.B. 2:** To update OpenPTrack without losing local `tracking.yaml` and `detection.yaml` configuration changes, from `~/open_ptrack/detection` and `~/open_ptrack/tracking`, before you run the command `git pull` above:
 
     git stash save
     git pull
 
-then, after above: 
+then, after updating your OpenPTrack version per the directions above: 
 
     git stash apply
 
