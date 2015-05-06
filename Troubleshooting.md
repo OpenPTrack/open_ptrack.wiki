@@ -57,13 +57,11 @@ A few different issues with the checkerboard can cause poor detection:
 *The checkerboad was in motion when an imager detected it
 *The checkerboad was detected a too great of an angle to a sensor. The checkerboad should be parallel is possible to an imager.
 
-### Significant `doubling` (two IDs for one person)
+### Significant `doubling` (Two IDs for one person)
 
 This problem is increasingly rare, but can still occur. It can be caused, in part, by a non-perfect result of calibration, by the Kinect's non-perfect depth estimation, or [NTP](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization) not in sync across the network. The error in depth estimation increases quadratically with the distance from the sensor (as for stereo cameras). Thus, doubling occurs when detections are far from one (or more) of the cameras. There are two ways to fix this.
 
-First, one can simply clip the offending sensor and not let it detect past the range of good detections by reducing the `max_distance' in one of the `open_ptrack/detection/conf` files, such as in [ground_based_people_detector.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/detection/conf/ground_based_people_detector.yaml) 
-
-[edit]
+First, one can simply clip the offending sensor and not let it detect past the range of good detections by reducing the `max_distance` in one of the `open_ptrack/detection/conf` files, such as in [ground_based_people_detector.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/detection/conf/ground_based_people_detector.yaml) 
 
 Second, one can tune the Kalman filter so that it takes those detections as belonging to the same person, even if that person is not that close.
 
