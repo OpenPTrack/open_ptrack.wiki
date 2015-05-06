@@ -59,7 +59,7 @@ The `sec_before_old` parameter can be changed here:
 ### What about `tracking filter` topic ?
 
 UDP data are also subject to the `tracking filter` node, which adds a further parameter on top, that is `track_lifetime_with_no_detections`:
-[rack_lifetime_with_no_detections](https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_filter.yaml#L7)
+[track_lifetime_with_no_detections](https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_filter.yaml#L7)
 
 With this parameter, you can choose how long you want to see `not visible` tracks in the UDP data (`not visible` means with no detection associated at the current frame). If a track is not visible, what is published is its predicted position.
 
