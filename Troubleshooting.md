@@ -1,6 +1,6 @@
 ### Kinect Cannot Be Found
 
-When installing or updating OpenPTrack, it will pull down the latest drivers for the Kinect, both openni and freenect. On rare occasions, these drivers will not identify the attached Kinect. If neither driver can open the Kinect, it may be necessary to do the following:
+When installing or updating OpenPTrack, it will pull down the latest drivers for the Kinect, both `openni` and `freenect`. On rare occasions, these drivers will not identify the attached Kinect. If neither driver can open the Kinect, it may be necessary to do the following:
 
 add the following lines to `/lib/udev/rules.d/40-libopenni-sensor-primesense0.rules`
 
