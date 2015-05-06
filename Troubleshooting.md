@@ -1,8 +1,8 @@
-### Kinect doesn't start
+### Kinect Cannot Be Found
 
-The OpenPTrack installer pulls down the latest drivers for the kinect - both openni and freenect. On rare occasions, these drivers do not work. If neither sensor loads, it may be necessary to do the following:
+The OpenPTrack installer pulls down the latest drivers for the Kinect - both openni and freenect. On rare occasions, these drivers will not find the attached Kinect. If neither driver can open the Kinect, it may be necessary to do the following:
 
-add the following lines to /lib/udev/rules.d/40-libopenni-sensor-primesense0.rules
+add the following lines to `/lib/udev/rules.d/40-libopenni-sensor-primesense0.rules`
 
     #--avin mod--Kinect
     SUBSYSTEM=="usb", ATTR{idProduct}=="02ae", ATTR{idVendor}=="045e", MODE:="0666", OWNER:="root", GROUP:="video" 
@@ -12,9 +12,13 @@ add the following lines to /lib/udev/rules.d/40-libopenni-sensor-primesense0.rul
     SUBSYSTEM=="usb", ATTR{idProduct}=="02bf", ATTR{idVendor}=="045e", MODE:="0666", OWNER:="root", GROUP:="video" 
     SUBSYSTEM=="usb", ATTR{idProduct}=="02c2", ATTR{idVendor}=="045e", MODE:="0666", OWNER:="root", GROUP:="video" `
 
-Then change the $KINECT_DRIVER system variable to freenect, since openni is not working yet. So, open the .bashrc file in your home directory and make sure it says: KINECT_DRIVER=freenect
+Then change the $KINECT_DRIVER system variable to freenect, since openni is not working yet. So, open the `.bashrc` file in your home directory and make sure it says: `KINECT_DRIVER=freenect`
 
-source ~/.bashrc and restart detection ! 
+now:
+
+     source ~/.bashrc
+
+and restart the calibration or detection process. 
 
 ### Poor Detection 
 
