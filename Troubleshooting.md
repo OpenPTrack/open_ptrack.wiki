@@ -54,8 +54,8 @@ A few different issues with the checkerboard can cause poor detection:
 
 * The checkerboard should be rigid, or transformations between cameras may be estimated incorrectly, i.e., the checkerboad can bend.
 * The checkerboard should have an even number of squares in one direction and an odd number of squares in the other direction, or the checkerboard position may be flipped by the algorithm.
-*The checkerboad was in motion when an imager detected it
-*The checkerboad was detected a too great of an angle to a sensor. The checkerboad should be parallel is possible to an imager.
+* The checkerboad was in motion when an imager detected it
+* The checkerboad was detected a too great of an angle to a sensor. The checkerboad should be parallel is possible to an imager.
 
 ### Significant `doubling` (Two IDs for one person)
 
