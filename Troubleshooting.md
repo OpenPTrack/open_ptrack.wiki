@@ -62,11 +62,19 @@ A few different issues with the checkerboard can cause poor detection:
 This problem is increasingly rare, but can still occur. It can be caused, in part, by a non-perfect result of calibration, by the Kinect's non-perfect depth estimation, or [NTP](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization) not in sync across the network. The error in depth estimation increases quadratically with the distance from the sensor (as for stereo cameras). Thus, doubling occurs when detections are far from one (or more) of the cameras. There are three ways to fix this.
 
 ### 1. Time Synchronization: 
-The most likely culprit of "splitting" is the NTP `offset` being more than 10ms +/- off across the system. If this is the case first verify you have followed the [Time Synchronization](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization). If this is correct restart NTP and allow the system times to converge below 10ms offset by:
+The most likely culprit of "splitting" is the NTP `offset` being more than 10ms +/- off across the system. If this is the case first verify you have followed the [Time Synchronization](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization) instructions. If you have verified these settings are correct restart NTP and allow the system times to converge below 10ms offset by:
 
      sudo service NTP restart
 
-First, one can simply clip the offending sensor and not let it detect past the range of good detections by reducing the `max_distance` in one of the `open_ptrack/detection/conf` files, such as in [ground_based_people_detector.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/detection/conf/ground_based_people_detector.yaml) 
+### Two. Imager Sensing Distance:
+
+One can simply clip the offending sensor and not let it detect past the range of good detections by reducing the `max_distance` in one of the `open_ptrack/detection/conf` files, such as in [ground_based_people_detector.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/detection/conf/ground_based_people_detector.yaml)
+
+Kinect v1's `max_distance` should not be greater than 5.0
+SwissRanger's  `max_distance` should not be greater than 8.0
+Kinect v2's `max_distance` should not be greater than 10.0
+
+To clip a problem sensor reduce the `max_distance` until the splitting has been resolved. 
 
 Second, one can tune the Kalman filter so that it takes those detections as belonging to the same person, even if that person is not that close.
 
