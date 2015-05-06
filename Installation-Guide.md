@@ -28,9 +28,9 @@ source /opt/ros/indigo/setup.bash
     Invoking "make" failed
 
 ### 5. Configure Kinect
-There is a udev issue with some Kinects. To prevent / fix this, follow [these instructions](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
+There is a udev issue with some Kinects. To prevent / fix this, follow [these instructions.](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
 
-You will need to complete the step (above) if you receive this error upon starting a Kinect sensor for calibration:
+You will need to complete the step (above) if you receive the following error (upon starting a Kinect sensor for calibration):
 
     [ INFO] [1414031641.954680151]: No devices connected.... waiting for devices to be connected
 
