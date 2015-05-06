@@ -50,14 +50,18 @@ It may help to see each sensor’s detection individually. To inspect each senso
 
 ### Poor Calibration
 
-* The checkerboard should be rigid, or transformations between cameras may be estimated incorrectly.
+A few different issues with the checkerboard can cause poor detection:
+
+* The checkerboard should be rigid, or transformations between cameras may be estimated incorrectly, i.e., the checkerboad can bend.
 * The checkerboard should have an even number of squares in one direction and an odd number of squares in the other direction, or the checkerboard position may be flipped by the algorithm.
+*The checkerboad was in motion when an imager detected it
+*The checkerboad was detected a too great of an angle to a sensor. The checkerboad should be parallel is possible to an imager.
 
 ### Significant `doubling` (two IDs for one person)
 
-This problem is increasingly rare, but can still occur. It can be caused, in part, by a non-perfect result of calibration and, in part, by the Kinect's non-perfect depth estimation. The error in depth estimation increases quadratically with the distance from the sensor (as for stereo cameras). Thus, doubling occurs when detections are far from one (or more) of the cameras. There are two ways to fix this.
+This problem is increasingly rare, but can still occur. It can be caused, in part, by a non-perfect result of calibration, by the Kinect's non-perfect depth estimation, or [NTP](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization) not in sync across the network. The error in depth estimation increases quadratically with the distance from the sensor (as for stereo cameras). Thus, doubling occurs when detections are far from one (or more) of the cameras. There are two ways to fix this.
 
-First, one can simply clip the offending sensor and not let it detect past the range of good detections. 
+First, one can simply clip the offending sensor and not let it detect past the range of good detections by reducing the `max_distance' in one of the `open_ptrack/detection/conf` files, such as in [ground_based_people_detector.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/detection/conf/ground_based_people_detector.yaml) 
 
 [edit]
 
