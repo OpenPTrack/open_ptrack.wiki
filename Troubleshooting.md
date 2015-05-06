@@ -70,9 +70,9 @@ Then after a few minutes check the `offset` until is has converged:
 
      ntpq -p
 
-### Two. Imager Sensing Distance:
+### 2. Imager Sensing Distance:
 
-One can simply clip the offending sensor and not let it detect past the range of good detections by reducing the `max_distance` in one of the `open_ptrack/detection/conf` files, such as in [ground_based_people_detector.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/detection/conf/ground_based_people_detector.yaml)
+One can simply clip the offending sensor and not let it detect past the range of good detections by reducing the `max_distance` in one of the `open_ptrack/detection/conf` files, such as in [ground_based_people_detector.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/detection/conf/ground_based_people_detector.yaml)file.
 
 Kinect v1's `max_distance` should not be greater than 5.0
 SwissRanger's  `max_distance` should not be greater than 8.0
@@ -80,11 +80,12 @@ Kinect v2's `max_distance` should not be greater than 10.0
 
 To clip a problem sensor reduce the `max_distance` until the splitting has been resolved. 
 
-Second, one can tune the Kalman filter so that it takes those detections as belonging to the same person, even if that person is not that close.
+### 3. Kalman Filer
 
-     tracking/conf/tracker_multicamera.yaml: 
-     - increase 'acceleration_variance' to something like 200 or 500
-     - decrease 'gate_distance_probability' to something like 0.9
+The third way, and least effective way to reduce splitting, by tuning the Kalman filter. This will assist OpenPTrack so that it takes detections belonging to the same person per imager, even if the detections are not in the same location, and merge them to a single person. In the `tracking/conf/tracker_multicamera.yaml`:
+ 
+* Increase 'acceleration_variance' to something between 200 or 500
+* Decrease 'gate_distance_probability' to something around 0.9
 
 These values depend on your particular scenario, thus it is difficult to tell the best value. Also because changing these parameters this way could have the side effect that people close to each other are merged to the same track. Hopefully you won't have to do this ! but just in case... 
 
