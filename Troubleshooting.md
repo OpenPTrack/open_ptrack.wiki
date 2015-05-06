@@ -89,23 +89,23 @@ The third way, and least effective way to reduce splitting, is by tuning the Kal
 
 These values depend on your particular scenario, thus it is difficult to tell the best value. Also because changing these parameters this way could have the side effect that people close to each other are merged to the same track. Hopefully you won't have to do this ! but just in case... 
 
-### Mesa Imager 
+### Mesa SwissRanger 
 
-they often forget themselves and/or it’s hard to find IP. 
-if you don’t know the IP, but you do know the subnet, do 
+The SwissRangers often "forget" their IP adress, or lock up and cannot be detected by the OpenPTrack system. If you don’t know the IP of the SwissRanger, but you do know the subnet, try scanning the subnet to find the correct IP address:
 
     sudo nmap -v -sP 192.168.1.0/24
 
-and you’ll see something like
+and you’ll see something like:
+
     Nmap scan report for 192.168.1.40 [host down]
     Nmap scan report for 192.168.1.41 [host down]
     Nmap scan report for 192.168.1.42
     Host is up (0.00028s latency).
     MAC Address: 00:1C:8D:00:0B:53 (Mesa Imaging)
 
-Note the mesa is far tricker to calibrate in a camera network than kinects, due to the low spatial resolution of it’s ‘RGB’ image.
+This means that your SwissRanger is now on the IP address `192.168.1.42`
 
-if they're unresponsive, they need to be set to default IP:
+If the SwissRanger cannot be found by scanning the subnet, reset your SwissRanger to the default IP address `192.168.1.42` 
 
     unplug power
     unplug ethernet
@@ -113,7 +113,9 @@ if they're unresponsive, they need to be set to default IP:
     wait 45 seconds
     plug in ethernet
 
-should reset to .42
+Your SwissRanger should now be set to an IP of `192.168.1.42`. Verify this by `pining` your SwissRanger
+
+     ping 192.168.1.42
 
 ### Camera Obstruction
 [edit]
