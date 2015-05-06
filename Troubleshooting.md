@@ -26,13 +26,16 @@ and restart the calibration or detection process.
 
 ### Poor Detection 
 
-Whether there are too many (non-person) detections or not enough, the first step is to calibrate the thresholds for detection. This must be done per-node, and recommended per-class of sensor (e.g., just Kinects, then just Mesa Imagers, then just Stereo Cameras).
+Whether there are too many spurious detections or not enough, the first step is to calibrate the thresholds for detection. This must be done per-node, and recommended per-class of sensor (e.g., just Kinects, then just Mesa Imagers, then just Stereo Cameras).
 
-The most significant parameter is `min_confidence_initialization` (for both tracker and detection):
+The most significant parameter is `min_confidence_initialization`, for both tracker and detection:
 
-    tracking/conf/tracker_multicamera.yaml: min_confidence_initialization: 4.0
-    detection/conf/ground_based_people_detector.yaml:ground_based_people_detection_min_confidence -1.75
-    detection/conf/haar_disp_ada_detector.yaml:haar_disp_ada_min_confidence = 2.0
+`tracking/conf/tracker_multicamera.yaml` modify the parameter:
+     min_confidence_initialization: 4.0
+`detection/conf/ground_based_people_detector.yaml` modify the parameter: 
+     ground_based_people_detection_min_confidence -1.75
+`detection/conf/haar_disp_ada_detector.yaml` modify the parameter:
+     haar_disp_ada_min_confidence = 2.0
 
 **N.B.:** Each sensor may need its own thresholds based on the installation: angle, lighting, interference from other Kinects, etc. 
 
