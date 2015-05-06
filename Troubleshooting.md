@@ -116,10 +116,3 @@ If the SwissRanger cannot be found by scanning the subnet, reset your SwissRange
 Your SwissRanger should now be set to an IP of `192.168.1.42`. Verify this by `pining` your SwissRanger
 
      ping 192.168.1.42
-
-### Camera Obstruction
-[edit]
-About the tests from 'low' cameras, I have the feeling that the problem is related to the fact that you are using the SwissRanger and you have an object (the ground) very close to the sensor. In that case, the confidence of the points usually become very low, and since we are thresholding points based on confidence, you could end up with no valid points in the point clouds. 
-To see if this is the problem, you could visualize with RViz the '<swissranger_name>/confidence/image_raw' topic and check the grey values of most of the points.
-In order for the system to work, most points should have confidence above the 'sr_conf_threshold' in the 'detection/conf/ground_based_people_detector_sr_multicamera.yaml' file.
-Maybe you could visually compare the confidence image of the SwissRanger at a standard height with the confidence image you get when it is close to the ground.
