@@ -11,7 +11,7 @@ Or:
      ntpq --p
 
 
-**N.B.**: For person tracking with a single imager, please see the [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Intrinsic-Calibration) page (for example, single Kinect). Otherwise, instructions for multi-sensor detection follow.
+**N.B.:** For person tracking with a single imager, please see the [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Intrinsic-Calibration) page (for example, single Kinect). Otherwise, instructions for multi-sensor detection follow.
 
 There are two existing models of the Kinect for XBOX:
 
@@ -56,7 +56,7 @@ Additionally, a launch file with the name `detection_node_<sensor_id>.launch` is
 
 ## 1. Perform multi-sensor calibration.
 
-The calibration initialization described above creates a main launch file for calibration (`opt_calibration_master.launch`) to be run on the master PC and a launch file for every sensor (`sensor_<sensor_id>.launch`) which launches the driver for the sensor with `id: "<sensor_id>"`. the `sensor_id` was set per machine in the `camera_network.yaml`.
+The calibration initialization described above creates a main launch file for calibration (`opt_calibration_master.launch`) to be run on the master PC and a launch file for every sensor (`sensor_<sensor_id>.launch`) which launches the driver for the sensor with `id: "<sensor_id>"`. The `sensor_id` is set per machine in the `camera_network.yaml`.
 
 To perform the multi-sensor calibration, run (on the master PC):
 
