@@ -92,19 +92,3 @@ To inspect only the detections/markers coming from a specific camera, enlarge th
 https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml
 
 ![Detection Bug](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Detection_debug.png)
-
-### Ground Plane Loss / Drift
-
-Now the `lock_ground` flag can be set to `true` in: 
-
-    detection/conf/ground_based_people_detector.yaml
-    detection/conf/ground_based_people_detector_sr.yaml
-    detection/conf/ground_based_people_detector_sr_multicamera.yaml
-
-This locks the ground plane update to the first estimate. It is set to `false` by default.
-
---------------------edit ----------------- I checked the automatic ground plane estimation based on the point cloud and it works more or less up to 45 degrees of sensor tilt.
-I would suggest you to keep the ground plane estimation mode to automatic (3), so that the ground plane obtained from calibration is used.
-Anyway, since the ground plane estimated from calibration can be a bit off, we added an automatic refinement which starts from the calibration ground plane and tries to refine it based on the point cloud. 
-It works as an automatic ground plane estimation based on the point cloud but with a strong prior given by the calibration. This is automatically done, thus no flags to set.
-Even if you lock the ground plane update, this refinement is done at startup and then the ground is locked.-----------
