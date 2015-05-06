@@ -44,7 +44,7 @@ The most significant parameter is `min_confidence_initialization`, for both trac
 
 **N.B.:** Each sensor may need its own thresholds based on the installation: angle, lighting, interference from other Kinects, etc. 
 
-It may help to see each sensor’s detection individually. To inspect each sensor:
+It may help to see each sensor’s detection individually. To inspect each sensor, in the Rviz visualization software, a `topic` can be added:
 
     rostopic hz /<camera_name>/ground_based_people_detector_<camera_name>/detections
 
