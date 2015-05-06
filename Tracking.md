@@ -35,7 +35,7 @@ And select the tracking node.
 
 ## 1.2 Perform Multi-Imager Calibration - _Optional_ 
 
-_While this step is optional we have found that in OpenPtrack networks with (5) imagers or more, this step is needed to resolve the splitting of a single track._
+_While this step is optional, we have found that in OpenPtrack networks with five imagers or more, it is needed to resolve the splitting of a single track._
 
 After performing [multi-imager calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Multi-Imager-Calibration-and-Tracking-in-a-Distributed-Network) with the checkerboard (Step 6 of this guide), it is possible to perform a refinement of the calibration by exploiting the output of the detection nodes.
 
@@ -61,4 +61,4 @@ The optimization will start, and the refinement matrices will be saved in `regis
 
 In order to use this refinement at tracking time, be sure that the `calibration_refinement` flag in the `tracking/conf` folder is set to `true`.
 
-More information on the best practices can be found in the Deployment Guide [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings) page
+More information on the best practices can be found in the Deployment Guide [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings) page.
