@@ -82,7 +82,7 @@ To clip a problem sensor reduce the `max_distance` until the splitting has been 
 
 ### 3. Kalman Filer
 
-The third way, and least effective way to reduce splitting, by tuning the Kalman filter. This will assist OpenPTrack so that it takes detections belonging to the same person per imager, even if the detections are not in the same location, and merge them to a single person. In the `tracking/conf/tracker_multicamera.yaml`:
+The third way, and least effective way to reduce splitting, is by tuning the Kalman filter. This will assist OpenPTrack so that it takes detections belonging to the same person per imager, even if the detections are not in the same location, and merge them to a single person. In the `tracking/conf/tracker_multicamera.yaml`:
  
 * Increase 'acceleration_variance' to something between 200 or 500
 * Decrease 'gate_distance_probability' to something around 0.9
