@@ -77,10 +77,10 @@ ROS has many layers. Simply using `Ctrl-c` in a sensor window will often not sto
 
 ### Multi-camera Detection Visualization
 
-In order to make the debugging process easier for a multi-node system, visualizing the detections coming from every sensor is made possible with the ROS visualizer in the master node, as already done for tracking information. It is possible to visualize:
+In order to make the debugging process easier for a multi-node system, visualizing the detections coming from every sensor is made possible with the ROS visualizer in the master node, or any PC in the network by running `rviz rviz` then loading the appropriate `Rviz` file, as already done for tracking information. It is possible to visualize:
 
-1. markers showing the current detection positions from every camera;
-2. detection trajectories for every camera.
+1. Markers showing the current detection positions from every camera;
+2. Detection trajectories for every camera.
 
 **N.B.:** Detections coming from different cameras are shown with different colors.
 
@@ -91,7 +91,7 @@ To inspect only the detections/markers coming from a specific camera, enlarge th
 2. Press `Add`, then select `PointCloud2` and press `OK`. Then, select/write in the `Topic` field: `/detector/history`. Please note that the length of these trajectories depends on the `detection_history_size` parameter in the following file: 
 https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml
 
-![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Detection_debug.png)
+![Detection Bug](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Detection_debug.png)
 
 ### Ground Plane Loss / Drift
 
