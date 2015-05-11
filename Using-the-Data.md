@@ -6,7 +6,7 @@ A single track will appear as:
 
 `"{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"\/world"},"tracks":   [{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837}]}"`
 
-To view JSON tracking data on the host running the tracking process, which is generally the master:
+To view JSON tracking data on the host that is running the tracking process (generally, the master):
 
     roslaunch opt_utils udp_listener.launch
 
@@ -26,7 +26,7 @@ One can use a `Script DAT` to receive data and populate a DAT, or similarly for 
 
 For an example of this in a drag-and-drop solution, use the touch component in [docs/assets/openPTrack.tox](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/openPTrack.tox).
 
-It will publish an X, Y that is the average of all tracks. This can be modify as desired. 
+It will publish an X, Y that is the average of all tracks. This can be modified as desired. 
 
 ### Receiving UDP data in Processing
 
