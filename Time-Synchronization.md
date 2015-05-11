@@ -224,7 +224,7 @@ Peers should display the following or similar:
 
 One the server machine, run:
 
-    ntpq -peers
+    ntpq -p
 
 The master should display the following or similar:
 
