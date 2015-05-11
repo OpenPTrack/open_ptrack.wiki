@@ -43,10 +43,10 @@ ID is the `person ID`. It does not wrap, and it has a 32 bit INT, so its maximum
 ### Where does the ID come from?
 
 There is a different behavior when a track has just been created (NEW). At first, a track is defined as NEW for `sec_remain_new` seconds:
-[sec_remain_new](https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml#L57)
+[sec_remain_new](https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml#L57).
 
 During this period, a NEW track can be validated (and become NORMAL) if it gets at least `detections_to_validate` detections in `sec_before_fake` seconds:
-[detections_to_validate](https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml#L59) and [sec_before_fake](https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml#L55)
+[detections_to_validate](https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml#L59) and [sec_before_fake](https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml#L55).
 
 If a track does not become NORMAL within `sec_remain_new` seconds, it is deleted. Once a track is NORMAL, it can be removed only if no detections are associated with it for `sec_before_old" seconds`.
 
