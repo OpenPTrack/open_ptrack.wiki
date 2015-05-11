@@ -44,8 +44,6 @@ To use stereo pairs composed of Point Grey cameras with OpenPTrack, install and 
 
 ### 7. Kinect V2 Installation
 
-**N.B.:** Kinect v2 installation is currently only supported by the Development branch of OpenPTrack.
-
 This section describes how to install the Kinect v2 OpenPTrack dependencies:
 
 **Step 7.1:**
