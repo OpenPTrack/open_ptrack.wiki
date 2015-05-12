@@ -30,7 +30,7 @@ In a separate terminal, run:
 
 For the above, 6x5 is the number of interior vertex points of the checkerboard (not the number of squares) in the two dimensions, and 0.080 is the dimension (in meters) of the squares.
 
-For a step-by-step tutorial on performing intrinsic calibration, please refer to this [page](http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration).
+For a step-by-step tutorial on performing intrinsic calibration, please refer to [camera_calibrationTutorialsMonocularCalibration](http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration).
 
 **N.B.:** In order to avoid singularities in the automatic estimation of checkerboard orientation, use a checkerboard with an even number of squares in one direction and an odd number of squares in the other direction. The more numerous and bigger the squares, the better the calibration.
 
