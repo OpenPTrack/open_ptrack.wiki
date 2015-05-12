@@ -20,7 +20,7 @@ After launching the camera driver:
 
     roslaunch detection openni.launch
 
-or (depending on which driver your system uses):
+Or (depending on which driver your system uses):
 
     roslaunch detection freenect.launch
 
