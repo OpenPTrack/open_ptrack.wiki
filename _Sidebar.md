@@ -30,6 +30,6 @@ How to receive tracking data in:
 * [Processing](https://github.com/OpenPTrack/open_ptrack/wiki/Using%20The%20Data#receiving-udp-data-in-processing)
 * [Named Data Networking](https://github.com/OpenPTrack/open_ptrack/wiki/Using%20The%20Data#publishing-and-receiving-data-over-named-data-networking-ndn)
 
-Notes on [contributing to OPT](https://github.com/OpenPTrack/open_ptrack/wiki/Using%20The%20Data#contributing-to-openptrack) itself.
+Notes on [contributing to OPT](http://openptrack.org/develop/).
 
 ### [OpenPTrack Website](http://openptrack.org)
