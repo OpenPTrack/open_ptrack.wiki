@@ -82,6 +82,8 @@ At this point, it is requested that the user put the checkerboard on the ground 
 
 The origin of the global (`/world`) reference frame is set at the top-right square intersection, as illustrated in the figure below. The `/world` reference frame saved for tracking will have the x-axis pointing towards down and the y-axis pointing towards right. Note that the top of the checkerboard can be univocally determined only if the checkerboard has an odd number of intersections in one direction (e.g., rows) and an even number in the other direction (e.g., cols). The placement of the origin can be checked in Rviz when calibrating the network.
 
+![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/CheckerBoard_Origion.JPG?raw=true)
+
 All extrinsic calibration data are saved to the `opt_calibration_results.launch` file in the `opt_calibration/launch` folder. 
 Moreover, a text file with all camera poses (`camera_poses.txt`) and a launch file (`detection_node_<sensor_id>.launch`) for every sensor are created in the `detection/launch` folder of the master PC. These detection_node files can be used directly to perform distributed people detection after they have been moved to the `detection/launch` folder of the computer attached to the sensor with `<sensor_id>` name. 
 
