@@ -27,7 +27,7 @@ source /opt/ros/indigo/setup.bash
     make: *** [all] Error 2
     Invoking "make" failed
 
-### 5. Configure Kinect
+### 5. Configure Kinect.
 There is a udev issue with some Kinects. To prevent / fix this, follow [these instructions.](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
 
 You will need to complete the step (above) if you receive the following error (upon starting a Kinect sensor for calibration):
