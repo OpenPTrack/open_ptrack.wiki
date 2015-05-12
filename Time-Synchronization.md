@@ -4,7 +4,7 @@ This section covers how to install the standard network time protocol (NTP), and
 
 Time synchronization between nodes is critical for OpenPtrack to work. NTP daemon is sufficient for this.  
 
-Currently, detections must have a window of no greater than 1 video frame (at 30 fps, about 33 ms) and, ideally, far less to produce valid tracking. In practical systems, we aim for less than 10 ms offset and jitter, as reported by NTP, before starting calibration or tracking. 
+Currently, detections must have a window of no greater than one video frame (at 30 fps, about 33 ms) and, ideally, far less to produce valid tracking. In practical systems, we aim for less than 10 ms offset and jitter, as reported by NTP, before starting calibration or tracking. 
 
 A common symptom of poor host synchronization is `splitting`, that is, one person being shown as two detections. 
 
@@ -57,7 +57,7 @@ The client `ntp.conf` needs to be added to all other non-master nodes.
 
 ## Configuration 2
 
-**Server: /etc/ntp.conf:**
+**server: /etc/ntp.conf:**
 
     driftfile /var/lib/ntp/ntp.drift
     
@@ -125,7 +125,7 @@ The 192.168.100.0 should reflect the subnet that your network is set to, i.e, if
      # We are the master, so listen on the subnet but no modification
      restrict 192.168.0.0 mask 255.255.255.0 
 
-**Client: /etc/ntp.conf:**
+**client: /etc/ntp.conf:**
 
     #/etc/ntp.conf, configuration for ntpd; see ntp.conf(5) for help
     
