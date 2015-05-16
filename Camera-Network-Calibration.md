@@ -87,7 +87,7 @@ Moreover, a text file with all camera poses (`camera_poses.txt`) and a launch fi
 
 ## 3. Create files for multi-sensor people tracking.
 
-If not already done, perform:
+If not done already, perform:
 
 * Ctrl-c to exit `roslaunch opt_calibration detection_initializer.launch` before continuing.
 * Ctrl-c to exit all `roslaunch opt_calibration listener.launch` on all hosts before continuing.
