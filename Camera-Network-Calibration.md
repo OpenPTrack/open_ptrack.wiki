@@ -19,7 +19,7 @@ There are two existing models of the Kinect for XBOX:
 
 1473: New firmware: Open source drivers cannot read its serial number and return a list of zeros.
 
-**N.B.:** On any one CPU, we have found that it is best practice to connect only **(1) Kinect** and **(1) Swiss Ranger** for best performance.
+**N.B.:** On any one CPU, we have found that it is best practice to connect only **one Kinect** and **one Swiss Ranger** for best performance.
 
 **Let's start!**
 
@@ -32,11 +32,7 @@ The entire procedure can be summed up with the following steps:
 1. Perform multi-sensor calibration refinement based on people detection (optional).
 1. Perform multi-sensor people tracking.
 
-It is also important to ensure time synchronization between hosts. See instructions [here](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
-
-
-
-
+It is also important to ensure time synchronization between hosts [(instructions)] (https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
 
 Now that you have updated the `camera_network.yaml` and the `.bashrc` file per the [pre-calibration configuration guide](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration), the `camera_network.yaml` can be distributed to all the nodes, so the network can be calibrated. 
 
@@ -70,7 +66,7 @@ When two cameras see the checkerboard, the transformation between the two is est
 
     /<sensor_id> added to the tree.
 
-To start the calibration process, first show the checkerboard to any one of the imagers in the network. Once the imager is added to the tree, this is when ` /<sensor_id> added to the tree.` is printed in the terminal, you can calibrate the next sensor. The checkerboard needs to be shown to the imager that was previously added to the tree, and the next closest imager at the same time to allow the second imager to be calibrated. Once the second imager is added to the tree, either of the two imagers that we added to the tree can be used to calibrate the remaining imagers in the network. Meaning, as an imager is added to the tree is can be used to calibrate any remaining imagers in the network by showing the checkerboard to the calibrated imager(s) and any of the remaining uncalibrated imager(s). Calibration best practices can be found in the OpenPTrack Deployment Guide [Calibration in Practice](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-in-Practice) page.
+To start the calibration process, first show the checkerboard to any one of the imagers in the network. Once the imager is added to the tree, this is when ` /<sensor_id> added to the tree.` is printed in the terminal, and you can calibrate the next sensor. The checkerboard needs to be shown to the imager that was previously added to the tree and, at the same time, the next closest imager, to allow the second imager to be calibrated. Once the second imager is added to the tree, either of the two imagers that were previously added to the tree can be used to calibrate the remaining imagers in the network. Thus, as an imager is added to the tree, it can be used to calibrate any remaining imagers in the network, by showing the checkerboard to the calibrated imager(s) and any of the remaining uncalibrated imager(s). Calibration best practices can be found in the OpenPTrack Deployment Guide [Calibration in Practice](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-in-Practice) page.
 
 When all cameras are calibrated, another output appears:
 
