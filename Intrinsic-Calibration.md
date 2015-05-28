@@ -116,31 +116,31 @@ checkerboard is correctly detected. The checkerboard is being detected correctly
 
      rosrun kinect2_calibration kinect2_calibration calibrate color chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
 
-**6. Infrared Image Capture:**
+**7. Infrared Image Capture:**
 
      rosrun kinect2_calibration kinect2_calibration record ir chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
 
-**7. Move The Checkerboard:**
+**8. Move The Checkerboard:**
 Move the checkerboard to different positions, angles, and distances from the sensor ensuring that the
 checkerboard is correctly detected. The checkerboard is being detected correctly when different colored lines overlay the checkerboard's image.
 
-**8. End Infrared Image capture:** Kill the color calibration process. The files are automatically saved to the `~/tmp/` folder.
+**9. End Infrared Image capture:** Kill the color calibration process. The files are automatically saved to the `~/tmp/` folder.
 
-**9.  Calibrate IR:**
+**10.  Calibrate IR:**
 
      rosrun kinect2_calibration kinect2_calibration calibrate ir chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
 
-**10. Calibrate Poses Between IR and Color:**
+**11. Calibrate Poses Between IR and Color:**
 
      rosrun kinect2_calibration kinect2_calibration record sync chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
 
-**11. Move the Checkerboard:** Move the checkerboard to different positions, angles, and distances from the sensor, making sure that the checkerboard is correctly detected in both color and IR images (that is, in both, the colored lines overlay the checkerboard image). When the checkerboard is detected, images are automatically saved every second to the destination folder `~/tmp/`.
+**12. Move the Checkerboard:** Move the checkerboard to different positions, angles, and distances from the sensor, making sure that the checkerboard is correctly detected in both color and IR images (that is, in both, the colored lines overlay the checkerboard image). When the checkerboard is detected, images are automatically saved every second to the destination folder `~/tmp/`.
 
-**12. Color-IR Calibration:**
+**13. Color-IR Calibration:**
 
      rosrun kinect2_calibration kinect2_calibration calibrate sync chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
 
-**13. Move Calibration Files to the Correct Location:**
+**14. Move Calibration Files to the Correct Location:**
 
 Create the folder that contains Kinect 2 calibration data:
 
@@ -159,7 +159,7 @@ Copy calibration results from the temporary folder to this folder:
 
      cp ~/tmp/calib_color.yaml ~/tmp/calib_ir.yaml ~/tmp/calib_pose.yaml ~/workspace/ros/catkin/src/iai_kinect2/kinect2_bridge/data/<serial>/
 
-**14.  Verify the Calibration:**
+**15.  Verify the Calibration:**
 
      rviz rivz
 
