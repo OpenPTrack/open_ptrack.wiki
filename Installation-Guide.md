@@ -83,10 +83,9 @@ This is the error that will be displayed in the terminal:
      then, type 'roscore' in another shell to actually launch the master program.
 
 
-**Step 6.5:**
-Test.
+### 7. Test
 
-**6.6.1. TEST POINT CLOUD:**
+**7.1. TEST POINT CLOUD:**
 
      roslaunch kinect2_bridge kinect2_bridge.launch
 
@@ -106,13 +105,13 @@ You can test the Point Cloud frame rate with:
 
      rostopic hz /kinect2_head/depth_lowres/points 
 
-**6.6.2. TEST SINGLE-CAMERA TRACKING:**
+**7.2. TEST SINGLE-CAMERA TRACKING:**
 
      roslaunch tracking detection_and_tracking_kinect2.launch
 
 **N.B.:** This has been tested with Ubuntu kernel 3.13.0-37-generic. There were some USB3 issues with previous versions of the kernel.
 
-### 7. Configure time synchronization on all hosts.
+### 8. Configure time synchronization on all hosts.
 
 OpenPtrack requires times synchronization to a millisecond or better. To enable time synchronization, follow [this guide](https://github.com/OpenPTrack/open_ptrack/wiki/Time-Synchronization).
 
