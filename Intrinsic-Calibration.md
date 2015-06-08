@@ -51,7 +51,7 @@ This way, the calibration file will be renamed as `rgb_<camera_id>.yaml` and mov
 
 ### People tracking test with one Kinect and without extrinsic calibration:
 
-After intrinsic calibration (above), with a Microsoft Kinect for XBOX360 connnected, run:
+After intrinsic calibration (above), with a Microsoft Kinect for Xbox 360 connected, run:
 
     roslaunch tracking detection_and_tracking.launch
 
@@ -59,7 +59,7 @@ Appearing will be an RGB image with people detections surrounded by white rectan
 
 ## Single SwissRanger (Intrinsic Calibration)
 
-This section describes how to intrinsically calibrate a single SwissRanger 4500. The information will be used by the OpenPTrack master to determine distortion of this SwissRanger 4500, and this should be done to each SwissRanger 4500 in your OpenPTrack network:
+This section describes how to intrinsically calibrate a single SwissRanger 4500. The information will be used by the OpenPTrack master to determine distortion of this SwissRanger 4500, and this should be done to each SwissRanger 4500 in your OpenPTrack network.
 
 Intrinsic camera calibration of a single SwissRanger can be performed with [ROS](http://ros.org) package [camera_calibration](http://wiki.ros.org/camera_calibration).
 
@@ -85,7 +85,7 @@ After a successful calibration, the calibration file created is `opt_calibration
 
 **N.B.:** The Kinect v2 is currently only supported by the Development branch of OpenPTrack.
 
-This section describes how to intrinsically calibrate a single Kinect v2. The information will be used by the OpenPTrack master to determine distortion of this Kinect v2, and this should be done to each Kinect v2 in your OpenPTrack network:
+This section describes how to intrinsically calibrate a single Kinect v2. The information will be used by the OpenPTrack master to determine distortion of this Kinect v2, and this should be done to each Kinect v2 in your OpenPTrack network.
 
 **N.B.** You may have to execute the following code to run the Kinect v2 commands (you may receive an error when you run this code, but it can be ignored.):
 
