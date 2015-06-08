@@ -85,7 +85,7 @@ Moreover, a text file with all camera poses (`camera_poses.txt`) and a launch fi
 
 **N.B. 2:** The calibration is completely redone. Only the transformation `world`-`fixed_sensor_id` is maintained.
 
-## 3. Create files for multi-sensor people tracking.
+## 2. Create files for multi-sensor people tracking.
 
 If not done already, perform:
 
@@ -101,7 +101,7 @@ And on every PC (including the master), run:
     roslaunch opt_calibration listener.launch
 
 
-## 4. Maintain Ground Plane - _Optional_ 
+## 3. Maintain Ground Plane - _Optional_ 
 
 *Perform a new calibration maintaining the previously estimated floor.*
 
