@@ -1,10 +1,10 @@
-This page reviews how to intrinsically calibrate a Kinect v1, Kinect v2, or Mesa SwissRanger. This process will allow OpenPTrack to correct for any inconsistencies that were introduced during the manufacturing process.
+This page reviews how to calibrate a Kinect v1, Kinect v2, or Mesa SwissRanger intrinsically. This process will allow OpenPTrack to correct for any inconsistencies that were introduced during the manufacturing process.
  
 _Completing this process for each imager before moving on to [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration) is highly recommended to produce the best tracking results._
 
 ## Single Kinect (Intrinsic Calibration)
 
-This section describes how to intrinsically calibrate a single Kinect v1. The information will be used by the OpenPTrack master to determine distortion of the Kinect v1, and this should be done to each Kinect v1 in your OpenPTrack network.
+This section describes how to calibrate a single Kinect v1 intrinsically. The information will be used by the OpenPTrack master to determine distortion of the Kinect v1, and this should be done to each Kinect v1 in your OpenPTrack network.
 
 Intrinsic camera calibration of a single Kinect can be performed with [ROS](http://ros.org) package [camera_calibration](http://wiki.ros.org/camera_calibration).
 
@@ -57,7 +57,7 @@ Appearing will be an RGB image with people detections surrounded by white rectan
 
 ## Single SwissRanger (Intrinsic Calibration)
 
-This section describes how to intrinsically calibrate a single SwissRanger 4500. The information will be used by the OpenPTrack master to determine distortion of this SwissRanger 4500, and this should be done to each SwissRanger 4500 in your OpenPTrack network.
+This section describes how to calibrate a single SwissRanger 4500 intrinsically. The information will be used by the OpenPTrack master to determine distortion of this SwissRanger 4500, and this should be done to each SwissRanger 4500 in your OpenPTrack network.
 
 Intrinsic camera calibration of a single SwissRanger can be performed with [ROS](http://ros.org) package [camera_calibration](http://wiki.ros.org/camera_calibration).
 
