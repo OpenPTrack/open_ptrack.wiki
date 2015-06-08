@@ -1,4 +1,4 @@
-This guide explains how to calibrate a camera network composed of Microsoft Kinect v1 (XBOX version), Kinect v2, and Mesa Swiss Rangers (type SR4500), and how to perform people tracking in a distributed configuration.
+This guide explains how to calibrate a camera network composed of Microsoft Kinect v1 (Xbox version), Kinect v2, and Mesa Swiss Rangers (type SR4500), and how to perform people tracking in a distributed configuration.
 
 _Before calibrating, make sure that the clocks of all OpenPTrack nodes are synchronized using NTP._
 
@@ -72,7 +72,7 @@ When all cameras are calibrated, another output appears:
 
     All cameras added to the tree. Now calibrate the global reference frame and save!
 
-At this point, it is requested that the user put the checkerboard on the ground in the position and orientation which define the global reference frame to be used for people tracking so that at minimum one of the sensors can see the checkerboard. Then, all calibration data can be saved by running:
+At this point, it will be requested for the user put the checkerboard on the ground in the position and orientation which define the global reference frame to be used for people tracking so that at minimum one of the sensors can see the checkerboard. Then, all calibration data can be saved by running:
 
     rostopic pub /opt_calibration/action std_msgs/String "save" -1
 
