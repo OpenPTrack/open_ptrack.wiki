@@ -4,7 +4,7 @@ _Completing this process for each imager before moving on to [Camera Network Cal
 
 ## Single Kinect (Intrinsic Calibration)
 
-This section describes how to intrinsically calibrate a single Kinect v1. The information will be used by the OpenPTrack master to determine distortion of the Kinect v1, and this should be done to each Kinect v1 in your OpenPTrack network:
+This section describes how to intrinsically calibrate a single Kinect v1. The information will be used by the OpenPTrack master to determine distortion of the Kinect v1, and this should be done to each Kinect v1 in your OpenPTrack network.
 
 Intrinsic camera calibration of a single Kinect can be performed with [ROS](http://ros.org) package [camera_calibration](http://wiki.ros.org/camera_calibration).
 
@@ -83,7 +83,7 @@ After a successful calibration, the calibration file created is `opt_calibration
 
 ## Single Kinect v2 (Intrinsic Calibration)
 
-**N.B.:** The Kinect v2 is currently only supported by the Development branch of OpenPTrack.
+**N.B.:** The Kinect v2 is currently only supported by the Development Branch of OpenPTrack.
 
 This section describes how to intrinsically calibrate a single Kinect v2. The information will be used by the OpenPTrack master to determine distortion of this Kinect v2, and this should be done to each Kinect v2 in your OpenPTrack network.
 
@@ -107,7 +107,7 @@ This section describes how to intrinsically calibrate a single Kinect v2. The in
 **N.B:** Be sure to insert the right checkerboard parameters in the string `chess6x5x0.12` when launching the executable. The first two numbers are the number of horizontal and vertical chess intersections, while the third number is the size of a square in meters. This is valid for all the operations described in this guide.
 
 **4. Move The Checkerboard:**
-Move the checkerboard to different positions, angles, and distances from the sensor ensuring that the
+Move the checkerboard to different positions, angles, and distances from the sensor, ensuring that the
 checkerboard is correctly detected. The checkerboard is being detected correctly when different colored lines overlay the checkerboard's image.
 
 **5. End Color Image Capture:** Kill the color calibration process. The files are automatically saved to the `~/tmp/` folder.
@@ -121,7 +121,7 @@ checkerboard is correctly detected. The checkerboard is being detected correctly
      rosrun kinect2_calibration kinect2_calibration record ir chess6x5x0.12 color /kinect2_head/mono/image ir /kinect2_head/ir/image interval 1 ~/tmp/
 
 **8. Move The Checkerboard:**
-Move the checkerboard to different positions, angles, and distances from the sensor ensuring that the
+Move the checkerboard to different positions, angles, and distances from the sensor, ensuring that the
 checkerboard is correctly detected. The checkerboard is being detected correctly when different colored lines overlay the checkerboard's image.
 
 **9. End Infrared Image capture:** Kill the color calibration process. The files are automatically saved to the `~/tmp/` folder.
