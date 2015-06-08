@@ -5,7 +5,7 @@ This section covers the equipment we have tested and have found to work reliably
 **What to run on each computer:**
 
 Our tested configurations include:
-- One computer per Kinect imager, sometimes also running a Swissranger (When connecting two Kinects to a single CPU, tracking on one Kinect will general fail).
+- One computer per Kinect imager, sometimes also running a Swissranger (when connecting two Kinects to a single CPU, tracking on one Kinect will general fail).
 - One computer with a CPU utilization of no more than 70% from detection processes also running the tracking process.
 - A separate laptop running RViz visualizations of the tracking. 
 
