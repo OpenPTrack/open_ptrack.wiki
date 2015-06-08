@@ -76,7 +76,7 @@ At this point, it will be requested for the user put the checkerboard on the gro
 
     rostopic pub /opt_calibration/action std_msgs/String "save" -1
 
-The origin of the global (`/world`) reference frame is set at the top-right square intersection, as illustrated in the figure below. The `/world` reference frame saved for tracking will have the x-axis pointing towards down and the y-axis pointing towards right. Note that the top of the checkerboard can be univocally determined only if the checkerboard has an odd number of intersections in one direction (e.g., rows) and an even number in the other direction (e.g., cols). The placement of the origin can be checked in Rviz when calibrating the network.
+The origin of the global (`/world`) reference frame is set at the top-right square intersection, as illustrated in the figure below. The `/world` reference frame saved for tracking will have the x-axis pointing towards down and the y-axis pointing towards right. The “top” of the checkerboard can be determined by counting the black checkers on each edge of the checkboard. The edge of the checkerboard with the largest number of black squares is the “top” and the origin point (0,0) is the right most intersection of the (2) black and (2) white checkers. 
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/CheckerBoard_Origion.JPG?raw=true)
 
