@@ -5,7 +5,7 @@ This section covers the equipment we have tested and have found to work reliably
 **What to run on each computer:**
 
 Our tested configurations include:
-- One computer per Kinect imager, sometimes also running a Swissranger (when connecting two Kinects to a single CPU, tracking on one Kinect will general fail).
+- One computer per Kinect imager, sometimes also running a Swissranger (when connecting two Kinects to a single CPU, tracking on one Kinect will generally fail).
 - One computer with a CPU utilization of no more than 70% from detection processes also running the tracking process.
 - A separate laptop running RViz visualizations of the tracking. 
 
@@ -23,6 +23,9 @@ Based on our experience, we suggest any computer being used in an OpenPtrack sys
 - 8GB of RAM
 - at least 40GB free space
 - NVIDIA GPU (for Kinect v2 support)
+
+*N.B.: The NVIDIA GPUs that are currently the most stable and supported are as follows: NVidia GeForce 650, 660, 670, 740, 750, 760, 770, 840, 850, 860, 870
+
 
 **Imagers:**
 
