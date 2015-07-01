@@ -24,7 +24,7 @@ Based on our experience, we suggest any computer being used in an OpenPtrack sys
 - at least 40GB free space
 - NVIDIA GPU (for Kinect v2 support)
 
-**N.B.:** The NVIDIA GPUs that we have found to work: NVidia GeForce 650, 660, 670, 740, 750, 760, 770, 840, 850, 860, and 870.
+**N.B.:** The NVIDIA GPUs that have worked for us so far: NVidia GeForce 650, 660, 670, 740, 750, 760, 770, 840, 850, 860, and 870.
 
 
 **Imagers:**
