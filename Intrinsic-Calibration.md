@@ -143,7 +143,7 @@ checkerboard is correctly detected. The checkerboard is being detected correctly
 Create the folder that contains Kinect 2 calibration data:
 
      roscd kinect2_bridge
-     mkdir data/<serial>
+     mkdir -p data/<serial>
 
 The `serial` is the serial number of the Kinect 2 sensor. You can read it in the console output after launching the driver:
      
