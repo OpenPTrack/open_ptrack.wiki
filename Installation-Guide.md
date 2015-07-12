@@ -21,7 +21,7 @@ source /opt/ros/indigo/setup.bash
 ### 3. Install OpenPTrack.
     ./openptrack_install.sh
 
-**N.B.:** For all interdependencies to compile without error, sometimes Step 4 must be run twice. The error will generally look like:
+**N.B.:** For all interdependencies to compile without error, sometimes Step 3 must be run twice. The error will generally look like:
 
     [ 98%] Built target tracker
     make: *** [all] Error 2
