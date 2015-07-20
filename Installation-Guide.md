@@ -97,7 +97,7 @@ Set the Global Options/Fixed Frame as:
 
      /kinect2_head_rgb_optical_frame
 
-**N.B.:** If the fixed frame combo box only shows `map` topic, and does not allow selection of anything else, manually copy and paste the text `kinect2_head_rgb_optical_frame` manually over `map`, and then hit enter. If this fixed frame is not set, the points will not display. 
+**N.B.:** If the fixed frame combo box only shows `map` topic, and does not allow selection of anything else, manually copy and paste the text `kinect2_head_rgb_optical_frame` over `map`, and then hit enter. If this fixed frame is not set, the points will not display. 
 
 Add a PointCloud2 visualization, and set the topic as:
 
