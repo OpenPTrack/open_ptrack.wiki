@@ -97,7 +97,7 @@ Set the Global Options/Fixed Frame as:
 
      /kinect2_head_rgb_optical_frame
 
-**N.B.:** If the fixed frame combo box only shows 'map' topic, and does not allow selection of anything else - manually copy and paste the text: 'kinect2_head_rgb_optical_frame' manually over 'map', and hit enter. If this fixed frame is not set, the points will not display. 
+**N.B.:** If the fixed frame combo box only shows `map` topic, and does not allow selection of anything else, manually copy and paste the text `kinect2_head_rgb_optical_frame` manually over `map`, and then hit enter. If this fixed frame is not set, the points will not display. 
 
 Add a PointCloud2 visualization, and set the topic as:
 
@@ -122,4 +122,3 @@ before continuing, if your ' roslaunch kinect2_bridge kinect2_bridge.launch' pro
 OpenPtrack requires times synchronization to a millisecond or better. To enable time synchronization, follow [this guide](https://github.com/OpenPTrack/open_ptrack/wiki/Time-Synchronization).
 
 After initial installation, to periodically update to the latest release, follow [these steps](https://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks#update-to-latest-version).
-
