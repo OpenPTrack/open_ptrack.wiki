@@ -85,7 +85,7 @@ After a successful calibration, the calibration file created is `opt_calibration
 
 This section describes how to calibrate a single Kinect v2 intrinsically. The information will be used by the OpenPTrack master to determine distortion of this Kinect v2, and this should be done to each Kinect v2 in your OpenPTrack network.
 
-**N.B.** You may have to execute the following code to run the Kinect v2 commands (you may receive an error when you run this code, but it can be ignored.):
+**N.B.** You may have to execute the following code to run the Kinect v2 commands (you may receive an error when you run this code, but it can be ignored):
 
      cd ~/workspace/ros/catkin/devel/lib/kinect2_bridge
      sudo ./kinect2_bridge
