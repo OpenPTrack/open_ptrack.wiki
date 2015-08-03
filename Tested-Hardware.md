@@ -26,6 +26,8 @@ Based on our experience, we suggest any computer being used in an OpenPtrack sys
 
 **N.B.:** The NVIDIA GPUs that have worked for us so far: NVidia GeForce 650, 660, 670, 740, 750, 760, 770, 840, 850, 860, and 870.
 
+**N.B.:** For the Kinect v2 a quad-core CPU with at least 2.2 GHz of frequency and 4MB (6MB preferably) of L2 or L3 cache is recommended. 
+
 
 **Imagers:**
 
