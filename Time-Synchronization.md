@@ -39,7 +39,7 @@ Then, edit the client & server configuration files.
     #server 0.north-america.pool.ntp.org iburst
     server ntp.ucla.edu
     server 127.127.1.0
-    fudge 127.127.1.0 stratum 2
+    fudge 127.127.1.0 stratum 10
     
     
     # Use Ubuntu's ntp server as a fallback.
@@ -75,7 +75,7 @@ Then, edit the client & server configuration files.
     # next lines.  Please do this only if you trust everybody on the network!
     #disable auth
     #broadcastclient
-    #broadcast 192.168.100.255
+    broadcast 192.168.100.255
 
 For other nodes to sync to this master, and if the master is not online, comment out the first external server. Please note that this assumes a 192.168.100.X network (if necessary, change the broadcast to match the network).
 
