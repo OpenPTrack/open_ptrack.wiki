@@ -4,7 +4,7 @@ When OpenPTrack is detecting and tracking people it produces JSON `tracks` and d
 
 A single track will appear as:
 
-`"{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"\/world"},"tracks":   [{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837}]}"`
+`"{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"world"},"tracks":   [{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837,"age":29.471,"confidence".0500193}]}"`
 
 To view JSON tracking data on the host that is running the tracking process (generally, the master):
 
