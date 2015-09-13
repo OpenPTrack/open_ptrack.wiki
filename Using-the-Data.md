@@ -14,9 +14,13 @@ To view JSON tracking data on the host that is running the tracking process (gen
 
 Below, we have included some code samples that demonstrate how to use this in various environments. If you want more detail about track lifetime, see `track format detail` below.
 
+If you need a *simulator* for OpenPTrack data, here is a start in Python - [docs/assets/optsimulate.py](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/optsimulate.py) - as well as a simple data receiver. [docs/assets/optreceiver.py](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/optreceiver.py). Feel free to improve and submit pull requests for such samples! 
+
 ### Receiving UDP data in Python
 
 Please see [docs/assets/udp_example.py](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/udp_example.py) for a basic example of using Python to receive and parse OpenPTrack JSON data. 
+
+A simpler receiver example is also in [docs/assets/optreceiver.py](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/optreceiver.py).
 
 ### Receiving UDP data in Node.js
 
