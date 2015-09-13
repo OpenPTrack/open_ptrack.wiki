@@ -26,6 +26,10 @@ A simpler receiver example is also in [docs/assets/optreceiver.py](https://githu
 
 Please see [docs/assets/node-ptrack.js](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/node-ptrack.js) for a basic example of using Node.js. All parsing is done in the client. 
 
+### Receiving UDP data in Max/MSP
+
+Please see [docs/assets/max](https://github.com/OpenPTrack/open_ptrack/tree/master/docs/assets/max) for an example of using OpenPTrack data in Cycling 74's Max/MSP. 
+
 ### Receiving UDP data in TouchDesigner
 
 One can use a `Script DAT` to receive data and populate a DAT, or similarly for CHOP. 
