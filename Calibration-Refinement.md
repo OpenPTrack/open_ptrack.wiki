@@ -8,5 +8,5 @@ The following image is an example of the calibration refinement walking process.
 
 Then after completing the calibration refinement walking process save the results by entering the below command into a new terminal window: 
 
-rostopic pub /opt_calibration/action std_msgs/String "save" -1
+     rostopic pub /opt_calibration/action std_msgs/String "save" -1
 
