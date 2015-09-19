@@ -12,9 +12,8 @@ To view JSON tracking data on the host that is running the tracking process (gen
 
     roslaunch opt_utils udp_listener.launch
 
-The publish rate is a function of the *integrated framerate* of all camera detections, which can exceed useful rates on large camera networks. To have a known UDP 'frame rate' - you can set UDP to publish at any rate you choose, see [tracking/conf/moving_average_filter.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/moving_average_filter.yaml#L5)
-UDP will be published at an interval of your choosing; the values will be a moving average of the internal/integrated frame rate.
-
+The published rate defaults to 30 hz - but can be customized to better suit your application by editing the 'rate' parameter in [tracking/conf/moving_average_filter.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/moving_average_filter.yaml#L5)
+Then UDP will be published at an interval of your choosing. 
 
 Below, we have included some code samples that demonstrate how to use this in various environments. If you want more detail about track lifetime, see `track format detail` below.
 
