@@ -13,7 +13,7 @@ To view JSON tracking data on the host that is running the tracking process (gen
     roslaunch opt_utils udp_listener.launch
 
 The published rate defaults to 30 hz - but can be customized to better suit your application by editing the 'rate' parameter in [tracking/conf/moving_average_filter.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/moving_average_filter.yaml#L5)
-Then UDP will be published at an interval of your choosing. 
+UDP will then be published at an interval of your choosing. 
 
 Below, we have included some code samples that demonstrate how to use this in various environments. If you want more detail about track lifetime, see `track format detail` below.
 
