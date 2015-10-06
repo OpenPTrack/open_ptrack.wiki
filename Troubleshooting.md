@@ -113,6 +113,6 @@ If the SwissRanger cannot be found by scanning the subnet, reset your SwissRange
     wait 45 seconds
     plug in ethernet
 
-Your SwissRanger should now be set to an IP of `192.168.1.42`. Verify this by `pining` your SwissRanger:
+Your SwissRanger should now be set to an IP of `192.168.1.42`. Verify this by `pinging` your SwissRanger:
 
      ping 192.168.1.42
