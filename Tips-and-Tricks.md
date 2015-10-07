@@ -36,7 +36,7 @@ ROS has many layers. Simply using `Ctrl-c` in a sensor window will often not sto
 
         rosrun rqt_reconfigure rqt_reconfigure
 
-* **record** tracking and detection:
+* **record** detection and tracking messages:
 
         rosbag record -b0 /tf /detector/detections /tracker/tracks
 
