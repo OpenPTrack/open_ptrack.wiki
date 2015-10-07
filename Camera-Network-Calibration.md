@@ -106,7 +106,7 @@ And on every PC (including the master), run:
 
 _While this step is optional, we have found that in OpenPtrack networks with five imagers or more, it is needed to resolve the splitting of a single track._
 
-After performing [multi-imager calibration] with the checkerboard (Step 6 of this guide), it is possible to perform a refinement of the calibration by exploiting the output of the detection nodes.
+After performing multi-imager calibration with the checkerboard as described above, it is possible to perform a refinement of the calibration by exploiting the output of the detection nodes.
 
 This procedure requires one person to move throughout the entire area where tracking is to be performed.
 
