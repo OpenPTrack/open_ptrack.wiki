@@ -1,6 +1,13 @@
 ### Kinect Cannot Be Found
 
-When installing or updating OpenPTrack, this will include the latest drivers for the Kinect, both `openni` and `freenect`. On rare occasions, these drivers will not identify the attached Kinect. If neither driver can open the Kinect, it may be necessary to do the following:
+If your Kinect cannot be detected, try to download older versions of the drivers ([libopenni-sensor-primesense-dev](https://launchpad.net/~v-launchpad-jochen-sprickerhof-de/+archive/ubuntu/pcl/+build/5252450/+files/libopenni-sensor-primesense-dev_5.1.0.41-3%2Btrusty1_amd64.deb) and [libopenni-sensor-primesense0](https://launchpad.net/~v-launchpad-jochen-sprickerhof-de/+archive/ubuntu/pcl/+build/5252450/+files/libopenni-sensor-primesense0_5.1.0.41-3%2Btrusty1_amd64.deb)) and install them manually:
+
+    cd ~/Downloads
+    sudo dpkg -i libopenni-sensor-primesense*
+
+
+If this does not fix the problem, you can try to use the `freenect` driver instead of `openni`.
+Both `openni` and `freenect` are installed together with OpenPTrack, but `openni` is selected by default. If `openni` does not work - this happens in rare occasions - or neither driver can open the Kinect, it may be necessary to do the following:
 
 Add the following lines to `/lib/udev/rules.d/40-libopenni-sensor-primesense0.rules`:
 
@@ -47,6 +54,7 @@ The most significant parameter is `min_confidence_initialization`, for both trac
 It may help to see each sensor’s detection individually. To inspect each sensor, in the Rviz visualization software, a `topic` can be added:
 
     rostopic hz /<camera_name>/ground_based_people_detector_<camera_name>/detections
+
 
 ### Poor Calibration
 
