@@ -81,8 +81,6 @@ After a successful calibration, the calibration file created is `opt_calibration
 
 ## Single Kinect v2 (Intrinsic Calibration)
 
-**N.B.:** The Kinect v2 is currently only supported by the Development Branch of OpenPTrack.
-
 This section describes how to calibrate a single Kinect v2 intrinsically. The information will be used by the OpenPTrack master to determine distortion of this Kinect v2, and this should be done to each Kinect v2 in your OpenPTrack network.
 
 **N.B.** You may have to execute the following code to run the Kinect v2 commands (you may receive an error when you run this code, but it can be ignored):
