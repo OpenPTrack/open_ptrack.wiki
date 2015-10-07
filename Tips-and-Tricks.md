@@ -77,7 +77,7 @@ ROS has many layers. Simply using `Ctrl-c` in a sensor window will often not sto
 
 ### Multi-camera Detection Visualization
 
-In order to make the debugging process easier for a multi-node system, visualizing the detections coming from every sensor is made possible with the ROS visualizer in the master node, or any PC in the network by running `rviz rviz`, then loading the appropriate `Rviz` file, as already done for tracking information. It is possible to visualize:
+In order to make the debugging process easier for a multi-node system, visualizing the detections coming from every sensor is made possible with the ROS visualizer in the master node, or any PC in the network by running `rosrun rviz rviz`, then loading the appropriate `Rviz` file, as already done for tracking information. It is possible to visualize:
 
 1. markers showing the current detection positions from every camera;
 2. detection trajectories for every camera.
@@ -92,3 +92,17 @@ To inspect only the detections/markers coming from a specific camera, enlarge th
 https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_multicamera.yaml.
 
 ![Detection Bug](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/Detection_debug.png)
+
+### Restore previous calibration
+
+The network (extrinsic) calibration information is stored in this file:
+        ~/workspace/ros/catkin/open_ptrack/opt_calibration/conf/camera_poses.yaml
+
+You can save a copy of this file with the name you prefer and use these instructions to restore it:
+1) substitute this file with the calibration file you want to restore:
+        ~/workspace/ros/catkin/open_ptrack/opt_calibration/conf/camera_poses.yaml
+2) repeat [Step 2] (https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration#2-create-files-for-multi-sensor-people-tracking) of the network calibration guide.
+
+Now the old calibration has been restored.
+
+NB: this process does not restore the [calibration refinement procedure] (https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration#3-perform-multi-imager-calibration-refinement---optional), thus it should be repeated.
