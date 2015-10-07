@@ -109,4 +109,4 @@ You can save a copy of this file with the name you prefer and use these instruct
 
 Now the old calibration has been restored.
 
-NB: this process does not restore the [calibration refinement procedure] (https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration#3-perform-multi-imager-calibration-refinement---optional), thus it should be repeated.
+NB: this process does not restore the [calibration refinement procedure] (https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration#3-perform-multi-imager-calibration-refinement---optional) results, thus it should be repeated.
