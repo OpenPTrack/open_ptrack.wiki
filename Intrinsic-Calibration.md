@@ -157,7 +157,7 @@ Copy calibration results from the temporary folder to this folder:
 
 **15.  Verify the Calibration:**
 
-     rviz rivz
+     rosrun rviz rivz
 
 Now, in Rviz, change the Fixed Frame to:
 
