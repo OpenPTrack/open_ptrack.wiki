@@ -33,7 +33,7 @@ To enable/disable this refinement in real time via dynamic reconfigure GUI, run:
 
 And select the tracking node.
 
-## 1.2 Perform Multi-Imager Calibration - _Optional_ 
+## 1.2 Perform Multi-Imager Calibration Refinement - _Optional_ 
 
 _While this step is optional, we have found that in OpenPtrack networks with five imagers or more, it is needed to resolve the splitting of a single track._
 
