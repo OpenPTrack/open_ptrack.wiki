@@ -96,11 +96,14 @@ https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/tracker_mult
 ### Restore previous calibration
 
 The network (extrinsic) calibration information is stored in this file:
+
         ~/workspace/ros/catkin/open_ptrack/opt_calibration/conf/camera_poses.yaml
 
 You can save a copy of this file with the name you prefer and use these instructions to restore it:
 1) substitute this file with the calibration file you want to restore:
+
         ~/workspace/ros/catkin/open_ptrack/opt_calibration/conf/camera_poses.yaml
+
 2) repeat [Step 2] (https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration#2-create-files-for-multi-sensor-people-tracking) of the network calibration guide.
 
 Now the old calibration has been restored.
