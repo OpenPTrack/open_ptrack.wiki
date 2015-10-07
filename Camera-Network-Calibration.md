@@ -130,8 +130,6 @@ The optimization will start, and the refinement matrices will be saved in `regis
 
 In order to use this refinement at tracking time, be sure that the `calibration_refinement` flag in the `tracking/conf` folder is set to `true`.
 
-More information on the best practices can be found in the Deployment Guide's [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings) page.
-
 
 ## 4. Maintain Ground Plane - _Optional_ 
 
