@@ -146,3 +146,31 @@ Instead, on the master PC, run:
 Here `lock_world_frame:=true` informs the calibration procedure to read the previously estimated camera poses, while `fixed_sensor_id:=<sensor_id>` defines the sensor that has not been moved since the previous calibration.
 
 **N.B.:** At least one sensor, `fixed_sensor_id`, must be kept fixed. All the others can be moved or removed, and new sensors can be added.
+ 
+## 5. Define new `world` reference frame for tracking
+
+When performing the calibration of an OpenPTrack network, the tracking reference frame (`world`) is set based on the last position where the checkerboard is seen.
+If you want to specify a different reference frame which tracks should refer to, after the calibration you can launch all the sensors with
+
+   roslaunch opt_calibration sensor_<sensor_id>.launch
+
+and then
+
+   roslaunch opt_define_reference_frame.launch
+
+on the master node.
+
+A GUI (image) appears, where you have to select two reference points and provide their X and Y coordinates in the NEW reference frame. You can follow the instructions in the console output.
+In particular:
+
+- left click: select a reference point (then you will be asked to input X and Y coordinates from the console (press ENTER after every input))
+
+- right click: change image (you can change image until you find the image where you see the reference point you want to insert)
+
+- middle click: compute the new reference frame and save. Do this only after you inserted two (or more) reference points. There is no need to select both reference points from the same image.
+
+After this procedure, you need (as usual) to run the `detection_initializer.launch`.
+Then, you can do tracking in the new reference frame.
+
+NB: the user-defined reference frame must adhere to the convention that the Z axis should point upwards.
+Thus, be aware to choose X and Y directions so that Z points upwards according to the [right-hand rule] (http://en.wikipedia.org/wiki/Right-hand_rule).
