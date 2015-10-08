@@ -164,14 +164,14 @@ A GUI (image) appears, where you have to select two reference points and provide
 
 In particular:
 
-- left click: select a reference point (then you will be asked to input X and Y coordinates from the console (press ENTER after every input))
+- _left click_: select a reference point (then you will be asked to input X and Y coordinates from the console (press ENTER after every input))
 
-- right click: change image (you can change image until you find the image where you see the reference point you want to insert)
+- _right click_: change image (you can change image until you find the image where you see the reference point you want to insert)
 
-- middle click: compute the new reference frame and save. Do this only after you inserted two (or more) reference points. There is no need to select both reference points from the same image.
+- _middle click_: compute the new reference frame and save. Do this only after you inserted two (or more) reference points. There is no need to select both reference points from the same image.
 
 After this procedure, you need (as usual) to run the `detection_initializer.launch`, as described [here] (https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration#2-create-files-for-multi-sensor-people-tracking).
 Then, you can do tracking in the new reference frame.
 
-NB: the user-defined reference frame must adhere to the convention that the Z axis should point upwards.
+**N.B.:** the user-defined reference frame must adhere to the convention that the Z axis should point upwards.
 Thus, be aware to choose X and Y directions so that Z points upwards according to the [right-hand rule] (http://en.wikipedia.org/wiki/Right-hand_rule).
