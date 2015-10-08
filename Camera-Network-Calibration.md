@@ -156,7 +156,7 @@ If you want to specify a different reference frame which tracks should refer to,
 
 and then
 
-    roslaunch opt_define_reference_frame.launch
+    roslaunch opt_calibration opt_define_reference_frame.launch
 
 on the master node.
 
