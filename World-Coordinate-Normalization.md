@@ -12,14 +12,17 @@ Now in the terminal window that `roslaunch opt_calibration opt_define_reference_
 
 Repeat this process until you have entered in all the coordinates to re-orient OpenPTrack's world space. Use the middle click on your mouse to save the new world coordinate system.
 
- 
+The last step of the process is to distribute the new coordinates to the rest of the machines. To do this:
 
-3.            right click to see next imager
+Run the following on the master PC:
 
-4.            left you select a point in the image to set the coordinate
+    roslaunch opt_calibration calibration_initializer.launch
 
-5.            The terminal window will walk you through the rest of the process
+And run the following on every PC (including the master):
 
-6.            Distribute the calibration file as normal
+    roslaunch opt_calibration listener.launch
 
+**N.B.:** The launcher in the master PC must be run first. Otherwise, the listeners will raise an error.
 
+**N.B.:** the user-defined reference frame must adhere to the convention that the Z axis should point upwards.
+Thus, be aware to choose X and Y directions so that Z points upwards according to the [right hand rule](http://en.wikipedia.org/wiki/Right-hand_rule)
