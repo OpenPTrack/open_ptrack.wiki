@@ -19,8 +19,9 @@
 2. [Network Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Network-Configuration)
 3. [Imager Mounting and Placement](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Mounting-and-Placement)
 4. [Calibration in Practice](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-in-Practice)
-5. [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings)
-6. [Calibration Refinement](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-Refinement)
+5. [Quick Start Example](https://github.com/OpenPTrack/open_ptrack/wiki/Quick-Start-Example)
+6. [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings)
+7. [Calibration Refinement](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-Refinement)
 
 ### [How to use the tracking data](http://github.com/OpenPTrack/open_ptrack/wiki/Using The Data)
 
