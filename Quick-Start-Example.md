@@ -28,3 +28,5 @@ On 192.168.100.103
 
      roslaunch opt_calibration sensor_kinectv2_center.launch
 
+
+[Calibrate per normal](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-in-Practice) procedure 
