@@ -16,6 +16,15 @@ Now all all computers in OpenPTrack system including .101 (ssh -XC 192.168.100.1
 
      roslaunch opt_calibration calibration_initializer.launch
 
+
+On each computer connected to a Kinect v2:
+
+     cd ~/workspace/ros/catkin/devel/lib/kinect2_bridge
+
+     sudo ./kinect2_bridge
+
+**Ignore the error!**
+
 On 192.168.100.101:
 
      roslaunch opt_calibration opt_calibration_master.launch
@@ -43,5 +52,21 @@ Now kill all the terminal commands that are still running
 
 ## Detection and Tracking 
 
+**N.B.:** The `sudo ./kinect2_bridge` command only needs to be run again if the computer has been restarted
 
+On Master (192.168.100.101)
+
+     roscore
+
+     roslaunch tracking tracking_node.launch
+
+     roslaunch detection detection_node_kinectv2_left.launch
+
+On 192.168.100.102:
+
+     roslaunch detection detection_node_kinectv2_right.launch
+
+On 192.168.100.103:
+
+      roslaunch detection detection_node__kinectv2_center.launch
      
