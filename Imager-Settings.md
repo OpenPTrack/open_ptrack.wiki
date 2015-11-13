@@ -42,7 +42,7 @@ In this way, you can change the detection settings interactively, while someone 
 
 **Background Subtraction**
 
-When using background subtraction with a Kinect v2 in the `ground_based_people_detector_kinect2.yaml` the "noise filtering also needs to be set to true:
+When using background subtraction with a Kinect v2 in the `ground_based_people_detector_kinect2.yaml` the noise filtering setting also needs to be set to true:
 
     # Denoising flag. If true, a statistical filter is applied to the point cloud to remove noise:
     apply_denoising: true
