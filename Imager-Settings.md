@@ -47,4 +47,4 @@ When using background subtraction with a Kinect v2 in the `ground_based_people_d
     # Denoising flag. If true, a statistical filter is applied to the point cloud to remove noise:
     apply_denoising: true
 
-This allows the background subtraction process to use the noise filtering to remove any "flying pixels" in the space, thus allowing background subtraction to function without reducing detection and tracking sensitivity.
+This allows the background subtraction process to utilize the noise filtering process. This removes any "flying pixels" in the space, thus allowing background subtraction to function without reducing detection and tracking sensitivity.
