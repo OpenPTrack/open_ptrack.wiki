@@ -18,7 +18,7 @@ While there are a lot of parameters, two make the largest difference in changing
 
     ground_based_people_detector_kinect1.yaml
 
-Or in the Kinect v2 it will be in:
+Or for the Kinect v2 it will be in:
 
     ground_based_people_detector_kinect2.yaml
 
@@ -37,3 +37,14 @@ Rather than have to change the config file and restart the sensor to see the res
 In this way, you can change the detection settings interactively, while someone is walking in the space. Typically, someone will walk in a sensor’s field of view, as another person is watching for detections while altering the parameter. 
 
 **N.B.:** Changes in this GUI are not saved; they must be manually updated in the appropriate file per host and sensor.
+
+## Kinect v2 Notes
+
+**Background Subtraction**
+
+When using background subtraction with a Kinect v2 in the `ground_based_people_detector_kinect2.yaml` the "noise filtering also needs to be set to true:
+
+    # Denoising flag. If true, a statistical filter is applied to the point cloud to remove noise:
+    apply_denoising: true
+
+This allows the background subtraction process to use the noise filtering to remove any "flying pixels" in the space, thus allowing background subtraction to function without reducing detection and tracking sensitivity.
