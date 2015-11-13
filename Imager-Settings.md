@@ -18,6 +18,10 @@ While there are a lot of parameters, two make the largest difference in changing
 
     ground_based_people_detector_kinect1.yaml
 
+Or in the Kinect v2 it will be in:
+
+    ground_based_people_detector_kinect2.yaml
+
 is 
 
     haar_disp_ada_min_confidence: 2.0
