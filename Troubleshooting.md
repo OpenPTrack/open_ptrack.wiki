@@ -7,7 +7,7 @@ If your Kinect cannot be detected, try to download older versions of the drivers
 
 
 If this does not fix the problem, you can try to use the `freenect` driver instead of `openni`.
-Both `openni` and `freenect` are installed together with OpenPTrack, but `openni` is selected by default. If `openni` does not work - this happens in rare occasions - or neither driver can open the Kinect, it may be necessary to do the following:
+Both `openni` and `freenect` are installed together with OpenPTrack, but `openni` is selected by default. If `openni` does not work (this happens in rare occasions) or neither driver can open the Kinect, it may be necessary to do the following:
 
 Add the following lines to `/lib/udev/rules.d/40-libopenni-sensor-primesense0.rules`:
 
