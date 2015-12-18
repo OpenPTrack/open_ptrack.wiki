@@ -1,6 +1,6 @@
 ## Tested Hardware
 
-This section covers the equipment we have tested and have found to work reliably and constantly. This is not a definitive list of the hardware or hardware configurations that will work with OpenPTrack. This should be used as a starting point for hardware procurement. 
+This section covers the equipment we have tested and have found to work reliably and continuously. This is not a definitive list of the hardware or hardware configurations that will work with OpenPTrack. This should be used as a starting point for hardware procurement. 
   
 **What to run on each computer:**
 
