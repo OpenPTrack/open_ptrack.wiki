@@ -52,7 +52,7 @@ Additionally, a launch file with the name `detection_node_<sensor_id>.launch` is
 
 ## 1. Perform multi-sensor calibration.
 
-The calibration initialization described above creates a main launch file for calibration (`opt_calibration_master.launch`) to be run on the master PC and a launch file for every sensor (`sensor_<sensor_id>.launch`) which launches the driver for the sensor with `id: "<sensor_id>"`. The `sensor_id` is set per machine in the `camera_network.yaml`.
+The calibration initialization described above creates a main launch file for calibration (`opt_calibration_master.launch`) to be run on the master PC and a launch file for every sensor (`sensor_<sensor_id>.launch`), which launches the driver for the sensor with `id: "<sensor_id>"`. The `sensor_id` is set per machine in the `camera_network.yaml`.
 
 To perform the multi-sensor calibration, run (on the master PC):
 
@@ -72,11 +72,11 @@ When all cameras are calibrated, another output appears:
 
     All cameras added to the tree. Now calibrate the global reference frame and save!
 
-At this point, it will be requested for the user to put the checkerboard on the ground in the position and orientation which define the global reference frame to be used for people tracking so that, at minimum, one of the sensors can see the checkerboard. Then, all calibration data can be saved by running:
+At this point, it will be requested for the user to put the checkerboard on the ground in the position and orientation which define the global reference frame to be used for people tracking, so that, at minimum, one of the sensors can see the checkerboard. Then, all calibration data can be saved by running:
 
     rostopic pub /opt_calibration/action std_msgs/String "save" -1
 
-The origin of the global (`/world`) reference frame is set at the top-right square intersection, as illustrated in the figure below. The `/world` reference frame saved for tracking will have the x-axis pointing towards left and the y-axis pointing towards down. The “top” of the checkerboard can be determined by counting the black checkers on each edge of the checkboard. The edge of the checkerboard with the largest number of black squares is the “top” and the origin point (0,0) is the right most intersection of the (2) black and (2) white checkers. 
+The origin of the global (`/world`) reference frame is set at the top-right square intersection, as illustrated in the figure below. The `/world` reference frame saved for tracking will have the x-axis pointing towards left and the y-axis pointing towards down. The “top” of the checkerboard can be determined by counting the black checkers on each edge of the checkerboard. The edge of the checkerboard with the largest number of black squares is the “top”, and the origin point (0,0) is the right most intersection of the (2) black and (2) white checkers. 
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/CheckerBoard_Origion.JPG?raw=true)
 
