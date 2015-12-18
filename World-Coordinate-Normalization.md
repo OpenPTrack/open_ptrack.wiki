@@ -6,7 +6,7 @@ First, launch `roslaunch detection detection_node_<sensor_id>.launch` for each s
 
     roslaunch opt_calibration opt_define_reference_frame.launch
 
-Now, a GUI will launch showing the video feed from one of the sensors. You can right click on the video to cycle through all the sensor's video feeds. Once you have the sensor's video feed up that you would like to set a new coordinate from, click on the spot in the video that will be a reference point for the new coordinate system. E.g. if you are going to set the new `0,0` for the coordinate system, and that `0,0` is visible in the video feed, left click the `0,0` spot. 
+Now, a GUI will launch showing the video feed from one of the sensors. You can right click on the video to cycle through all the sensor's video feeds. Once you have the sensor's video feed up from which you would like to set a new coordinate, click on the spot in the video that will be a reference point for the new coordinate system, e.g., if you are going to set the new `0,0` for the coordinate system, and that `0,0` is visible in the video feed, left click the `0,0` spot. 
 
 Now in the terminal window that `roslaunch opt_calibration opt_define_reference_frame.launch` was executed in there will be prompts asking for the X and Y coordinates, enter them into the prompt and follow the commands.
 
