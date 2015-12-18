@@ -51,9 +51,9 @@ Now kill all the terminal commands that are still running.
 
 ## Detection and Tracking 
 
-**N.B.:** The `sudo ./kinect2_bridge` command only needs to be run again if the computer has been restarted
+**N.B.:** The `sudo ./kinect2_bridge` command only needs to be run again if the computer has been restarted.
 
-On Master (192.168.100.101)
+On master (192.168.100.101):
 
      roscore
 
