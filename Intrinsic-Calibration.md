@@ -100,7 +100,7 @@ This section describes how to calibrate a single Kinect v2 intrinsically. The in
  
      rosrun kinect2_calibration kinect2_calibration record color chess6x5x0.12 -color /kinect2_head/mono/image -ir /kinect2_head/ir/image -interval 1 ~/tmp/
 
-**N.B:** Be sure to insert the right checkerboard parameters in the string `chess6x5x0.12` when launching the executable. The first two numbers are the number of horizontal and vertical chess intersections, while the third number is the size of a square in meters. This is valid for all the operations described in this guide.
+**N.B:** Be sure to insert the right checkerboard parameters in the string `chess6x5x0.12` when launching the executable. The first two numbers are of the horizontal and vertical chess intersections, while the third number is the size of a square in meters. This is valid for all the operations described in this guide.
 
 **4. Move The Checkerboard:**
 Move the checkerboard to different positions, angles, and distances from the sensor, ensuring that the
