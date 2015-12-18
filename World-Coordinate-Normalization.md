@@ -22,9 +22,9 @@ And run the following on every PC (including the master):
 
     roslaunch opt_calibration listener.launch
 
-In the `roslaunch opt_calibration calibration_initializer.launch` terminal it will confirm the file was distributed and the initializer and the listener terminals can all be closed.
+The `roslaunch opt_calibration calibration_initializer.launch` terminal will confirm the file was distributed and the initializer and the listener terminals can all be closed.
 
 **N.B.:** The launcher in the master PC must be run first. Otherwise, the listeners will raise an error.
 
-**N.B.:** the user-defined reference frame must adhere to the convention that the Z axis should point upwards.
+**N.B.:** The user-defined reference frame must adhere to the convention that the Z axis should point upwards.
 Thus, be aware to choose X and Y directions so that Z points upwards according to the [right hand rule](http://en.wikipedia.org/wiki/Right-hand_rule)
