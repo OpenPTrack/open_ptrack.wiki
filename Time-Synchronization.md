@@ -1,4 +1,4 @@
-This section covers how to install the standard network time protocol (NTP), and describes two different NTP configurations that have worked successfully in our test beds. 
+This section covers how to install the standard network time protocol (NTP), and describes two different NTP configurations that have worked in our test beds. 
 
 # NTP
 
