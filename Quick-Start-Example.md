@@ -6,16 +6,15 @@ Below is an example of one of our quick start guides, which has three (3) Kinect
 
 ## Calibration
 
-On Master (192.168.100.101):
+On the master (192.168.100.101):
 
      roscore
 
      roslaunch opt_calibration calibration_initializer.launch
 
-Now all all computers in OpenPTrack system including .101 (ssh -XC 192.168.100.102 and ssh -XC 192.168.100.103):
+Now, on all computers in OpenPTrack system including .101 (ssh -XC 192.168.100.102 and ssh -XC 192.168.100.103):
 
      roslaunch opt_calibration calibration_initializer.launch
-
 
 On each computer connected to a Kinect v2:
 
