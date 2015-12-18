@@ -14,11 +14,11 @@ and
 
     haar_disp_ada_detector.yaml. 
 
-While there are a lot of parameters, two make the largest difference in changing the sensitivity of detection and tracking. First, the original Kinect as seen in: 
+While there are a lot of parameters, two make the largest difference in changing the sensitivity of detection and tracking. First, for the original Kinect, as seen in: 
 
     ground_based_people_detector_kinect1.yaml
 
-Or for the Kinect v2 it will be in:
+And, for the Kinect v2, as seen in:
 
     ground_based_people_detector_kinect2.yaml
 
