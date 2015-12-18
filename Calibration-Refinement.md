@@ -6,7 +6,7 @@ The following image is an example of the calibration refinement walking process.
 
 ![Calibration_Refinement_Example](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/6.%2020150430_Calibration_Refinement.png?raw=true)
 
-Then after completing the calibration refinement walking process save the results by entering the below command into a new terminal window: 
+Then, after completing the calibration refinement walking process, save the results by entering the following command into a new terminal window: 
 
      rostopic pub /opt_calibration/action std_msgs/String "save" -1
 
