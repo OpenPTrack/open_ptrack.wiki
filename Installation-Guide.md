@@ -2,7 +2,7 @@ This section describes how to install OpenPTrack and the necessary dependencies,
 
 ## Ubuntu 14.04 (64-bit, desktop version)
 
-The following steps will install both the [Robot Operating System (ROS)](http://ros.org) ([Indigo](http://wiki.ros.org/indigo)) and [OpenPTrack](http://openptrack.org) on your PC. The installation process takes about 30 minutes per CPU.
+The following steps will install both [ROS](http://ros.org) ([Indigo](http://wiki.ros.org/indigo)) and [OpenPTrack](http://openptrack.org) on a PC. The installation process takes approximately 30 minutes per CPU.
 
 ### 1. Clone OpenPTrack repository from GitHub.
     sudo apt-get install git -y
