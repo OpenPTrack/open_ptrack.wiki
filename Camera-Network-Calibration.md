@@ -150,15 +150,13 @@ Here `lock_world_frame:=true` informs the calibration procedure to read the prev
 ## 5. Define new reference frame for tracking
 
 When performing the calibration of an OpenPTrack network, the tracking reference frame (`world`) is set based on the last position where the checkerboard is seen.
-If you want to specify a different reference frame which tracks should refer to, after the standard calibration procedure you should launch all the sensors with
+If you want to specify a different reference frame to which tracks should refer, after the standard calibration procedure, you should launch all the sensors with:
 
     roslaunch opt_calibration sensor_<sensor_id>.launch
 
-and then
+And then, on the master node:
 
     roslaunch opt_calibration opt_define_reference_frame.launch
-
-on the master node.
 
 A GUI (image) appears, where you have to select two reference points and provide their X and Y coordinates in the NEW reference frame. You can follow the instructions in the console output.
 
