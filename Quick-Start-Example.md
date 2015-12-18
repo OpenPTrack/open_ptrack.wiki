@@ -47,7 +47,7 @@ With the `listeners` still running:
 
      roslaunch opt_calibration detection_initializer.launch 
 
-Now kill all the terminal commands that are still running
+Now kill all the terminal commands that are still running.
 
 ## Detection and Tracking 
 
