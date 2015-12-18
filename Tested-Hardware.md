@@ -86,7 +86,7 @@ We often use the following parts in our installations:
 - Power Conditioner:
      - [Furman PL-PLUS C 15 Amp](http://www.furmansound.com/product.php?div=01&id=PL-PLUSC)
 
-**Cables To have on Hand:**
+**Cables to have on hand:**
 
 - bulk Cat-5e/Cat-6
 - extension cords
