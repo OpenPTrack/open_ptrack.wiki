@@ -15,5 +15,3 @@ Before starting the OpenPTrack JK1 installation process your device needs to be 
 
     chmod +x JetPack*
 
-    ./JetPack...run
-
