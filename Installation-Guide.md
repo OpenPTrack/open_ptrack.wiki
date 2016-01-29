@@ -7,6 +7,7 @@ The following steps will install both [ROS](http://ros.org) ([Indigo](http://wik
 ### 1. Clone OpenPTrack repository from GitHub.
     sudo apt-get install git -y
     git clone https://github.com/OpenPTrack/open_ptrack.git
+    chmod +x JetPack*
 
 ### 2. Install ROS.
     cd open_ptrack/scripts
