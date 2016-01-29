@@ -12,7 +12,5 @@ Before starting the OpenPTrack JK1 installation process your device needs to be 
 
 1.  Download the nVidia Jetpack [here](https://github.com/OpenPTrack/open_ptrack/blob/jetson-dev/jetpack/JetPackTK1-1.1-cuda6.5-linux-x64.run)
 2.  In Terminal, navigate to the folder where the JetPackTK1 1.1 package was downloaded to then
-
-     chmod +x JetPack*
-
-     ./JetPack...run
+    chmod +x JetPack*
+    ./JetPack...run
