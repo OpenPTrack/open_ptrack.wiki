@@ -17,4 +17,16 @@ Before starting the OpenPTrack JK1 installation process your device needs to be 
     chmod +x JetPack*
     ./JetPack...run
 
-**3.** When the installation process starts, select custom
+**3.** When the installation process starts, select custom:
+![](https://cloud.githubusercontent.com/assets/4822247/12691437/b7c392bc-c6a0-11e5-9829-cc64d1b6a310.png)
+
+**4.** During the custom installation process uncheck all of the packages to be installed except:
+
+    Jetson TK1 Development Pack
+    Linux for Tegra R2 1.3
+    Post Setup
+    Flash Device
+
+Your custom installation screen should now look like this:
+
+![](https://cloud.githubusercontent.com/assets/4822247/12691440/bba67ad4-c6a0-11e5-932c-706b78e82e86.png)
