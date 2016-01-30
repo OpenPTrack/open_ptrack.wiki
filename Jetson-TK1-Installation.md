@@ -84,3 +84,9 @@ Additionally add the below line to the end of the last command:
     SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d8", MODE="0666"
     SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d9", MODE="0666"
 
+**4.** Now insall ulities and permits for Ubuntu Universe and Multiverse:
+
+	sudo apt-add-repository universe
+	sudo apt-add-repository multiverse
+	sudo apt-get update
+	sudo apt-get install -y bash-completion command-not-found locate git gitg vim
