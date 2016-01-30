@@ -244,6 +244,8 @@ You should see the Hz around 20-21 FPS.
 	CatkinJ1
 
 
+After OpenPTrack has been installed, follow the same procedures for configuration as are outlined in the Wiki. The next step in the process will be [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration)
 
+**N.B.:** We suggest, if you are installing OpenPTrack one more than one TK1, after you verify the complete TK1 OpenPTrack installation you image your successful and install the image on the remaining TK1s that will be used in your OpenPTrack network. The imaging directions can be found [here](https://github.com/OpenPTrack/open_ptrack/blob/jetson-dev/docs/jetson_imaging_guide.txt).  
 
 
