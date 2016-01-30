@@ -137,3 +137,28 @@ After reboot SSH back into the device:
 
     ssh -X ubuntu@tegra-ubuntu.local
 
+Install the required scripts:
+
+	cd 
+	sudo apt-get install -y build-essential libturbojpeg libtool autoconf libudev-dev cmake mesa-common-dev freeglut3-dev libxrandr-dev doxygen libxi-dev libjpeg-turbo8-dev
+	git clone https://github.com/openptrack/libfreenect2.git
+	cd libfreenect2
+	git checkout jetson-dev
+	cd depends
+	./install_deps.sh
+	sudo ln -s /usr/lib/arm-linux-gnueabihf/libturbojpeg.so.0.0.0 /usr/lib/arm-linux-gnueabihf/libturbojpeg.so
+	cd ..
+	cd jetson_scripts
+	chmod +x *
+	sudo cp * /usr/bin
+
+**9.** Verify Protonect Installation
+
+Run:
+
+    sudo MaxPerformance &> /dev/null
+
+Any print out on the terminal is fine as long as it is not an error. Now run:
+
+    sudo Status
+
