@@ -84,9 +84,31 @@ Additionally add the below line to the end of the last command:
     SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d8", MODE="0666"
     SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d9", MODE="0666"
 
-**4.** Now insall ulities and permits for Ubuntu Universe and Multiverse:
+**4.** Now install ulities and permits for Ubuntu Universe and Multiverse:
 
 	sudo apt-add-repository universe
 	sudo apt-add-repository multiverse
 	sudo apt-get update
 	sudo apt-get install -y bash-completion command-not-found locate git gitg vim
+
+**5.** Install and configure ROS base system and Point Cloud Library:
+
+	sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+	sudo apt-key adv --keyserver hkp://pool.sks-keyservers.net --recv-key 0xB01FA116
+	sudo apt-get update
+	sudo apt-get install -y ros-indigo-desktop
+	sudo apt-get install -y python-rosinstall
+	sudo add-apt-repository -y ppa:v-launchpad-jochen-sprickerhof-de/pcl
+	sudo apt-get update
+	sudo apt-get install -y libpcl-1.7-all
+	sudo apt-get install -y ros-indigo-compressed-depth-image-transport ros-indigo-compressed-image-transport ros-indigo-pcl-ros ros-indigo-camera-info-manager ros-indigo-driver-base ros-indigo-calibration
+	sudo rosdep init
+	rosdep update
+	echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
+	source ~/.bashrc
+	mkdir -p ~/workspace/ros/catkin/src
+	cd ~/workspace/ros/catkin
+	catkin_make --force-cmake
+	echo "export KINECT_DRIVER=openni" >> ~/.bashrc
+	echo "export LC_ALL=C" >> ~/.bashrc
+	echo "source /home/ubuntu/workspace/ros/catkin/devel/setup.bash" >> ~/.bashrc
