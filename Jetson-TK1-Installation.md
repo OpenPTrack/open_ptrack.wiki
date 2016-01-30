@@ -220,10 +220,29 @@ You can verify the installation by running:
 
 The Terminal print out should look similar to:
 
-[CudaDepthPacketProcessor] avg. time: 21.5727ms -> ~46.3548Hz
-[TegraJpegRgbPacketProcessor] avg. time: 17.6418ms -> ~56.6837Hz
+    [CudaDepthPacketProcessor] avg. time: 21.5727ms -> ~46.3548Hz
+    [TegraJpegRgbPacketProcessor] avg. time: 17.6418ms -> ~56.6837Hz
 
-Repeating until the process is killed.
+Repeating until the process is killed. Additionally, you can check the point cloud frequency by running:
+
+    rostopic hz /kinect2_head/depth_ir/points
+
+You should see the Hz around 20-21 FPS.
+
+**11.** Install OpenPTrack
+
+	cd /home/ubuntu/workspace/ros/catkin/src
+	git clone https://github.com/OpenPTrack/open_ptrack
+	cd open_ptrack
+	git checkout jetson-dev
+	cd scripts
+	chmod +x *
+	./calibration_toolkit_install.sh
+	cd /home/ubuntu/workspace/ros/catkin/
+	catkin_make --pkg calibration_msgs
+	catkin_make --pkg opt_msgs
+	CatkinJ1
+
 
 
 
