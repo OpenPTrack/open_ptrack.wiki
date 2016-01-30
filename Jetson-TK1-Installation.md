@@ -197,3 +197,34 @@ If all libraries and directions were followed properly you will now see, with so
 
 Verify that your TK1 was set to max performance mode correctly, and that your Kinect v2 is connected to the TK1 properly. If you are receiving USB errors there is a possibility your Protonect library was linked to the incorrect version of libusb. To fix this first try rebooting your TK1 and running the above commands again, then connect to the correct library.
 
+Once you are seeing the three images, kill the process and run:
+
+	sudo make install
+
+**10.** Install IAI_KINECT2
+
+	cd /home/ubuntu/workspace/ros/catkin/src
+	git clone https://github.com/OpenPTrack/iai_kinect2
+	cd iai_kinect2
+	git checkout jetson-dev
+	Catkin
+
+If you see internal compiler error, run:
+
+	CatkinJ1
+
+You can verify the installation by running:
+
+	sudo MaxPerformance &> /dev/null
+	roslaunch kinect2_bridge kinect2_bridge_ir.launch
+
+The Terminal print out should look similar to:
+
+[CudaDepthPacketProcessor] avg. time: 21.5727ms -> ~46.3548Hz
+[TegraJpegRgbPacketProcessor] avg. time: 17.6418ms -> ~56.6837Hz
+
+Repeating until the process is killed.
+
+
+
+
