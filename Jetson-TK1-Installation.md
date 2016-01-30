@@ -181,3 +181,19 @@ If everything has been installation correctly the Terminal print out should look
     GPU memory clock (it should be 924000000):
     924000000
 
+If the print out from `sudo Status` does not look like this reboot your TK1 and run the command again. If the print out is still not correct verify that all of the installation steps have been follow.
+
+**9a.** Now plug in your Kinect v2 to a power source **BEFORE** plugging in the Kinect v2 to the USB 3.0 port. After the Kinect v2 is powered, then proceed to connect it to the TK1 USB 3.0 port. Now run:
+
+	cd ../examples/protonect/
+	mkdir build && cd build
+	cmake ..
+	make -j4
+	../bin/Protonect
+
+If all libraries and directions were followed properly you will now see, with some delay because the visualization is being delivered over SSH,  three windows with the depth image, RGB image, and the IR image. If you do not receive any images, and your terminal in only printing:
+
+     [DepthPacketStreamParser::handleNewData] subpacket incomplete (needed X received Y)]
+
+Verify that your TK1 was set to max performance mode correctly, and that your Kinect v2 is connected to the TK1 properly. If you are receiving USB errors there is a possibility your Protonect library was linked to the incorrect version of libusb. To fix this first try rebooting your TK1 and running the above commands again, then connect to the correct library.
+
