@@ -10,6 +10,8 @@ OpenPTrack is currently being ported and tested to work on the [Jetson TK1](http
 
 Before starting the OpenPTrack JK1 installation process your device needs to be flashed per the specifications to follow:
 
+**N.B.:** This process needs to be completed on a secondary **Ubuntu** machine.
+
 **1.** Download the nVidia Jetpack [here](https://github.com/OpenPTrack/open_ptrack/blob/jetson-dev/jetpack/JetPackTK1-1.1-cuda6.5-linux-x64.run)
 
 **2.** In Terminal, navigate to the folder where the JetPackTK1 1.1 package was downloaded to then run:
@@ -28,5 +30,16 @@ Before starting the OpenPTrack JK1 installation process your device needs to be 
     Flash Device
 
 Your custom installation screen should now look like this:
-
 ![](https://cloud.githubusercontent.com/assets/4822247/12691440/bba67ad4-c6a0-11e5-932c-706b78e82e86.png)
+
+**5.** Now follow the installation screen until you are prompted to put your device in Recovery Mode:
+![](https://cloud.githubusercontent.com/assets/4822247/12691442/be3069cc-c6a0-11e5-946f-32b501d4bf52.png)
+
+To put your TK1 in recover mode follow these steps:
+⦁ Power off the TK1 if it is powered on;
+⦁ Connect the TK1 with Micro USB cable to the computer you downloaded the JetPack to;
+⦁ Power on the TK1 (connect AC adapter then press POWER button if the fan does not start automatically).
+⦁ Press and hold the FORCE RECOVERY BUTTON. While pressing it, press and release the RESET button, after two seconds release the FORCE RECOVERY BUTTON.
+
+
+
