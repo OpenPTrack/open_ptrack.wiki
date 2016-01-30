@@ -45,5 +45,13 @@ To put your TK1 in recover mode follow these steps:
 
 ⦁ Press and hold the FORCE RECOVERY BUTTON. While pressing it, press and release the RESET button, after two seconds release the FORCE RECOVERY BUTTON.
 
+Note: To verify your TK1 is indeed in recovery mode, in the Terminal window run:
+
+    lsusb
+
+If there is an entry for an nVidia device your TK1 is in Recovery Mode
+
+**6.** Follow the installation prompts as needed 
+
 
 
