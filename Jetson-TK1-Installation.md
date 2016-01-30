@@ -162,3 +162,22 @@ Any print out on the terminal is fine as long as it is not an error. Now run:
 
     sudo Status
 
+If everything has been installation correctly the Terminal print out should look like:
+
+    CPUs active (it should be 0-3):
+    0-3
+    CPUs freq (it should be 2032500000):
+    2320500
+    2320500
+    2320500
+    2320500
+    CPU governor (it should be userspace):
+    userspace
+    userspace
+    userspace
+    userspace
+    GPU clock (it should be 852000000):
+    852000000
+    GPU memory clock (it should be 924000000):
+    924000000
+
