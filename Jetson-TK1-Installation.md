@@ -59,3 +59,28 @@ If there is an entry for an nVidia device your TK1 is in Recovery Mode
     
     ssh -X ubuntu@tegra-ubuntu.local
 
+The default username and password will be:
+
+    ubuntu
+
+**2.** Enabling Full USB 3.0 Performance
+
+Edit `/boot/extlinux/extlinux.conf` by changing the entry
+
+    usb_port_owner_info=0
+
+To
+
+    usb_port_owner_info=2
+
+Additionally add the below line to the end of the last command:
+
+    also usbcore.autosuspend=-1
+
+**3.** Now the udev rule for the Kinect v2 needs to be added. To do this create `/etc/udev/rules.d/90-kinect2.rules` with the following text:
+
+    # ATTR{product}=="Kinect2"
+    SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02c4", MODE="0666"
+    SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d8", MODE="0666"
+    SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d9", MODE="0666"
+
