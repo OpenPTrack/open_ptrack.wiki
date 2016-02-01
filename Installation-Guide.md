@@ -27,7 +27,7 @@ source /opt/ros/indigo/setup.bash
     make: *** [all] Error 2
     Invoking "make" failed
 
-**N.B.:** It is suggested the `/open_ptrack` folder that is contained in your `/home` folder is deleted, and a symlink is placed in the `/home` folder from the `/workspace` folder. E.x.: `ln -s  ~/workspace/ros/catkin/open_ptrack /home/remap`  
+**N.B.:** It is suggested the `/open_ptrack` folder that is contained in your `/home` folder is deleted, and a symlink is placed in the `/home` folder from the `/workspace` folder. E.x.: `ln -s  ~/workspace/ros/catkin/src/open_ptrack /home/remap`  
 
 ### 4. Configure Kinect.
 There is a udev issue with some Kinects. To prevent / fix this, follow [these instructions.](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
