@@ -75,7 +75,7 @@ To
 
 Additionally add the below line to the end of the last command:
 
-    also usbcore.autosuspend=-1
+    usbcore.autosuspend=-1
 
 **3.** Now the udev rule for the Kinect v2 needs to be added. To do this create `/etc/udev/rules.d/90-kinect2.rules` with the following text:
 
