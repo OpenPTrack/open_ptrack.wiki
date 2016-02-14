@@ -2,7 +2,7 @@
 
 If, after calibration, you find that OpenPTrack's world coordinate system does not match what is needed for your visualization or interactive system, the coordinate system can be changed manually. We have found that using three reference points works best, with one of the points being `0,0`. To change the coordinate system:
 
-First, launch `roslaunch detection detection_node_<sensor_id>.launch` for each sensor in your system. Once all the sensors in your network are detecting run:
+First, launch `roslaunch detection detection_node_<sensor_id>.launch` for each sensor in your system. Once all the sensors in your network are detecting, run:
 
     roslaunch opt_calibration opt_define_reference_frame.launch
 
