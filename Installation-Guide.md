@@ -68,7 +68,7 @@ Install Kinect 2 driver and ROS package:
 Reboot.
 
 **Step 6.4:**
-Sometimes the Kinect 2 will not work because the OS parameters are not set correctly. To set those parameters, run:
+Sometimes the Kinect 2 will not work because the OS parameters are not set correctly. To set those parameters correctly, run:
 
      cd ~/workspace/ros/catkin/devel/lib/kinect2_bridge
      sudo ./kinect2_bridge
