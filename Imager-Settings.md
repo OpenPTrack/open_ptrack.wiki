@@ -24,7 +24,7 @@ And, for the Kinect v2, as seen in:
 
 is the parameter found in the above files:
 
-   ground_based_people_detection_min_confidence: -1.75
+    ground_based_people_detection_min_confidence: -1.75
 
 Making it smaller (-2, 0, 1, etc) makes it more sensitive to people.  If it is too small, it will create false detections.
 
