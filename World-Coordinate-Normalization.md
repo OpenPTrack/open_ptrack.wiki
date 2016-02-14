@@ -10,7 +10,7 @@ Now, a GUI will launch showing the video feed from one of the sensors. You can r
 
 In the terminal window that `roslaunch opt_calibration opt_define_reference_frame.launch` was executed, there will now be prompts asking for the X and Y coordinates. Enter them into the prompt and follow the commands.
 
-Repeat this process until you have entered all the coordinates to re-orient OpenPTrack's world space. Use the middle click on your mouse to save the new world coordinate system when completed.
+Repeat this process until you have entered all the coordinates to re-orient OpenPTrack's world space. Use the middle click on your mouse to save, after you have set all the required points to save the new world coordinate system.
 
 The last step of the process is to distribute the new coordinates to the rest of the machines in your OpenPTrack system. To do this:
 
