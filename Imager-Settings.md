@@ -22,9 +22,9 @@ And, for the Kinect v2, as seen in:
 
     ground_based_people_detector_kinect2.yaml
 
-is 
+is the parameter found in the above files:
 
-    haar_disp_ada_min_confidence: 2.0
+   ground_based_people_detection_min_confidence: -1.75
 
 Making it smaller (-2, 0, 1, etc) makes it more sensitive to people.  If it is too small, it will create false detections.
 
