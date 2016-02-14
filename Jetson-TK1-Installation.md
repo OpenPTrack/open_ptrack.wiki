@@ -115,7 +115,7 @@ Additionally, add the following line to the end of the last command:
 
 **f.** Install on configure NTP per [these](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization) directions.
 
-**7.** Install CUDA
+**g.** Install CUDA:
 
 	wget http://developer.download.nvidia.com/compute/cuda/6_5/rel/installers/cuda-repo-l4t-r21.2-6-5-prod_6.5-34_armhf.deb
 	sudo dpkg -i cuda-repo-l4t-r21.2-6-5-prod_6.5-34_armhf.deb
@@ -127,13 +127,13 @@ Additionally, add the following line to the end of the last command:
 	echo "export LD_LIBRARY_PATH=/usr/local/cuda/lib:$LD_LIBRARY_PATH" >> ~/.bashrc
 	source ~/.bashrc
 
-**8.** Install Libfreenect2 and Max Performance Scripts
+**h.** Install Libfreenect2 and Max Performance Scripts.
 
-First reboot your TK1:
+First, reboot your TK1:
 
     sudo reboot
 
-After reboot SSH back into the device:
+After reboot, SSH back into the device:
 
     ssh -X ubuntu@tegra-ubuntu.local
 
@@ -152,7 +152,7 @@ Install the required scripts:
 	chmod +x *
 	sudo cp * /usr/bin
 
-**9.** Verify Protonect Installation
+**i.** Verify Protonect Installation.
 
 Run:
 
@@ -162,7 +162,7 @@ Any print out on the terminal is fine as long as it is not an error. Now run:
 
     sudo Status
 
-If everything has been installation correctly the Terminal print out should look like:
+If everything has been installed correctly, the Terminal print out should look like:
 
     CPUs active (it should be 0-3):
     0-3
@@ -181,9 +181,9 @@ If everything has been installation correctly the Terminal print out should look
     GPU memory clock (it should be 924000000):
     924000000
 
-If the print out from `sudo Status` does not look like this reboot your TK1 and run the command again. If the print out is still not correct verify that all of the installation steps have been follow.
+If the print out from `sudo Status` does not look like this, reboot your TK1 and run the command again. If the print out is still not correct, verify that all of the installation steps have been followed.
 
-**9a.** Now plug in your Kinect v2 to a power source **BEFORE** plugging in the Kinect v2 to the USB 3.0 port. After the Kinect v2 is powered, then proceed to connect it to the TK1 USB 3.0 port. Now run:
+**i.1.** Plug in your Kinect v2 to a power source **BEFORE** plugging in the Kinect v2 to the USB 3.0 port. After the Kinect v2 is powered, then proceed to connect it to the TK1 USB 3.0 port. Now run:
 
 	cd ../examples/protonect/
 	mkdir build && cd build
@@ -191,17 +191,17 @@ If the print out from `sudo Status` does not look like this reboot your TK1 and 
 	make -j4
 	../bin/Protonect
 
-If all libraries and directions were followed properly you will now see, with some delay because the visualization is being delivered over SSH,  three windows with the depth image, RGB image, and the IR image. If you do not receive any images, and your terminal in only printing:
+If all libraries and directions were followed properly, you will now see, with some delay because the visualization is being delivered over SSH, three windows with the depth image, RGB image, and the IR image. If you do not receive any images, and your terminal is only printing:
 
      [DepthPacketStreamParser::handleNewData] subpacket incomplete (needed X received Y)]
 
-Verify that your TK1 was set to max performance mode correctly, and that your Kinect v2 is connected to the TK1 properly. If you are receiving USB errors there is a possibility your Protonect library was linked to the incorrect version of libusb. To fix this first try rebooting your TK1 and running the above commands again, then connect to the correct library.
+verify that your TK1 was set to max performance mode correctly and that your Kinect v2 is connected to the TK1 properly. If you are receiving USB errors, there is a possibility your Protonect library was linked to the incorrect version of libusb. To fix this, first try rebooting your TK1 and running the commands (above) again; then, connect to the correct library.
 
 Once you are seeing the three images, kill the process and run:
 
 	sudo make install
 
-**10.** Install IAI_KINECT2
+**j.** Install IAI_KINECT2:
 
 	cd /home/ubuntu/workspace/ros/catkin/src
 	git clone https://github.com/OpenPTrack/iai_kinect2
@@ -229,7 +229,7 @@ Repeating until the process is killed. Additionally, you can check the point clo
 
 You should see the Hz around 20-21 FPS.
 
-**11.** Install OpenPTrack
+**k.** Install OpenPTrack:
 
 	cd /home/ubuntu/workspace/ros/catkin/src
 	git clone https://github.com/OpenPTrack/open_ptrack
@@ -243,8 +243,7 @@ You should see the Hz around 20-21 FPS.
 	catkin_make --pkg opt_msgs
 	CatkinJ1
 
-
-After OpenPTrack has been installed, follow the same procedures for configuration as are outlined in the Wiki. The next step in the process will be [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration)
+After OpenPTrack has been installed, follow the same procedures for configuration that are outlined in the Wiki. The next step in the process will be [Pre-Calibration Configuration (https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration).
 
 **N.B.:** We suggest, if you are installing OpenPTrack one more than one TK1, after you verify the complete TK1 OpenPTrack installation you image your successful Ubuntu OS, then install the image on the remaining TK1s that will be used in your OpenPTrack network. The imaging directions can be found [here](https://github.com/OpenPTrack/open_ptrack/blob/jetson-dev/docs/jetson_imaging_guide.txt).  
 
