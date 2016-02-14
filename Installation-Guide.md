@@ -44,7 +44,7 @@ To use stereo pairs composed of Point Grey cameras, install and build (from sour
     cd ~/workspace/ros/catkin
     catkin_make --force-cmake
 
-### 6. Kinect V2 Installation
+### 6. Kinect V2 Installation.
 
 This section describes how to install the Kinect v2 OpenPTrack dependencies:
 
@@ -84,9 +84,9 @@ This is the error that will be displayed in the terminal:
      then, type 'roscore' in another shell to actually launch the master program.
 
 
-### 7. Test
+### 7. Test.
 
-**7.1. TEST POINT CLOUD:**
+**7.1. Test Point Cloud:**
 
      roslaunch kinect2_bridge kinect2_bridge.launch
 
