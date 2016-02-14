@@ -30,7 +30,7 @@ source /opt/ros/indigo/setup.bash
 **N.B.:** It is suggested that the `/open_ptrack` folder contained in your `/home` folder be deleted, and that a symlink be placed in the `/home` folder from the `/workspace` folder. E.g.: `ln -s  ~/workspace/ros/catkin/src/open_ptrack /home/remap`  
 
 ### 4. Configure Kinect.
-There is a udev issue with some Kinects. To prevent / fix this, follow [these instructions.](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
+There is a udev issue with some Kinects. To prevent/fix this, follow [these instructions.](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
 
 You will need to complete the step (above) if you receive the following error (upon starting a Kinect sensor for calibration):
 
