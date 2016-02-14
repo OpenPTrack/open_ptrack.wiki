@@ -53,7 +53,7 @@ Install your graphic card drivers (if not already installed), e.g.:
   
      sudo apt-get install nvidia-331-dev
 
-After the installation, if you are using a Nvidia card, substitute the default OpenCL libraries (old and not standards-compliant) with the working ones:
+After the installation, if you are using a Nvidia card, substitute the default OpenCL libraries (old and not standards-compliant) with working ones:
 
      sudo apt-get install ocl-icd-opencl-dev
 
