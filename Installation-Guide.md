@@ -37,7 +37,7 @@ You will need to complete the step (above) if you receive the following error (u
     [ INFO] [1414031641.954680151]: No devices connected.... waiting for devices to be connected
 
 ### 5. Configure Point Grey Stereo Cameras (optional).
-To use stereo pairs composed of Point Grey cameras with OpenPTrack, install and build (from source) the ROS wrapper for Point Grey cameras from the `OpenPTrack/pointgrey_camera_driver` repository:
+To use stereo pairs composed of Point Grey cameras, install and build (from source) the ROS wrapper for Point Grey cameras from the `OpenPTrack/pointgrey_camera_driver` repository:
 
     cd ~/workspace/ros/catkin/src
     git clone https://github.com/OpenPTrack/pointgrey_camera_driver.git
