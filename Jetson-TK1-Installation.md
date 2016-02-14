@@ -45,7 +45,7 @@ To put your TK1 in recover mode, follow these steps:
 
 ⦁ Press and hold the FORCE RECOVERY BUTTON. While pressing it, press and release the RESET button; after two seconds, release the FORCE RECOVERY BUTTON.
 
-To verify your TK1 is indeed in recovery mode, in the Terminal window run:
+**N.B.:** To verify your TK1 is indeed in recovery mode, in the Terminal window run:
 
     lsusb
 
@@ -247,5 +247,4 @@ You should see the Hz around 20-21 FPS.
 After OpenPTrack has been installed, follow the same procedures for configuration as are outlined in the Wiki. The next step in the process will be [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration)
 
 **N.B.:** We suggest, if you are installing OpenPTrack one more than one TK1, after you verify the complete TK1 OpenPTrack installation you image your successful Ubuntu OS, then install the image on the remaining TK1s that will be used in your OpenPTrack network. The imaging directions can be found [here](https://github.com/OpenPTrack/open_ptrack/blob/jetson-dev/docs/jetson_imaging_guide.txt).  
-
 
