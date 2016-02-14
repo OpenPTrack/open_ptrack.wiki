@@ -36,12 +36,16 @@ Your custom installation screen should now look like this:
 ![](https://cloud.githubusercontent.com/assets/4822247/12691442/be3069cc-c6a0-11e5-946f-32b501d4bf52.png)
 
 To put your TK1 in recover mode, follow these steps:
+
 ⦁ Power off the TK1 (if it is powered on);
+
 ⦁ Connect the TK1 with a Micro USB cable to the computer to which you downloaded the JetPack;
+
 ⦁ Power on the TK1 (connect AC adapter, then press POWER button if the fan does not start automatically);
+
 ⦁ Press and hold the FORCE RECOVERY BUTTON. While pressing it, press and release the RESET button; after two seconds, release the FORCE RECOVERY BUTTON.
 
-Note: To verify your TK1 is indeed in recovery mode, in the Terminal window run:
+To verify your TK1 is indeed in recovery mode, in the Terminal window run:
 
     lsusb
 
