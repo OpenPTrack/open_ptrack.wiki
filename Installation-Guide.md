@@ -64,7 +64,6 @@ Install Kinect 2 driver and ROS package:
      chmod +x kinect2_install.sh
      ./kinect2_install.sh
 
-
 **Step 6.3:**
 Reboot.
 
