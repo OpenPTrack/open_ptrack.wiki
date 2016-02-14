@@ -48,7 +48,7 @@ To use stereo pairs composed of Point Grey cameras, install and build (from sour
 
 This section describes how to install the Kinect v2 OpenPTrack dependencies:
 
-**Step 6.1:**
+**6.1:**
 Install your graphic card drivers (if not already installed), e.g.:
   
      sudo apt-get install nvidia-331-dev
@@ -57,17 +57,17 @@ After the installation, if you are using a Nvidia card, substitute the default O
 
      sudo apt-get install ocl-icd-opencl-dev
 
-**Step 6.2:**
+**6.2:**
 Install Kinect 2 driver and ROS package:
 
      roscd open_ptrack/../scripts
      chmod +x kinect2_install.sh
      ./kinect2_install.sh
 
-**Step 6.3:**
+**6.3:**
 Reboot.
 
-**Step 6.4:**
+**6.4:**
 Sometimes the Kinect 2 will not work because the OS parameters are not set correctly. To set those parameters correctly, run:
 
      cd ~/workspace/ros/catkin/devel/lib/kinect2_bridge
@@ -86,7 +86,7 @@ This is the error that will be displayed in the terminal:
 
 ### 7. Test.
 
-**7.1. Test Point Cloud:**
+**7.1.** Test Point Cloud:
 
      roslaunch kinect2_bridge kinect2_bridge.launch
 
@@ -108,7 +108,7 @@ You can test the Point Cloud frame rate with:
 
      rostopic hz /kinect2_head/depth_lowres/points 
 
-**7.2. TEST SINGLE-CAMERA TRACKING:**
+**7.2.** Test Single-Camera Tracking:
 
 Before continuing, if your `roslaunch kinect2_bridge kinect2_bridge.launch` process is still running, hit ctrl-c in that window, and wait for it to quit before continuing. 
 
