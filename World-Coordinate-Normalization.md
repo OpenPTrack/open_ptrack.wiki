@@ -26,5 +26,5 @@ The `roslaunch opt_calibration calibration_initializer.launch` terminal will con
 
 **N.B.:** The launcher in the master PC must be run first. Otherwise, the listeners will raise an error.
 
-**N.B.:** The user-defined reference frame must adhere to the convention that the Z axis should point upwards.
+**N.B.2:** The user-defined reference frame must adhere to the convention that the Z axis should point upwards.
 Thus, be aware to choose X and Y directions so that Z points upwards according to the [right hand rule](http://en.wikipedia.org/wiki/Right-hand_rule).
