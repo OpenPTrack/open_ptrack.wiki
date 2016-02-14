@@ -20,7 +20,7 @@ Then, edit the client & server configuration files.
 
 **N.B.:** We have successfully used two NTP configurations. The first configuration has been used in smaller networks, five or less CPUs. This configuration also normalizes the time on each CPU faster; the offset converges quickly. The second configuration has been used in larger networks, more than five CPUs. We have found this configuration to be more stable over larger networks; the offset is less likely to drift, but the time across the network takes longer to converge. Either configuration can be used in any configuration interchangeably.
 
-## Configuration 1:
+## Configuration 1
 
 **server: /etc/ntp.conf:**
 
@@ -100,7 +100,7 @@ There is a lot of other "stuff" on the client that has to be removed. Some setti
 
 The client `ntp.conf` needs to be added to all other non-master nodes. 
 
-## Configuration 2:
+## Configuration 2
 
 **server: /etc/ntp.conf:**
 
@@ -142,7 +142,7 @@ The client `ntp.conf` needs to be added to all other non-master nodes.
 
 **N.B:** In the above configuration, three portions of the code need to be changed:
 
-### One
+### Portion One
 
     # Do not use a low minpoll/maxpoll, to keep things typical to outside world
     server time1.ucla.edu iburst
@@ -150,7 +150,7 @@ The client `ntp.conf` needs to be added to all other non-master nodes.
 
 The two UCLA NTP servers should be changed to the NTP servers closest to where your installation is physically located.
 
-### Two 
+### Portion Two 
 
     peer 192.168.100.102 minpoll 4 maxpoll 6 iburst
     peer 192.168.100.103 minpoll 4 maxpoll 6 iburst
@@ -160,7 +160,7 @@ The two UCLA NTP servers should be changed to the NTP servers closest to where y
 
 The peers should reflect the CPUs in your network that are not acting as the server machine. The network this reflects has six CPUs; the master's IP address is 192.168.100.101; the peer IP addresses are 192.168.100.102 - .106.
 
-### Three
+### Portion Three
 
      # We are the master, so listen on the subnet but no modification
      restrict 192.168.100.0 mask 255.255.255.0 
@@ -206,7 +206,7 @@ The 192.168.100.0 should reflect the subnet that your network is set to, i.e, if
 
 **N.B.:** Again, there are two changes that need to be made:
 
-### One
+### Change One
 
      # We are the master, so listen on the subnet but no modification
      restrict 192.168.100.0 mask 255.255.255.0 
@@ -216,7 +216,7 @@ The 192.168.100.0 should reflect the subnet that your network is set to, i.e, if
      # We are the master, so listen on the subnet but no modification
      restrict 192.168.0.0 mask 255.255.255.0
 
-### Two
+### Change Two
 
     peer 192.168.100.102 minpoll 4 maxpoll 6 iburst
     peer 192.168.100.103 minpoll 4 maxpoll 6 iburst
@@ -245,7 +245,7 @@ And while also not necessary, to start every time on system start (which will ad
 
 **To verify that NTP has converged:**
 
-##  Configuration 1
+##  Configuration 1 Verification
 
 Regardless, to confirm time synchronization, per host type:
 
@@ -265,7 +265,7 @@ Peers should display the following or similar:
     ==============================================================================
     *opt-node-4.loca 164.67.62.199	2 u	2   64   37	0.078   -1.867   1.670
 
-## Configuration 2
+## Configuration 2 Verification
 
 One the server machine, run:
 
