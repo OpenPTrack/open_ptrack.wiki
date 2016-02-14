@@ -63,35 +63,35 @@ The default username and password will be:
 
     ubuntu
 
-**2.** Enabling Full USB 3.0 Performance
+**b.** Enabling Full USB 3.0 Performance
 
 Edit `/boot/extlinux/extlinux.conf` by changing the entry
 
     usb_port_owner_info=0
 
-To
+to
 
     usb_port_owner_info=2
 
-Additionally add the below line to the end of the last command:
+Additionally, add the following line to the end of the last command:
 
     usbcore.autosuspend=-1
 
-**3.** Now the udev rule for the Kinect v2 needs to be added. To do this create `/etc/udev/rules.d/90-kinect2.rules` with the following text:
+**c.** Now the udev rule for the Kinect v2 needs to be added. To do this, create `/etc/udev/rules.d/90-kinect2.rules` with the following text:
 
     # ATTR{product}=="Kinect2"
     SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02c4", MODE="0666"
     SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d8", MODE="0666"
     SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d9", MODE="0666"
 
-**4.** Now install ulities and permits for Ubuntu Universe and Multiverse:
+**d.** Now install utilities and permits for Ubuntu Universe and Multiverse:
 
 	sudo apt-add-repository universe
 	sudo apt-add-repository multiverse
 	sudo apt-get update
 	sudo apt-get install -y bash-completion command-not-found locate git gitg vim
 
-**5.** Install and configure ROS base system and Point Cloud Library:
+**e.** Install and configure ROS base system and Point Cloud Library:
 
 	sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 	sudo apt-key adv --keyserver hkp://pool.sks-keyservers.net --recv-key 0xB01FA116
@@ -113,7 +113,7 @@ Additionally add the below line to the end of the last command:
 	echo "export LC_ALL=C" >> ~/.bashrc
 	echo "source /home/ubuntu/workspace/ros/catkin/devel/setup.bash" >> ~/.bashrc
 
-**6.** Install on configure NTP per [these](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization) directions.
+**f.** Install on configure NTP per [these](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization) directions.
 
 **7.** Install CUDA
 
