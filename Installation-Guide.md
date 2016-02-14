@@ -116,7 +116,7 @@ Before continuing, if your `roslaunch kinect2_bridge kinect2_bridge.launch` proc
 
 **N.B.:** This has been tested with Ubuntu kernel 3.13.0-37-generic. There were some USB3 issues with previous versions of the kernel.
 
-**N.B. #2:** After every reboot, one must run step 6.4 to reset permissions and allow Kinect 2 to work for detection. 
+**N.B.2:** After every reboot, one must run step 6.4 to reset permissions and allow Kinect 2 to work for detection. 
 
 ### 8. Configure time synchronization on all hosts.
 
