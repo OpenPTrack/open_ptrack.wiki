@@ -35,7 +35,7 @@ Your custom installation screen should now look like this:
 **5.** Now follow the installation screen until you are prompted to put your device in Recovery Mode:
 ![](https://cloud.githubusercontent.com/assets/4822247/12691442/be3069cc-c6a0-11e5-946f-32b501d4bf52.png)
 
-To put your TK1 in recover mode follow these steps:
+To put your TK1 in recover mode, follow these steps:
 
 ⦁ Power off the TK1 if it is powered on;
 
