@@ -30,6 +30,12 @@ Making it smaller (-2, 0, 1, etc) makes it more sensitive to people. If it is to
 
 The correct setting is one that generates dense/consistent detections when someone is in the space and no detections whatsoever when the space is unoccupied. 
 
+The second parameter that changes the sensitivity of detection is in the file `tracker_multicamera.yam`, which can be found in `\open_ptrack\tracking\conf`. Changing the parameter:
+
+    min_confidence_initialization: 4.0  
+
+will make the system overall more sensitive. The lower the value the more sensitive the detection will be.
+
 Rather than having to change the config file and restart the sensor to see the result, to ‘explore’ and change these parameters in real time:
  
     rosrun rqt_reconfigure rqt_reconfigure
