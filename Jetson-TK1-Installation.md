@@ -8,7 +8,7 @@ OpenPTrack is currently being ported and tested to work on the [Jetson TK1](http
 
 ## Flashing the TK1
 
-Before starting the OpenPTrack JK1 installation process your device needs to be flashed per the specifications to follow:
+Before starting the OpenPTrack JK1 installation process, your device needs to be flashed per the folling specifications:
 
 **N.B.:** This process needs to be completed on a secondary **Ubuntu** machine.
 
