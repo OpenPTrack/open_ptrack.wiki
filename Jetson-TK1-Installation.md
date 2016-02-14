@@ -49,7 +49,7 @@ To put your TK1 in recover mode, follow these steps:
 
     lsusb
 
-If there is an entry for an nVidia device your TK1 is in Recovery Mode
+If there is an entry for an nVidia device, your TK1 is in Recovery Mode.
 
 **6.** Follow the installation prompts as needed 
 
