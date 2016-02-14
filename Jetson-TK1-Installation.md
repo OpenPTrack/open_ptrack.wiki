@@ -51,11 +51,11 @@ To put your TK1 in recover mode, follow these steps:
 
 If there is an entry for an nVidia device, your TK1 is in Recovery Mode.
 
-**6.** Follow the installation prompts as needed 
+**6.** Follow the installation prompts as needed. 
 
-## Installing OpenPTrack on Flashed TK1
+#Installing OpenPTrack on Flashed TK1
 
-**1.** After flashing your TK1 SSH into it by:
+**i.** After flashing your TK1, SSH into it by:
     
     ssh -X ubuntu@tegra-ubuntu.local
 
