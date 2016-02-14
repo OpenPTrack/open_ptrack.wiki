@@ -100,7 +100,7 @@ There is a lot of other "stuff" on the client that has to be removed. Some setti
 
 The client `ntp.conf` needs to be added to all other non-master nodes. 
 
-## Configuration 2
+## Configuration 2:
 
 **server: /etc/ntp.conf:**
 
