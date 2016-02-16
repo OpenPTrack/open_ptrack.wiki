@@ -223,7 +223,7 @@ The Terminal print out should look similar to:
     [CudaDepthPacketProcessor] avg. time: 21.5727ms -> ~46.3548Hz
     [TegraJpegRgbPacketProcessor] avg. time: 17.6418ms -> ~56.6837Hz
 
-Repeating until the process is killed. Additionally, you can check the point cloud frequency by running:
+Repeating until the process is killed. Additionally, you can check the point cloud frequency by running (the roslaunch kinect2_bridge kinect2_bridge_ir.launch must be running!):
 
     rostopic hz /kinect2_head/depth_ir/points
 
