@@ -22,7 +22,8 @@
 4. [Calibration in Practice](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-in-Practice)
 5. [Quick Start Example](https://github.com/OpenPTrack/open_ptrack/wiki/Quick-Start-Example)
 6. [Imager Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Imager-Settings)
-7. [Calibration Refinement](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-Refinement)
+7. [Manual Ground Plane](https://github.com/OpenPTrack/open_ptrack/wiki/Manual-Ground-Plane)
+8. [Calibration Refinement](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-Refinement)
 
 ### [How to use the tracking data](http://github.com/OpenPTrack/open_ptrack/wiki/Using The Data)
 
