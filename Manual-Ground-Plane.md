@@ -23,3 +23,5 @@ https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_
 After the points are selected, articulate the image again to verify that no flying pixels were selected spuriously:
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_3_points.jpg) 
+
+To save the three points selected use the `q` key. The screen will close, and the ground plane that was selected will be used for the sensor's detection.
