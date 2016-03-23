@@ -16,4 +16,10 @@ After the screen appears, we have found it easiest to scroll into the space wher
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_start_2.jpg)
 *Note:* We have found that after the spot that will be used to select the three points is zoomed in on, the image should be articulated in a way to verify there are no flying pixels are over the selection area. 
 
+Now, to select the three points hold the `shift` key and use the `left mouse button` to select the three points. It should look similar to this:
 
+https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_3_points_2.jpg
+
+After the points are selected, articulate the image again to verify that no flying pixels were selected spuriously:
+
+![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_3_points.jpg) 
