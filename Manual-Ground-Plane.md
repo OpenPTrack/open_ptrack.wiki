@@ -9,5 +9,6 @@ to
 Once this change has been saved to the .yaml file, stop the detection process for the sensor and restart it. Once the sensor is restarted after a few moments a pick three points window should appear (verify if you are using SSH to control the sensor that the `-XC` flag was used so the pick three points screen can pass through the SSH connection). If everything is working properly this screen should appear:
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_initital.jpg)
+*Note:* In tracking environments with dark floors when starting a Kinect v2 camera, we have found it necessary to place large white objects on the floor to create a surface that the three points can be chosen from.
 
      
