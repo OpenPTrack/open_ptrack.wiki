@@ -30,7 +30,7 @@ To reuse the ground plane that was selected after a sensor restart a few changes
 
      read_ground_from_file: true
 
-Then change [lock ground](https://github.com/OpenPTrack/open_ptrack/blob/master/detection/conf/ground_based_people_detector_kinect2.yaml#L9) to true:
+Lastly, change [lock ground](https://github.com/OpenPTrack/open_ptrack/blob/master/detection/conf/ground_based_people_detector_kinect2.yaml#L9) to true:
 
      lock_ground: false
 
