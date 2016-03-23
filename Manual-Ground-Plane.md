@@ -9,12 +9,12 @@ to:
 Once this change has been saved to the .yaml file, stop the detection process for the sensor, and then restart it. Once the sensor is restarted, after a few moments, a pick-three-points window should appear. Verify if you are using SSH to control the sensor that the `-XC` flag was used, in order for the pick-three-points screen to be able to pass through the SSH connection. If everything is working properly, the following screen should appear:
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_initital.jpg)
-*Note:* In tracking environments with dark floors when starting a Kinect v2 camera, we have found it necessary to place large white object on the floor to create a surface that the three points can be chosen from. This is the white square in the image above.
+**N.B.:** In tracking environments with dark floors, when starting a Kinect v2 camera, we have found it necessary to place a large white object on the floor to create a surface from which the three points can be chosen. This is the white square in the image above.
 
-After the screen appears, we have found it easiest to zoom into the space where the three points will be selected from. This can be done be using the center wheel on the mouse, or by using the `f` key with the courser over the spot that will be used to select the three points. It should now look like this:
+After the screen appears, we have found it easiest to zoom into the space from where the three points will be selected. This can be done by using the center wheel on the mouse, or by using the `f` key with the cursor over the spot that will be used to select the three points. It should now look like this:
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_start_2.jpg)
-*Note:* We have found that after the spot that will be used to select the three points is zoomed in on, the image should be articulated in a way to verify there are no flying pixels are over the selection area. 
+**N.B.:** We have found that after the spot that will be used to select the three points is zoomed in on, the image should be articulated in a way to verify there are no flying pixels are over the selection area. 
 
 Now, to select the three points hold the `shift` key and use the `left mouse button` to select the three points. It should look similar to this:
 
