@@ -14,7 +14,7 @@ Once this change has been saved to the .yaml file, stop the detection process fo
 After the screen appears, we have found it easiest to zoom into the space from where the three points will be selected. This can be done by using the center wheel on the mouse, or by using the `f` key with the cursor over the spot that will be used to select the three points. It should now look like this:
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_start_2.jpg)
-**N.B.:** We have found that after zooming in on the spot that will be used to select the three points, the image should be articulated in a way that verifies there are no pixels not in the ground plane
+**N.B.:** We have found that after zooming in on the spot that will be used to select the three points, the image should be articulated in a way that verifies there are no pixels not in the ground plane.
 
 Now, to select the three points, hold the `shift` key, and use the `left mouse button` to select the three points. It should look similar to this:
 
