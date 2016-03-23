@@ -34,7 +34,7 @@ Lastly, change [lock ground](https://github.com/OpenPTrack/open_ptrack/blob/mast
 
      lock_ground: false
 
-If a camera is moved the:
+If a camera is moved then:
 
      read_ground_from_file: true
 
