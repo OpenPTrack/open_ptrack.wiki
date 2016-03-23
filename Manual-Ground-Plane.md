@@ -20,11 +20,11 @@ Now, to select the three points, hold the `shift` key, and use the `left mouse b
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_3_points_2.jpg)
 
-After the points are selected, articulate the image again to verify that no flying pixels were selected spuriously:
+After the points are selected, articulate the image again to verify that no flying pixels were selected spuriously.
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_3_points.jpg) 
 
-To save the three points selected use the `q` key. The screen will close, and the ground plane that was selected will be used for the sensor's detection.
+To save the three points selected, use the `q` key. The screen will close, and the ground plane that was selected will be used for the sensor's detection.
 
 To reuse the ground plane that was selected after a sensor restart, a few changes need to be made to the `ground_based_people_detector_kinect2.yaml` or `ground_based_people_detector_kinect1.yaml` depending on the sensor(s) that is being used. First change [read from ground file](https://github.com/OpenPTrack/open_ptrack/blob/master/detection/conf/ground_based_people_detector_kinect2.yaml#L7) to true:
 
