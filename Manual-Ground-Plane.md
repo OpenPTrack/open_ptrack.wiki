@@ -11,7 +11,7 @@ Once this change has been saved to the .yaml file, stop the detection process fo
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_initital.jpg)
 *Note:* In tracking environments with dark floors when starting a Kinect v2 camera, we have found it necessary to place large white object on the floor to create a surface that the three points can be chosen from. This is the white square in the image above.
 
-After the screen appears, we have found it easiest to scroll into the space where the three points will be selected from. This can be done be using the center wheel on the mouse, or by using the `f` key with the courser over the spot that will be used to select the three points. It should looked like this:
+After the screen appears, we have found it easiest to zoom into the space where the three points will be selected from. This can be done be using the center wheel on the mouse, or by using the `f` key with the courser over the spot that will be used to select the three points. It should now look like this:
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_start_2.jpg)
 *Note:* We have found that after the spot that will be used to select the three points is zoomed in on, the image should be articulated in a way to verify there are no flying pixels are over the selection area. 
