@@ -34,4 +34,12 @@ Lastly, change [lock ground](https://github.com/OpenPTrack/open_ptrack/blob/mast
 
      lock_ground: false
 
-     
+If a camera is moved the:
+
+     read_ground_from_file: true
+
+needs to be returned to
+
+     read_ground_from_file: false
+
+This will allow the ground plane to be reset manually by the user.
