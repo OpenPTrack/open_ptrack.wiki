@@ -18,7 +18,7 @@ After the screen appears, we have found it easiest to zoom into the space where 
 
 Now, to select the three points hold the `shift` key and use the `left mouse button` to select the three points. It should look similar to this:
 
-https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_3_points_2.jpg
+![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_3_points_2.jpg)
 
 After the points are selected, articulate the image again to verify that no flying pixels were selected spuriously:
 
