@@ -6,7 +6,7 @@ to:
 
      ground_estimation_mode: 0
 
-Once this change has been saved to the .yaml file, stop the detection process for the sensor, and then restart it. Once the sensor is restarted, after a few moments, a pick-three-points window should appear. If you are using SSH to control the sensor verify that the `-XC` flag was used, i.e. `ssh -XC 192.168.100.101`. In order for the pick-three-points screen to pass through the SSH connection the `-XC` flag needs to have been used. Otherwise the terminal window will print an error and the pick three points window will not appear. If everything is working properly, the following screen should appear:
+Once this change has been saved to the .yaml file, stop the detection process for the sensor, and then restart it. Once the sensor is restarted, after a few moments, a pick-three-points window should appear. If you are using SSH to control the sensor, verify that the `-XC` flag was used, i.e. `ssh -XC 192.168.100.101`. In order for the pick-three-points screen to pass through the SSH connection, the `-XC` flag needs to have been used. Otherwise, the terminal window will print an error, and the pick-three-points window will not appear. If everything is working properly, the following screen should appear:
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_initital.jpg)
 **N.B.:** In tracking environments with dark floors, when starting a Kinect v2 camera, we have found it necessary to place a large, flat white object on the floor to create a surface from which the three points can be chosen. This is the white square in the image above.
