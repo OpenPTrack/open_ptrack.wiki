@@ -7,3 +7,6 @@
 4. In the file /home/Ubuntu/workspace…/open_ptrack/tracking/conf/tracker_multicamera.yaml for min_confidence_initialization: the values that work well for me are between -3.0 and -6.0
 5. having the cameras high allows for easier calibration
 6. he TK1 and TX1 have a rolling shutter issue, when moving the checkerboard during calibration first, cover the checkerboard with your body, then verify the system is no longer collecting images. After this then you can move the checkerboard.
+
+* NTP -set locally to argentina? 
+
