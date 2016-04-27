@@ -8,7 +8,7 @@ OpenPTrack is currently being ported and tested to work on the [Jetson TX1](http
 
 2. Now, in terminal windows navigate to where the Jetpack file was downloaded and run:
 
-    chmod +x JetPack*
+     chmod +x JetPack*
 
 then
 
