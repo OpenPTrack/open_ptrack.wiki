@@ -18,8 +18,33 @@ Then,
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/tx1_jetpack_install.jpg?raw=true)
 
-4.After the Jetpack installation is complete, SSH into the TX1 from another machine:
+## Configuring TX1 for OpenPTrack
+
+1.After the Jetpack installation is complete, SSH into the TX1 from another machine:
 
      ssh -XC ubuntu@tegra-ubuntu
 
 The default password is `ubuntu` if requested.
+
+2.Enabling full 3.0 performance is needed. To do this, on the TX1:
+
+     gedit /boot/extlinux/extlinux.conf
+
+Then the line `usb_port_owner_info=0` needs to be changed to:
+
+     usb_port_owner_info=2
+
+and the following line needs to be added as the last command in the `extlinux.conf file:
+
+    usbcore.autosuspend=-1
+
+3. The udev rule for the Kinect v2 needs to be added. To do this, create '/etc/udev/rules.d/90-kinect2.rules' by:
+
+     sudo gedit /etc/udev/rules.d/90-kinect2.rules
+
+The following text needs to be added to the `90-kinect2.rules':
+
+     # ATTR{product}=="Kinect2"
+     SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02c4", MODE="0666"
+     SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d8", MODE="0666"
+     SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d9", MODE="0666"
