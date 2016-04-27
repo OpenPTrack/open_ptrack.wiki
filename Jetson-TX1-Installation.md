@@ -2,6 +2,16 @@
 
 OpenPTrack is currently being ported and tested to work on the [Jetson TX1](http://www.nvidia.com/object/jetson-tx1-module.html). As the TK1 has an ARM processor, the installation process and libraries deviate from the Master branch installation process.
 
+## Flashing the TK1
+
 1. Download the nVidia Jetpack [here](https://developer.nvidia.com/embedded/dlc/jetpack-l4t-2_0). A login will be required to download this file. Creating an account is free.
 
-2.  
+2. Now, in terminal windows navigate to where the Jetpack file was downloaded and run:
+
+     chmod +x JetPack*
+
+then
+
+    ./JetPack...run 
+
+3.  [This](http://developer.download.nvidia.com/embedded/L4T/r23_Release_v1.0/NVIDIA_Jetson_TX1_Developer_Kit_User_Guide.pdf) guide can be used to flash the TX1. 
