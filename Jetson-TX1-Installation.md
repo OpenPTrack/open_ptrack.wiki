@@ -14,7 +14,7 @@ Then,
 
       `./JetPack...run`
 
-3.  [This](http://developer.download.nvidia.com/embedded/L4T/r23_Release_v1.0/NVIDIA_Jetson_TX1_Developer_Kit_User_Guide.pdf) guide can be used to flash the TX1. When configuring the Jetpack installion for the TX1, it should look like this:
+3. [This](http://developer.download.nvidia.com/embedded/L4T/r23_Release_v1.0/NVIDIA_Jetson_TX1_Developer_Kit_User_Guide.pdf) guide can be used to flash the TX1. When configuring the Jetpack installion for the TX1, it should look like this:
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/tx1_jetpack_install.jpg?raw=true)
 
