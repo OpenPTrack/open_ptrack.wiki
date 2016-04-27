@@ -4,8 +4,6 @@ OpenPTrack is currently being ported and tested to work on the [Jetson TK1](http
 
 **Please note that this installation guide is still in development, and this process may change in the future.**
 
-**N.B:** Support for the Jetson TX1 is forthcoming.
-
 ## Flashing the TK1
 
 **N.B.:** This process needs to be completed on a secondary **Ubuntu** machine.
