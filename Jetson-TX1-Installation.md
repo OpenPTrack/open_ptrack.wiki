@@ -296,15 +296,21 @@ After OpenPTrack has been installed, follow the same procedures for configuratio
 **N.B.:** We suggest, if you are installing OpenPTrack on more than one TX1, that you clone your completed Ubuntu OpenPTrack installation, then flash the remaining TX1s with the Operating System clone. To do this:
 
 **Cloning TX1 Ubuntu Image**
+
 1.Find where `tegraflash.py` is located (usually under the JetPack folder).
+
 2.Put your device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to a Ubuntu computer). It is in FORCE RECOVERY mode if `lsusb` shows a `NVidia Corp. device`
+
 3.Then, in terminal navigate to where you `tegraflash.py` is located on your Ubuntu machine, **NOT** the TX1 and run:
 
      sudo ./tegraflash.py --bl cboot.bin --applet nvtboot_recovery.bin --chip 0x21 --cmd “read APP clone_image_name.img”
 
 **Restoring Clone to New TX1**
+
 1.Find where `tegraflash.py` is located (usually under the JetPack folder).
+
 2.Put your new device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to the computer). It is in FORCE RECOVERY mode if `lsusb` shows an `NVidia Corp. device`
+
 3.Then, in terminal navigate to where you `tegraflash.py` is located on your Ubuntu machine, **NOT** the TX1 and run:
 
 sudo ./tegraflash.py --bl cboot.bin --applet nvtboot_recovery.bin --chip 0x21 --cmd “write APP restore_image_name.img”
