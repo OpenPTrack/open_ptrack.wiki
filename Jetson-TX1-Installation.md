@@ -2,6 +2,8 @@
 
 OpenPTrack is currently being ported and tested to work on the [Jetson TX1](http://www.nvidia.com/object/jetson-tx1-module.html). As the TK1 has an ARM processor, the installation process and libraries deviate from the Master branch installation process.
 
+N.B.: Currently the on board USB 3.0 port on the TX1 cannot support the requiered bandwidth for the Kinect v2. A workaround for this is using an external PCIe USB 3.0 card with a Renesas uPD720202 chipset, such as [this](http://www.newegg.com/Product/Product.aspx?Item=N82E16815166038&nm_mc=KNC-GoogleAdwords-PC&cm_mmc=KNC-GoogleAdwords-PC-_-pla-_-Add-On+Cards-_-N82E16815166038&gclid=CjwKEAiA9c-2BRC_vaaJ0Ybps30SJABlqxDeiK3I1DWoFdOX1ScVoedT6LmASITELVDelDJRDR31WRoCvU_w_wcB&gclsrc=aw.ds)
+
 ## Flashing the TK1
 
 1.Download the nVidia Jetpack [here](https://developer.nvidia.com/embedded/dlc/jetpack-l4t-2_0). A login will be required to download this file. Creating an account is free.
@@ -117,3 +119,75 @@ Now, save `MaxPerformanceTX1`, then give it execution permissions:
 
      sudo chmod +x /usr/bin/MaxPerformanceTX1
 
+5.If installed, uninstall the `opencv4tegra` packet:
+
+     sudo apt-get remove --purge libopencv4tegra*
+
+6.Install utilities and permits for Ubuntu Universe and Multiverse:
+
+	sudo apt-add-repository universe
+	sudo apt-add-repository multiverse
+	sudo apt-get update
+	sudo apt-get install -y bash-completion command-not-found locate git gitg vim
+
+7.Install 'libopencv-dev' packet
+
+     sudo apt-get install libopencv-dev
+
+8.Install and configure ROS base system and Point Cloud Library:
+
+	sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+	sudo apt-key adv --keyserver hkp://pool.sks-keyservers.net --recv-key 0xB01FA116
+	sudo apt-get update
+	sudo apt-get install -y ros-indigo-desktop
+	sudo apt-get install -y python-rosinstall
+	sudo add-apt-repository -y ppa:v-launchpad-jochen-sprickerhof-de/pcl
+	sudo apt-get update
+	sudo apt-get install -y libpcl-1.7-all
+	sudo apt-get install -y ros-indigo-compressed-depth-image-transport ros-indigo-compressed-image-transport ros-indigo-pcl-ros ros-indigo-camera-info-manager ros-indigo-driver-base ros-indigo-calibration
+	sudo rosdep init
+	rosdep update
+	echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
+	source ~/.bashrc
+	mkdir -p ~/workspace/ros/catkin/src
+	cd ~/workspace/ros/catkin
+	catkin_make --force-cmake
+	echo "export KINECT_DRIVER=openni" >> ~/.bashrc
+	echo "export LC_ALL=C" >> ~/.bashrc
+	echo "source /home/ubuntu/workspace/ros/catkin/devel/setup.bash" >> ~/.bashrc
+
+9.Install on configure NTP per [these](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization) directions.
+10. Install Libfreenect2 and Max Performance Scripts.
+
+     sudo reboot
+
+After rebooting, SSH back into the TX1:
+
+     ssh -X ubuntu@tegra-ubuntu.local
+
+Install the required scripts:
+
+     cd 
+	sudo apt-get install -y build-essential libturbojpeg libtool autoconf libudev-dev cmake mesa-common-dev freeglut3-dev libxrandr-dev doxygen libxi-dev libjpeg-turbo8-dev
+	git clone https://github.com/openptrack/libfreenect2.git
+	cd libfreenect2
+	git checkout jetson-dev
+	cd depends
+	./install_deps.sh
+	sudo ln -s /usr/lib/arm-linux-gnueabihf/libturbojpeg.so.0.0.0 /usr/lib/arm-linux-gnueabihf/libturbojpeg.so
+	cd ..
+	cd jetson_scripts
+	chmod +x *
+	sudo cp * /usr/bin
+
+11.Change line `118` of `examples/protonect/CMakeLists.txt`
+
+From
+
+     FIND_LIBRARY(TEGRA_JPEG_LIBRARY jpeg PATHS /usr/lib/arm-linux-gnueabihf/tegra NO_DEFAULT_PATH)
+
+To
+
+     FIND_LIBRARY(TEGRA_JPEG_LIBRARY nvjpeg PATHS /usr/lib/arm-linux-gnueabihf/tegra NO_DEFAULT_PATH)     
+
+12.Verify Protonect Installation.
