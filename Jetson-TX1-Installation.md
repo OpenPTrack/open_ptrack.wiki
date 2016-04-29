@@ -218,3 +218,97 @@ The terminal print out should be this:
      998400000
      GPU memory clock (it should be 924000000):
      1600000000
+
+
+If the print out from `sudo Status` does not look like this, reboot your TK1 and run the command again. If the print out is still not correct, verify that all of the installation steps have been followed.
+
+13.Plug in your Kinect v2 to a power source **BEFORE** plugging in the Kinect v2 to the external PCIe USB 3.0 port. After the Kinect v2 is powered, then proceed to connect it to the TK1 USB 3.0 port. Now run:
+
+	cd ../examples/protonect/
+	mkdir build && cd build
+	cmake ..
+	make -j4
+	../bin/Protonect
+
+If all libraries and directions were followed properly, you will now see, with some delay because the visualization is being delivered over SSH, three windows with the depth image, RGB image, and the IR image. If you do not receive any images, and your terminal is only printing:
+
+     [DepthPacketStreamParser::handleNewData] subpacket incomplete (needed X received Y)]
+
+Verify that your TX1 was set to max performance mode correctly and that your Kinect v2 is connected to the TX1 properly. If you are receiving USB errors, there is a possibility your Protonect library was linked to the incorrect version of libusb. To fix this, first try rebooting your TX1 and running the commands (above) again; then, connect to the correct library.
+
+Once you are seeing the three images, kill the process and run:
+
+	sudo make install
+
+13.Install IAI_KINECT2:
+
+	cd /home/ubuntu/workspace/ros/catkin/src
+	git clone https://github.com/OpenPTrack/iai_kinect2
+	cd iai_kinect2
+	git checkout jetson-dev
+
+Now, Change row `86` of `~/workspace/ros/catkin/src/iai_kinect2/kinect2_bridge/CMakeLists.txt` from:
+
+     /usr/lib/arm-linux-gnueabihf/tegra/libjpeg.so
+
+To
+
+     /usr/lib/arm-linux-gnueabihf/tegra/libnvjpeg.so
+
+Now run:
+
+	Catkin
+
+If you see internal compiler error, run:
+
+	CatkinJ1
+
+You can verify the installation by running:
+
+	sudo MaxPerformanceTX1 &> /dev/null
+	roslaunch kinect2_bridge kinect2_bridge_ir.launch
+
+The Terminal print out should look similar to:
+
+    [CudaDepthPacketProcessor] avg. time: 21.5727ms -> ~46.3548Hz
+    [TegraJpegRgbPacketProcessor] avg. time: 17.6418ms -> ~56.6837Hz
+
+Repeating until the process is killed. Additionally, you can check the point cloud frequency by running (the command `roslaunch kinect2_bridge kinect2_bridge_ir.launch` must be running!):
+
+    rostopic hz /kinect2_head/depth_ir/points
+
+14.Install OpenPTrack:
+
+	cd /home/ubuntu/workspace/ros/catkin/src
+	git clone https://github.com/OpenPTrack/open_ptrack
+	cd open_ptrack
+	git checkout jetson-dev
+	cd scripts
+	chmod +x *
+	./calibration_toolkit_install.sh
+	cd /home/ubuntu/workspace/ros/catkin/
+	catkin_make --pkg calibration_msgs
+	catkin_make --pkg opt_msgs
+	CatkinJ1
+
+After OpenPTrack has been installed, follow the same procedures for configuration that are outlined in the Wiki. The next step in the process will be [Pre-Calibration Configuration] (https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration).
+
+**N.B.:** We suggest, if you are installing OpenPTrack on more than one TX1, that you clone your completed Ubuntu OpenPTrack installation, then flash the remaining TX1s with the Operating System clone. To do this:
+
+**Cloning TX1 Ubuntu Image**
+1.Find where `tegraflash.py` is located (usually under the JetPack folder).
+2.Put your device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to a Ubuntu computer). It is in FORCE RECOVERY mode if `lsusb` shows a `NVidia Corp. device`
+3.Then, in terminal navigate to where you `tegraflash.py` is located on your Ubuntu machine, **NOT** the TX1 and run:
+
+     sudo ./tegraflash.py --bl cboot.bin --applet nvtboot_recovery.bin --chip 0x21 --cmd “read APP clone_image_name.img”
+
+**Restoring Clone to New TX1**
+1.Find where `tegraflash.py` is located (usually under the JetPack folder).
+2.Put your new device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to the computer). It is in FORCE RECOVERY mode if `lsusb` shows an `NVidia Corp. device`
+3.Then, in terminal navigate to where you `tegraflash.py` is located on your Ubuntu machine, **NOT** the TX1 and run:
+
+sudo ./tegraflash.py --bl cboot.bin --applet nvtboot_recovery.bin --chip 0x21 --cmd “write APP restore_image_name.img”
+
+Now you have a clone of your TX1 OpenpTrack installation.
+
+**N.B.**: The cloning and restoring process takes slightly over an hour to complete.
