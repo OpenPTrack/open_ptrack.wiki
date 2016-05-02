@@ -4,6 +4,8 @@ OpenPTrack is currently being ported and tested to work on the [Jetson TK1](http
 
 **Please note that this installation guide is still in development, and this process may change in the future.**
 
+**N.B.:** Intrinsic calibration cannot be completed on the TK1. This process needs to be completed on a different machine and the intrinsic calibration files then moved to the TK1.
+
 ## Flashing the TK1
 
 **N.B.:** This process needs to be completed on a secondary **Ubuntu** machine.
