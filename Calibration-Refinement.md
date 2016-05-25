@@ -4,11 +4,11 @@ We have found that running calibration refinement, `roslaunch opt_calibration op
 
 To run calibration refinement:
 
-First ensure all of the sensors in the network are have their detection process running:
+First, ensure all of the sensors in the network have their detection process running:
 
      roslaunch detection detection_node_<sensor_id>.launch
 
-Then, verify that `roslaunch tracking tracking_node.launch` is **NOT** running. If it is then control+c in that terminal window to stop the operation.
+Then, verify that `roslaunch tracking tracking_node.launch` is **NOT** running. If it is, then control+c in that terminal window to stop the operation.
 
 Now, run:
 
@@ -16,7 +16,7 @@ Now, run:
 
 A new Rviz window should appear, and you can walk a pattern in the space wherein all of the sensors have detected and tracked you during the refinement operation. 
 
-**N.B.:** When running calibration refinement it is critical that only **one** person is in the space, **and** that when walking during refinement that that the person does not walk the same path in the same direction. If this happens the refinement process will now work. A walking pattern is shown below that has worked well for us.
+**N.B.:** When running calibration refinement, it is critical that only **one** person is in the space, **and** that when walking during refinement, the person does not walk the same path in the same direction. If this happens, the refinement process will now work. A walking pattern that has worked well for us shown below.
 
 The following image is an example of the calibration refinement walking process. As you can see, a grid was created by a pattern of walking the extents of the tracking space vertically then horizontally.
 
