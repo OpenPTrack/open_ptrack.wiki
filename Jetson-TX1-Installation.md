@@ -2,7 +2,7 @@
 
 OpenPTrack is currently being ported and tested to work on the [Jetson TX1](http://www.nvidia.com/object/jetson-tx1-module.html). As the TK1 has an ARM processor, the installation process and libraries deviate from the Master branch installation process.
 
-**N.B.:** Currently, the onboard USB 3.0 port on the TX1 cannot support the required bandwidth for the Kinect v2. A workaround for this is to use an external PCIe USB 3.0 card with a Renesas uPD720202 chipset, such as [this](http://www.newegg.com/Product/Product.aspx?Item=N82E16815166038&nm_mc=KNC-GoogleAdwords-PC&cm_mmc=KNC-GoogleAdwords-PC-_-pla-_-Add-On+Cards-_-N82E16815166038&gclid=CjwKEAiA9c-2BRC_vaaJ0Ybps30SJABlqxDeiK3I1DWoFdOX1ScVoedT6LmASITELVDelDJRDR31WRoCvU_w_wcB&gclsrc=aw.ds)
+**N.B.:** Currently, the onboard USB 3.0 port on the TX1 cannot support the required bandwidth for the Kinect v2. A workaround for this is to use an external PCIe USB 3.0 card with a Renesas uPD720202 chipset, such as [this](http://www.newegg.com/Product/Product.aspx?Item=N82E16815166038&nm_mc=KNC-GoogleAdwords-PC&cm_mmc=KNC-GoogleAdwords-PC-_-pla-_-Add-On+Cards-_-N82E16815166038&gclid=CjwKEAiA9c-2BRC_vaaJ0Ybps30SJABlqxDeiK3I1DWoFdOX1ScVoedT6LmASITELVDelDJRDR31WRoCvU_w_wcB&gclsrc=aw.ds).
 
 ## Flashing the TK1
 
