@@ -2,9 +2,9 @@
 
 OpenPTrack is currently being ported and tested to work on the [Jetson TK1](http://www.nvidia.com/object/jetson-tk1-embedded-dev-kit.html). As the TK1 has an ARM processor, the installation process and libraries deviate from the Master branch installation process.
 
-**Please note that this installation guide is still in development, and this process may change in the future.**
+**This installation guide is still under development, and this process may change in the future.**
 
-**N.B.:** Intrinsic calibration cannot be completed on the TK1. This process needs to be completed on a different machine and the intrinsic calibration files then moved to the TK1.
+**N.B.:** Intrinsic calibration cannot be completed on the TK1. This process needs to be completed on a different machine, and then the intrinsic calibration files need to be moved to the TK1.
 
 ## Flashing the TK1
 
