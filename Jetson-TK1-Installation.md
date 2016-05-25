@@ -209,7 +209,7 @@ Once you are seeing the three images, kill the process and run:
 	git checkout jetson-dev
 	Catkin
 
-If you see internal compiler error, run:
+If you see an internal compiler error, run:
 
 	CatkinJ1
 
@@ -223,9 +223,11 @@ The Terminal print out should look similar to:
     [CudaDepthPacketProcessor] avg. time: 21.5727ms -> ~46.3548Hz
     [TegraJpegRgbPacketProcessor] avg. time: 17.6418ms -> ~56.6837Hz
 
-Repeating until the process is killed. Additionally, you can check the point cloud frequency by running (the command `roslaunch kinect2_bridge kinect2_bridge_ir.launch` must be running!):
+Repeat until the process is killed. Additionally, you can check the point cloud frequency by running:
 
     rostopic hz /kinect2_head/depth_ir/points
+
+(The command `roslaunch kinect2_bridge kinect2_bridge_ir.launch` must be running!)
 
 You should see the Hz around 20-21 FPS.
 
