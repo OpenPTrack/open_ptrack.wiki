@@ -127,7 +127,7 @@ Additionally, add the following line to the end of the last command:
 	echo "export LD_LIBRARY_PATH=/usr/local/cuda/lib:$LD_LIBRARY_PATH" >> ~/.bashrc
 	source ~/.bashrc
 
-**h.** Install Libfreenect2 and Max Performance Scripts.
+**h.** Install Libfreenect2 and Max Performance Scripts:
 
 First, reboot your TK1:
 
