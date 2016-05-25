@@ -313,6 +313,7 @@ After OpenPTrack has been installed, follow the same procedures for configuratio
 
 3. Then, in the terminal, navigate to where your `tegraflash.py` is located on your Ubuntu machine (**NOT** the TX1) and run:
 
+
      sudo ./tegraflash.py --bl cboot.bin --applet nvtboot_recovery.bin --chip 0x21 --cmd “write APP restore_image_name.img”
 
 Now you have a clone of your TX1 OpenpTrack installation.
