@@ -6,9 +6,9 @@ OpenPTrack is currently being ported and tested to work on the [Jetson TX1](http
 
 ## Flashing the TK1
 
-1. Download the nVidia [Jetpack] (https://developer.nvidia.com/embedded/dlc/jetpack-l4t-2_0). A login will be required to download this file. Creating an account is free.
+1.Download the nVidia [Jetpack] (https://developer.nvidia.com/embedded/dlc/jetpack-l4t-2_0). A login will be required to download this file. Creating an account is free.
 
-2. Now, in terminal windows, navigate to where the Jetpack file was downloaded, and run:
+2.Now, in terminal windows, navigate to where the Jetpack file was downloaded, and run:
 
       chmod +x JetPack*
 
@@ -16,19 +16,19 @@ Then:
 
       ./JetPack...run
 
-3. This [guide](http://developer.download.nvidia.com/embedded/L4T/r23_Release_v1.0/NVIDIA_Jetson_TX1_Developer_Kit_User_Guide.pdf) can be used to flash the TX1. When configuring the Jetpack installation for the TX1, it should look like this:
+3.This [guide](http://developer.download.nvidia.com/embedded/L4T/r23_Release_v1.0/NVIDIA_Jetson_TX1_Developer_Kit_User_Guide.pdf) can be used to flash the TX1. When configuring the Jetpack installation for the TX1, it should look like this:
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/tx1_jetpack_install.jpg?raw=true)
 
 ## Configuring TX1 for OpenPTrack
 
-1. After the Jetpack installation is complete, SSH into the TX1 from another machine:
+1.After the Jetpack installation is complete, SSH into the TX1 from another machine:
 
      ssh -XC ubuntu@tegra-ubuntu
 
 The default password is `ubuntu`, if requested.
 
-2. Enabling full 3.0 performance is needed. To do this, on the TX1:
+2.Enabling full 3.0 performance is needed. To do this, on the TX1:
 
      gedit /boot/extlinux/extlinux.conf
 
@@ -40,7 +40,7 @@ And the following line needs to be added as the last command in the `extlinux.co
 
     usbcore.autosuspend=-1
 
-3. The udev rule for the Kinect v2 needs to be added. To do this, create '/etc/udev/rules.d/90-kinect2.rules' by:
+3.The udev rule for the Kinect v2 needs to be added. To do this, create '/etc/udev/rules.d/90-kinect2.rules' by:
 
      sudo gedit /etc/udev/rules.d/90-kinect2.rules
 
@@ -51,9 +51,9 @@ The following text needs to be added to the `90-kinect2.rules':
      SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d8", MODE="0666"
      SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d9", MODE="0666"
 
-4. Now, create the MaxPerformance scripts, and give them execution permissions:
+4.Now, create the MaxPerformance scripts, and give them execution permissions:
 
-4a. Create '/usr/bin/CPUSetterTX1' with the following text:
+4a.Create '/usr/bin/CPUSetterTX1' with the following text:
 
      sudo gedit /usr/bin/CPUSetterTX1
 
@@ -78,7 +78,7 @@ Now, save `CPUSetterTX1` and give it execution permissions:
 
      sudo chmod +x /usr/bin/CPUSetterTX1
 
-4b.  Create '/usr/bin/GPUSetterTX1' with the following text:
+4b.Create '/usr/bin/GPUSetterTX1' with the following text:
 
      sudo gedit /usr/bin/GPUSetterTX1
 
@@ -98,7 +98,7 @@ Now, save `GPUSetterTX1`, and then give it execution permissions:
 
      sudo chmod +x /usr/bin/GPUSetterTX1
 
-4c. Create '/usr/bin/MaxPerformanceTX1' with the following text:
+4c.Create '/usr/bin/MaxPerformanceTX1' with the following text:
 
      sudo gedit /usr/bin/MaxPerformanceTX1
 
@@ -119,22 +119,22 @@ Now, save `MaxPerformanceTX1`, and then give it execution permissions:
 
      sudo chmod +x /usr/bin/MaxPerformanceTX1
 
-5. If installed, uninstall the `opencv4tegra` packet:
+5.If installed, uninstall the `opencv4tegra` packet:
 
      sudo apt-get remove --purge libopencv4tegra*
 
-6. Install utilities and permits for Ubuntu Universe and Multiverse:
+6.Install utilities and permits for Ubuntu Universe and Multiverse:
 
 	sudo apt-add-repository universe
 	sudo apt-add-repository multiverse
 	sudo apt-get update
 	sudo apt-get install -y bash-completion command-not-found locate git gitg vim
 
-7. Install 'libopencv-dev' packet:
+7.Install 'libopencv-dev' packet:
 
      sudo apt-get install libopencv-dev
 
-8. Install and configure ROS base system and Point Cloud Library:
+8.Install and configure ROS base system and Point Cloud Library:
 
 	sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 	sudo apt-key adv --keyserver hkp://pool.sks-keyservers.net --recv-key 0xB01FA116
@@ -156,9 +156,9 @@ Now, save `MaxPerformanceTX1`, and then give it execution permissions:
 	echo "export LC_ALL=C" >> ~/.bashrc
 	echo "source /home/ubuntu/workspace/ros/catkin/devel/setup.bash" >> ~/.bashrc
 
-9. Install on configure NTP per these [instructions](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
+9.Install on configure NTP per these [instructions](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
 
-10. Install Libfreenect2 and Max Performance Scripts.
+10.Install Libfreenect2 and Max Performance Scripts.
 
      sudo reboot
 
@@ -189,7 +189,7 @@ to
 
      FIND_LIBRARY(TEGRA_JPEG_LIBRARY nvjpeg PATHS /usr/lib/arm-linux-gnueabihf/tegra NO_DEFAULT_PATH)     
 
-12. Verify Protonect Installation.
+12.Verify Protonect Installation.
 
 Run:
 
@@ -221,7 +221,7 @@ The terminal print out should be this:
 
 If the print out from `sudo Status` does not look like this, reboot your TK1 and run the command again. If the print out is still not correct, verify that all of the installation steps have been followed.
 
-13. Plug in your Kinect v2 to a power source **BEFORE** plugging in the Kinect v2 to the external PCIe USB 3.0 port. After the Kinect v2 is powered, then proceed to connect it to the TK1 USB 3.0 port. Now run:
+13.Plug in your Kinect v2 to a power source **BEFORE** plugging in the Kinect v2 to the external PCIe USB 3.0 port. After the Kinect v2 is powered, then proceed to connect it to the TK1 USB 3.0 port. Now run:
 
 	cd ../examples/protonect/
 	mkdir build && cd build
@@ -239,7 +239,7 @@ Once you are seeing the three images, kill the process and run:
 
 	sudo make install
 
-14. Install IAI_KINECT2:
+14.Install IAI_KINECT2:
 
 	cd /home/ubuntu/workspace/ros/catkin/src
 	git clone https://github.com/OpenPTrack/iai_kinect2
@@ -278,7 +278,7 @@ Repeating this until the process is killed. Additionally, you can check the poin
 
 (The command `roslaunch kinect2_bridge kinect2_bridge_ir.launch` must be running!)
 
-15. Install OpenPTrack:
+15.Install OpenPTrack:
 
 	cd /home/ubuntu/workspace/ros/catkin/src
 	git clone https://github.com/OpenPTrack/open_ptrack
@@ -298,21 +298,21 @@ After OpenPTrack has been installed, follow the same procedures for configuratio
 
 **Cloning TX1 Ubuntu Image**
 
-1. Find where `tegraflash.py` is located (usually under the JetPack folder).
+1.Find where `tegraflash.py` is located (usually under the JetPack folder).
 
-2. Put your device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to a Ubuntu computer). It is in FORCE RECOVERY mode if `lsusb` shows a `NVidia Corp. device`.
+2.Put your device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to a Ubuntu computer). It is in FORCE RECOVERY mode if `lsusb` shows a `NVidia Corp. device`.
 
-3. Then, in the terminal, navigate to where your `tegraflash.py` is located on your Ubuntu machine (**NOT** the TX1) and run:
+3.Then, in the terminal, navigate to where your `tegraflash.py` is located on your Ubuntu machine (**NOT** the TX1) and run:
 
         sudo ./tegraflash.py --bl cboot.bin --applet nvtboot_recovery.bin --chip 0x21 --cmd “read APP clone_image_name.img”
 
 **Restoring Clone to New TX1**
 
-1. Find where `tegraflash.py` is located (usually under the JetPack folder).
+1.Find where `tegraflash.py` is located (usually under the JetPack folder).
 
-2. Put your new device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to the computer). It is in FORCE RECOVERY mode if `lsusb` shows an `NVidia Corp. device`.
+2.Put your new device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to the computer). It is in FORCE RECOVERY mode if `lsusb` shows an `NVidia Corp. device`.
 
-3. Then, in the terminal, navigate to where your `tegraflash.py` is located on your Ubuntu machine (**NOT** the TX1) and run the following:
+3.Then, in the terminal, navigate to where your `tegraflash.py` is located on your Ubuntu machine (**NOT** the TX1) and run the following:
 
          sudo ./tegraflash.py --bl cboot.bin --applet nvtboot_recovery.bin --chip 0x21 --cmd “write APP restore_image_name.img”
 
