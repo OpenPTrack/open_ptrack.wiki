@@ -6,13 +6,13 @@ OpenPTrack is currently being ported and tested to work on the [Jetson TX1](http
 
 ## Flashing the TK1
 
-1.Download the nVidia Jetpack [here](https://developer.nvidia.com/embedded/dlc/jetpack-l4t-2_0). A login will be required to download this file. Creating an account is free.
+1. Download the nVidia [Jetpack] (https://developer.nvidia.com/embedded/dlc/jetpack-l4t-2_0). A login will be required to download this file. Creating an account is free.
 
-2.Now, in terminal windows navigate to where the Jetpack file was downloaded and run:
+2. Now, in terminal windows, navigate to where the Jetpack file was downloaded, and run:
 
       chmod +x JetPack*
 
-Then,
+Then:
 
       ./JetPack...run
 
