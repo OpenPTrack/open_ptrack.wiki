@@ -311,11 +311,13 @@ After OpenPTrack has been installed, follow the same procedures for configuratio
 
 2. Put your new device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to the computer). It is in FORCE RECOVERY mode if `lsusb` shows an `NVidia Corp. device`.
 
-3. Then, in the terminal, navigate to where your `tegraflash.py` is located on your Ubuntu machine (**NOT** the TX1) and run:
+3. Then, in the terminal, navigate to where your `tegraflash.py` is located on your Ubuntu machine (**NOT** the TX1) and run the following:
 
-
-     sudo ./tegraflash.py --bl cboot.bin --applet nvtboot_recovery.bin --chip 0x21 --cmd “write APP restore_image_name.img”
+    sudo ./tegraflash.py --bl cboot.bin --applet nvtboot_recovery.bin --chip 0x21 --cmd “write APP restore_image_name.img”
 
 Now you have a clone of your TX1 OpenpTrack installation.
 
 **N.B.**: The cloning and restoring process takes slightly over an hour to complete.
+***
+
+***
