@@ -40,11 +40,11 @@ And the following line needs to be added as the last command in the `extlinux.co
 
     usbcore.autosuspend=-1
 
-3.The udev rule for the Kinect v2 needs to be added. To do this, create '/etc/udev/rules.d/90-kinect2.rules' by:
+3.The udev rule for the Kinect v2 needs to be added. To do this, create `/etc/udev/rules.d/90-kinect2.rules` by:
 
      sudo gedit /etc/udev/rules.d/90-kinect2.rules
 
-The following text needs to be added to the `90-kinect2.rules':
+The following text needs to be added to the `90-kinect2.rules`:
 
      # ATTR{product}=="Kinect2"
      SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02c4", MODE="0666"
@@ -53,7 +53,7 @@ The following text needs to be added to the `90-kinect2.rules':
 
 4.Now, create the MaxPerformance scripts, and give them execution permissions:
 
-4a.Create '/usr/bin/CPUSetterTX1' with the following text:
+4a.Create `/usr/bin/CPUSetterTX1` with the following text:
 
      sudo gedit /usr/bin/CPUSetterTX1
 
@@ -78,7 +78,7 @@ Now, save `CPUSetterTX1` and give it execution permissions:
 
      sudo chmod +x /usr/bin/CPUSetterTX1
 
-4b.Create '/usr/bin/GPUSetterTX1' with the following text:
+4b.Create `/usr/bin/GPUSetterTX1` with the following text:
 
      sudo gedit /usr/bin/GPUSetterTX1
 
@@ -98,7 +98,7 @@ Now, save `GPUSetterTX1`, and then give it execution permissions:
 
      sudo chmod +x /usr/bin/GPUSetterTX1
 
-4c.Create '/usr/bin/MaxPerformanceTX1' with the following text:
+4c.Create `/usr/bin/MaxPerformanceTX1` with the following text:
 
      sudo gedit /usr/bin/MaxPerformanceTX1
 
@@ -130,7 +130,7 @@ Now, save `MaxPerformanceTX1`, and then give it execution permissions:
 	sudo apt-get update
 	sudo apt-get install -y bash-completion command-not-found locate git gitg vim
 
-7.Install 'libopencv-dev' packet:
+7.Install `libopencv-dev` packet:
 
      sudo apt-get install libopencv-dev
 
@@ -272,7 +272,7 @@ The Terminal print out should look similar to:
     [CudaDepthPacketProcessor] avg. time: 21.5727ms -> ~46.3548Hz
     [TegraJpegRgbPacketProcessor] avg. time: 17.6418ms -> ~56.6837Hz
 
-Repeating this until the process is killed. Additionally, you can check the point cloud frequency by running :
+Repeating this until the process is killed. Additionally, you can check the point cloud frequency by running:
 
     rostopic hz /kinect2_head/depth_ir/points
 
