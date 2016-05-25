@@ -152,7 +152,7 @@ Install the required scripts:
 	chmod +x *
 	sudo cp * /usr/bin
 
-**i.** Verify Protonect Installation.
+**i.** Verify Protonect Installation:
 
 Run:
 
