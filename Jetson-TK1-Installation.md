@@ -65,7 +65,7 @@ The default username and password will be:
 
 **b.** Enabling Full USB 3.0 Performance:
 
-Edit `/boot/extlinux/extlinux.conf` by changing the following entry
+Edit `/boot/extlinux/extlinux.conf` by changing the following entry:
 
     usb_port_owner_info=0
 
