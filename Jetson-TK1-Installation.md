@@ -191,11 +191,11 @@ If the print out from `sudo Status` does not look like this, reboot your TK1 and
 	make -j4
 	../bin/Protonect
 
-If all libraries and directions were followed properly, you will now see, with some delay because the visualization is being delivered over SSH, three windows with the depth image, RGB image, and the IR image. If you do not receive any images, and your terminal is only printing:
+If all libraries and directions were followed properly, you will now see (with some delay, as the visualization is being delivered over SSH) three windows with the depth image, RGB image, and IR image. If you do not receive any images, and your terminal is only printing the following:
 
      [DepthPacketStreamParser::handleNewData] subpacket incomplete (needed X received Y)]
 
-verify that your TK1 was set to max performance mode correctly and that your Kinect v2 is connected to the TK1 properly. If you are receiving USB errors, there is a possibility your Protonect library was linked to the incorrect version of libusb. To fix this, first try rebooting your TK1 and running the commands (above) again; then, connect to the correct library.
+then verify that your TK1 was set to max performance mode correctly and that your Kinect v2 is connected to the TK1 properly. If you are receiving USB errors, there is a possibility your Protonect library was linked to the incorrect version of libusb. To fix this, first try rebooting your TK1 and running the commands (above) again; then, connect to the correct library.
 
 Once you are seeing the three images, kill the process and run:
 
