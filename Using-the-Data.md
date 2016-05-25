@@ -47,7 +47,7 @@ Please see [docs/assets/p5_opt_udp.pde](https://github.com/OpenPTrack/open_ptrac
 
 ## Publishing and Receiving Data over Named Data Networking (NDN)
 
-Please see [Ros 2 NDN publisher](https://github.com/OpenPTrack/ndn-opt/tree/master/publisher) for a ROS plugin to publish tracking data over NDN, and the [consumer](https://github.com/OpenPTrack/ndn-opt/tree/master/consumer) for receiving the tracking data. ([More Information about NDN.](http://named-data.net))
+Please see [Ros 2 NDN publisher](https://github.com/OpenPTrack/ndn-opt/tree/master/publisher) for a ROS plugin to publish tracking data over NDN, as well as the [consumer](https://github.com/OpenPTrack/ndn-opt/tree/master/consumer) for receiving the tracking data. ([More Information about NDN.](http://named-data.net))
 
 ## Track Format Detail (incomplete) 
 
