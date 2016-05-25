@@ -293,15 +293,15 @@ Repeating until the process is killed. Additionally, you can check the point clo
 
 After OpenPTrack has been installed, follow the same procedures for configuration that are outlined in the Wiki. The next step in the process will be [Pre-Calibration Configuration] (https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration).
 
-**N.B.:** We suggest, if you are installing OpenPTrack on more than one TX1, that you clone your completed Ubuntu OpenPTrack installation, then flash the remaining TX1s with the Operating System clone. To do this:
+**N.B.:** We suggest, if you are installing OpenPTrack on more than one TX1, that you clone your completed Ubuntu OpenPTrack installation, and then flash the remaining TX1s with the Operating System clone. To do this:
 
 **Cloning TX1 Ubuntu Image**
 
 1. Find where `tegraflash.py` is located (usually under the JetPack folder).
 
-2. Put your device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to a Ubuntu computer). It is in FORCE RECOVERY mode if `lsusb` shows a `NVidia Corp. device`
+2. Put your device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to a Ubuntu computer). It is in FORCE RECOVERY mode if `lsusb` shows a `NVidia Corp. device`.
 
-3. Then, in terminal navigate to where you `tegraflash.py` is located on your Ubuntu machine, **NOT** the TX1 and run:
+3. Then, in the terminal, navigate to where your `tegraflash.py` is located on your Ubuntu machine (**NOT** the TX1) and run:
 
         sudo ./tegraflash.py --bl cboot.bin --applet nvtboot_recovery.bin --chip 0x21 --cmd “read APP clone_image_name.img”
 
