@@ -16,31 +16,31 @@ Then:
 
       ./JetPack...run
 
-3.[This](http://developer.download.nvidia.com/embedded/L4T/r23_Release_v1.0/NVIDIA_Jetson_TX1_Developer_Kit_User_Guide.pdf) guide can be used to flash the TX1. When configuring the Jetpack installion for the TX1, it should look like this:
+3. This [guide](http://developer.download.nvidia.com/embedded/L4T/r23_Release_v1.0/NVIDIA_Jetson_TX1_Developer_Kit_User_Guide.pdf) can be used to flash the TX1. When configuring the Jetpack installation for the TX1, it should look like this:
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/tx1_jetpack_install.jpg?raw=true)
 
 ## Configuring TX1 for OpenPTrack
 
-1.After the Jetpack installation is complete, SSH into the TX1 from another machine:
+1. After the Jetpack installation is complete, SSH into the TX1 from another machine:
 
      ssh -XC ubuntu@tegra-ubuntu
 
-The default password is `ubuntu` if requested.
+The default password is `ubuntu`, if requested.
 
 2.Enabling full 3.0 performance is needed. To do this, on the TX1:
 
      gedit /boot/extlinux/extlinux.conf
 
-Then the line `usb_port_owner_info=0` needs to be changed to:
+Then, the line `usb_port_owner_info=0` needs to be changed to:
 
      usb_port_owner_info=2
 
-and the following line needs to be added as the last command in the `extlinux.conf file:
+And the following line needs to be added as the last command in the `extlinux.conf` file:
 
     usbcore.autosuspend=-1
 
-3.The udev rule for the Kinect v2 needs to be added. To do this, create '/etc/udev/rules.d/90-kinect2.rules' by:
+3. The udev rule for the Kinect v2 needs to be added. To do this, create '/etc/udev/rules.d/90-kinect2.rules' by:
 
      sudo gedit /etc/udev/rules.d/90-kinect2.rules
 
@@ -51,9 +51,9 @@ The following text needs to be added to the `90-kinect2.rules':
      SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d8", MODE="0666"
      SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d9", MODE="0666"
 
-4.Now, create the MaxPerformance scripts and give them execution permissions:
+4. Now, create the MaxPerformance scripts, and give them execution permissions:
 
-4a. Create '/usr/bin/CPUSetterTX1' with the following text
+4a. Create '/usr/bin/CPUSetterTX1' with the following text:
 
      sudo gedit /usr/bin/CPUSetterTX1
 
