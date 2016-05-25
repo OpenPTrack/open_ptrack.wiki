@@ -113,7 +113,7 @@ Additionally, add the following line to the end of the last command:
 	echo "export LC_ALL=C" >> ~/.bashrc
 	echo "source /home/ubuntu/workspace/ros/catkin/devel/setup.bash" >> ~/.bashrc
 
-**f.** Install on configure NTP per [instructions] (https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization) directions.
+**f.** Install on configure NTP per these [instructions]. (https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization)
 
 **g.** Install CUDA:
 
