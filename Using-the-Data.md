@@ -17,7 +17,7 @@ parameter in [tracking/conf/moving_average_filter.yaml](https://github.com/OpenP
 
 Below, we have included code samples that demonstrate how to use this in various environments. If you want more detail about track lifetime, see `track format detail` below.
 
-If you need a *simulator* for OpenPTrack data, here is a start in Python - [docs/assets/optsimulate.py](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/optsimulate.py) - as well as a simple data receiver. [docs/assets/optreceiver.py](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/optreceiver.py). Feel free to improve and submit pull requests for such samples! 
+If you need a *simulator* for OpenPTrack data, here is a start in Python: [docs/assets/optsimulate.py](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/optsimulate.py), as well as a simple data receiver: [docs/assets/optreceiver.py](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/optreceiver.py). Feel free to improve and submit pull requests for such samples! 
 
 ### Receiving UDP data in Python
 
