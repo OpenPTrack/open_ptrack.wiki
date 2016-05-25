@@ -183,7 +183,7 @@ If everything has been installed correctly, the Terminal print out should look l
 
 If the print out from `sudo Status` does not look like this, reboot your TK1 and run the command again. If the print out is still not correct, verify that all of the installation steps have been followed.
 
-**i.1.** Plug in your Kinect v2 to a power source **BEFORE** plugging in the Kinect v2 to the USB 3.0 port. After the Kinect v2 is powered, then proceed to connect it to the TK1 USB 3.0 port. Now run:
+**i.1.** Plug your Kinect v2 into a power source **BEFORE** plugging in the Kinect v2 to the USB 3.0 port. After the Kinect v2 is powered, proceed to connect it to the TK1 USB 3.0 port. Now run:
 
 	cd ../examples/protonect/
 	mkdir build && cd build
