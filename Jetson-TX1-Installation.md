@@ -28,7 +28,7 @@ Then:
 
 The default password is `ubuntu`, if requested.
 
-2.Enabling full 3.0 performance is needed. To do this, on the TX1:
+2. Enabling full 3.0 performance is needed. To do this, on the TX1:
 
      gedit /boot/extlinux/extlinux.conf
 
@@ -94,7 +94,7 @@ With the text:
      echo 1 > /sys/kernel/debug/clock/override.emc/state
      echo "EMC: `cat /sys/kernel/debug/clock/emc/rate`"
 
-Now, save `GPUSetterTX1`, then give it execution permissions:
+Now, save `GPUSetterTX1`, and then give it execution permissions:
 
      sudo chmod +x /usr/bin/GPUSetterTX1
 
@@ -115,26 +115,26 @@ With the text:
      CPUSetterTX1
      GPUSetterTX1
 
-Now, save `MaxPerformanceTX1`, then give it execution permissions:
+Now, save `MaxPerformanceTX1`, and then give it execution permissions:
 
      sudo chmod +x /usr/bin/MaxPerformanceTX1
 
-5.If installed, uninstall the `opencv4tegra` packet:
+5. If installed, uninstall the `opencv4tegra` packet:
 
      sudo apt-get remove --purge libopencv4tegra*
 
-6.Install utilities and permits for Ubuntu Universe and Multiverse:
+6. Install utilities and permits for Ubuntu Universe and Multiverse:
 
 	sudo apt-add-repository universe
 	sudo apt-add-repository multiverse
 	sudo apt-get update
 	sudo apt-get install -y bash-completion command-not-found locate git gitg vim
 
-7.Install 'libopencv-dev' packet
+7. Install 'libopencv-dev' packet:
 
      sudo apt-get install libopencv-dev
 
-8.Install and configure ROS base system and Point Cloud Library:
+8. Install and configure ROS base system and Point Cloud Library:
 
 	sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 	sudo apt-key adv --keyserver hkp://pool.sks-keyservers.net --recv-key 0xB01FA116
@@ -156,7 +156,8 @@ Now, save `MaxPerformanceTX1`, then give it execution permissions:
 	echo "export LC_ALL=C" >> ~/.bashrc
 	echo "source /home/ubuntu/workspace/ros/catkin/devel/setup.bash" >> ~/.bashrc
 
-9.Install on configure NTP per [these](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization) directions.
+9. Install on configure NTP per these [instructions](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
+
 10. Install Libfreenect2 and Max Performance Scripts.
 
      sudo reboot
@@ -180,17 +181,15 @@ Install the required scripts:
 	chmod +x *
 	sudo cp * /usr/bin
 
-11.Change line `118` of `examples/protonect/CMakeLists.txt`
-
-From
+11.Change line `118` of `examples/protonect/CMakeLists.txt` from:
 
      FIND_LIBRARY(TEGRA_JPEG_LIBRARY jpeg PATHS /usr/lib/arm-linux-gnueabihf/tegra NO_DEFAULT_PATH)
 
-To
+to
 
      FIND_LIBRARY(TEGRA_JPEG_LIBRARY nvjpeg PATHS /usr/lib/arm-linux-gnueabihf/tegra NO_DEFAULT_PATH)     
 
-12.Verify Protonect Installation.
+12. Verify Protonect Installation.
 
 Run:
 
@@ -222,7 +221,7 @@ The terminal print out should be this:
 
 If the print out from `sudo Status` does not look like this, reboot your TK1 and run the command again. If the print out is still not correct, verify that all of the installation steps have been followed.
 
-13.Plug in your Kinect v2 to a power source **BEFORE** plugging in the Kinect v2 to the external PCIe USB 3.0 port. After the Kinect v2 is powered, then proceed to connect it to the TK1 USB 3.0 port. Now run:
+13. Plug in your Kinect v2 to a power source **BEFORE** plugging in the Kinect v2 to the external PCIe USB 3.0 port. After the Kinect v2 is powered, then proceed to connect it to the TK1 USB 3.0 port. Now run:
 
 	cd ../examples/protonect/
 	mkdir build && cd build
@@ -230,17 +229,17 @@ If the print out from `sudo Status` does not look like this, reboot your TK1 and
 	make -j4
 	../bin/Protonect
 
-If all libraries and directions were followed properly, you will now see, with some delay because the visualization is being delivered over SSH, three windows with the depth image, RGB image, and the IR image. If you do not receive any images, and your terminal is only printing:
+If all libraries and directions were followed properly, you will now see (with some delay, as the visualization is being delivered over SSH) three windows with the depth image, RGB image, and IR image. If you do not receive any images, and your terminal is only printing:
 
      [DepthPacketStreamParser::handleNewData] subpacket incomplete (needed X received Y)]
 
-Verify that your TX1 was set to max performance mode correctly and that your Kinect v2 is connected to the TX1 properly. If you are receiving USB errors, there is a possibility your Protonect library was linked to the incorrect version of libusb. To fix this, first try rebooting your TX1 and running the commands (above) again; then, connect to the correct library.
+then verify that your TX1 was set to max performance mode correctly and that your Kinect v2 is connected to the TX1 properly. If you are receiving USB errors, there is a possibility your Protonect library was linked to the incorrect version of libusb. To fix this, first try rebooting your TX1 and running the commands (above) again; then, connect to the correct library.
 
 Once you are seeing the three images, kill the process and run:
 
 	sudo make install
 
-13.Install IAI_KINECT2:
+14. Install IAI_KINECT2:
 
 	cd /home/ubuntu/workspace/ros/catkin/src
 	git clone https://github.com/OpenPTrack/iai_kinect2
@@ -251,7 +250,7 @@ Now, Change row `86` of `~/workspace/ros/catkin/src/iai_kinect2/kinect2_bridge/C
 
      /usr/lib/arm-linux-gnueabihf/tegra/libjpeg.so
 
-To
+to:
 
      /usr/lib/arm-linux-gnueabihf/tegra/libnvjpeg.so
 
@@ -259,7 +258,7 @@ Now run:
 
 	Catkin
 
-If you see internal compiler error, run:
+If you see an internal compiler error, run:
 
 	CatkinJ1
 
@@ -273,11 +272,13 @@ The Terminal print out should look similar to:
     [CudaDepthPacketProcessor] avg. time: 21.5727ms -> ~46.3548Hz
     [TegraJpegRgbPacketProcessor] avg. time: 17.6418ms -> ~56.6837Hz
 
-Repeating until the process is killed. Additionally, you can check the point cloud frequency by running (the command `roslaunch kinect2_bridge kinect2_bridge_ir.launch` must be running!):
+Repeating this until the process is killed. Additionally, you can check the point cloud frequency by running :
 
     rostopic hz /kinect2_head/depth_ir/points
 
-14.Install OpenPTrack:
+(The command `roslaunch kinect2_bridge kinect2_bridge_ir.launch` must be running!)
+
+15. Install OpenPTrack:
 
 	cd /home/ubuntu/workspace/ros/catkin/src
 	git clone https://github.com/OpenPTrack/open_ptrack
@@ -318,6 +319,3 @@ After OpenPTrack has been installed, follow the same procedures for configuratio
 Now you have a clone of your TX1 OpenpTrack installation.
 
 **N.B.**: The cloning and restoring process takes slightly over an hour to complete.
-***
-
-***
