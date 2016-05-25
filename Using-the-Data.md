@@ -13,10 +13,9 @@ To view JSON tracking data on the host that is running the tracking process (gen
     roslaunch opt_utils udp_listener.launch
 
 The published rate defaults to 30 hz, but can be customized to suit your application by editing the `rate` 
-parameter in [tracking/conf/moving_average_filter.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/moving_average_filter.yaml#L5)
-UDP will then be published at an interval of your choosing. 
+parameter in [tracking/conf/moving_average_filter.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/tracking/conf/moving_average_filter.yaml#L5). UDP will then be published at an interval of your choosing. 
 
-Below, we have included some code samples that demonstrate how to use this in various environments. If you want more detail about track lifetime, see `track format detail` below.
+Below, we have included code samples that demonstrate how to use this in various environments. If you want more detail about track lifetime, see `track format detail` below.
 
 If you need a *simulator* for OpenPTrack data, here is a start in Python - [docs/assets/optsimulate.py](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/optsimulate.py) - as well as a simple data receiver. [docs/assets/optreceiver.py](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/optreceiver.py). Feel free to improve and submit pull requests for such samples! 
 
