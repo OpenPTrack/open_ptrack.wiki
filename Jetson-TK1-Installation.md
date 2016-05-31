@@ -6,7 +6,7 @@ OpenPTrack is currently being ported and tested to work on the [Jetson TK1](http
 
 **N.B.:** Intrinsic calibration cannot be completed on the TK1. This process needs to be completed on a different machine, and then the intrinsic calibration files need to be moved to the TK1.
 
-**N.B.:** A TK1 or TX1 cannot be used to run the master processes.  
+**N.B.:** The TK1 and the TX1 cannot be used to run the master processes.  
 
 ## Flashing the TK1
 
