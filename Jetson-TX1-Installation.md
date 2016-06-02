@@ -160,7 +160,7 @@ Now, save `MaxPerformanceTX1`, and then give it execution permissions:
 	echo "export LC_ALL=C" >> ~/.bashrc
 	echo "source /home/ubuntu/workspace/ros/catkin/devel/setup.bash" >> ~/.bashrc
 
-9.Install on configure NTP per these [instructions](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
+9.Install and configure NTP per these [instructions](https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
 
 10.Install Libfreenect2 and Max Performance Scripts.
 
