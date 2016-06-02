@@ -65,7 +65,7 @@ The default username and password will be:
 
     ubuntu
 
-**2.** Enabling Full USB 3.0 Performance:
+**2.** Enable full USB 3.0 Performance:
 
 Edit `/boot/extlinux/extlinux.conf` by changing the following entry:
 
@@ -79,7 +79,7 @@ Additionally, add the following line to the end of the document:
 
     usbcore.autosuspend=-1
 
-**3.** Now the udev rule for the Kinect v2 needs to be added. To do this, create `/etc/udev/rules.d/90-kinect2.rules` with the following text:
+**3.** Now the udev rules for the Kinect v2 needs to be added. To do this, create `/etc/udev/rules.d/90-kinect2.rules` with the following text:
 
     # ATTR{product}=="Kinect2"
     SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02c4", MODE="0666"
@@ -197,7 +197,7 @@ If all libraries and directions were followed properly, you will now see (with s
 
      [DepthPacketStreamParser::handleNewData] subpacket incomplete (needed X received Y)]
 
-then verify that your TK1 was set to max performance mode correctly and that your Kinect v2 is connected to the TK1 properly. If you are receiving USB errors, there is a possibility your Protonect library was linked to the incorrect version of libusb. To fix this, first try rebooting your TK1 and running the commands (above) again; then, connect to the correct library.
+Then verify that your TK1 was set to max performance mode correctly and that your Kinect v2 is connected to the TK1 properly. If you are receiving USB errors, there is a possibility your Protonect library was linked to the incorrect version of libusb. To fix this, first try rebooting your TK1 and running the commands (above) again; then, connect to the correct library.
 
 Once you are seeing the three images, kill the Protonect process and run:
 
@@ -225,7 +225,9 @@ The Terminal print out should look similar to:
     [CudaDepthPacketProcessor] avg. time: 21.5727ms -> ~46.3548Hz
     [TegraJpegRgbPacketProcessor] avg. time: 17.6418ms -> ~56.6837Hz
 
-Once this command is run, and the information verified, the process can be killed. Additionally, you can check the point cloud frequency by running:
+Once this command is running, and the information verified, the process can be killed. 
+
+You can check the point cloud frequency by running:
 
     rostopic hz /kinect2_head/depth_ir/points
 
