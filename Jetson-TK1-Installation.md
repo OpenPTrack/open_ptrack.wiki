@@ -115,7 +115,7 @@ Additionally, add the following line to the end of the last command:
 	echo "export LC_ALL=C" >> ~/.bashrc
 	echo "source /home/ubuntu/workspace/ros/catkin/devel/setup.bash" >> ~/.bashrc
 
-**6.** Install on configure NTP per these [instructions] (https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
+**6.** Install and configure NTP per the [ installation guide] (https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
 
 **7.** Install CUDA:
 
@@ -203,7 +203,7 @@ Once you are seeing the three images, kill the process and run:
 
 	sudo make install
 
-**j.** Install IAI_KINECT2:
+**11.** Install IAI_KINECT2:
 
 	cd /home/ubuntu/workspace/ros/catkin/src
 	git clone https://github.com/OpenPTrack/iai_kinect2
@@ -233,7 +233,7 @@ Repeat until the process is killed. Additionally, you can check the point cloud 
 
 You should see the Hz around 20-21 FPS.
 
-**k.** Install OpenPTrack:
+**12.** Install OpenPTrack:
 
 	cd /home/ubuntu/workspace/ros/catkin/src
 	git clone https://github.com/OpenPTrack/open_ptrack
