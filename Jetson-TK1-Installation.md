@@ -12,7 +12,7 @@ OpenPTrack is currently being ported and tested to work on the [Jetson TK1](http
 
 **N.B.:** This process needs to be completed on a secondary **Ubuntu** machine.
 
-Before starting the OpenPTrack JK1 installation process, your device needs to be flashed per the following specifications:
+Before starting the OpenPTrack TK1 installation process, your device needs to be flashed per the following specifications:
 
 **1.** Download the nVidia [Jetpack] (https://github.com/OpenPTrack/open_ptrack/blob/jetson-dev/jetpack/JetPackTK1-1.1-cuda6.5-linux-x64.run).
 
@@ -57,7 +57,7 @@ If there is an entry for an nVidia device, your TK1 is in Recovery Mode.
 
 ##Installing OpenPTrack on Flashed TK1
 
-**a.** After flashing your TK1, SSH into it by:
+**1.** After flashing your TK1, SSH into it by:
     
     ssh -X ubuntu@tegra-ubuntu.local
 
@@ -65,7 +65,7 @@ The default username and password will be:
 
     ubuntu
 
-**b.** Enabling Full USB 3.0 Performance:
+**2.** Enabling Full USB 3.0 Performance:
 
 Edit `/boot/extlinux/extlinux.conf` by changing the following entry:
 
@@ -79,21 +79,21 @@ Additionally, add the following line to the end of the last command:
 
     usbcore.autosuspend=-1
 
-**c.** Now the udev rule for the Kinect v2 needs to be added. To do this, create `/etc/udev/rules.d/90-kinect2.rules` with the following text:
+**3.** Now the udev rule for the Kinect v2 needs to be added. To do this, create `/etc/udev/rules.d/90-kinect2.rules` with the following text:
 
     # ATTR{product}=="Kinect2"
     SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02c4", MODE="0666"
     SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d8", MODE="0666"
     SUBSYSTEM=="usb", ATTR{idVendor}=="045e", ATTR{idProduct}=="02d9", MODE="0666"
 
-**d.** Now install utilities and permits for Ubuntu Universe and Multiverse:
+**4.** Now install utilities and permits for Ubuntu Universe and Multiverse:
 
 	sudo apt-add-repository universe
 	sudo apt-add-repository multiverse
 	sudo apt-get update
 	sudo apt-get install -y bash-completion command-not-found locate git gitg vim
 
-**e.** Install and configure ROS base system and Point Cloud Library:
+**5.** Install and configure ROS base system and Point Cloud Library:
 
 	sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
 	sudo apt-key adv --keyserver hkp://pool.sks-keyservers.net --recv-key 0xB01FA116
@@ -115,9 +115,9 @@ Additionally, add the following line to the end of the last command:
 	echo "export LC_ALL=C" >> ~/.bashrc
 	echo "source /home/ubuntu/workspace/ros/catkin/devel/setup.bash" >> ~/.bashrc
 
-**f.** Install on configure NTP per these [instructions] (https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
+**6.** Install on configure NTP per these [instructions] (https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
 
-**g.** Install CUDA:
+**7.** Install CUDA:
 
 	wget http://developer.download.nvidia.com/compute/cuda/6_5/rel/installers/cuda-repo-l4t-r21.2-6-5-prod_6.5-34_armhf.deb
 	sudo dpkg -i cuda-repo-l4t-r21.2-6-5-prod_6.5-34_armhf.deb
@@ -129,7 +129,7 @@ Additionally, add the following line to the end of the last command:
 	echo "export LD_LIBRARY_PATH=/usr/local/cuda/lib:$LD_LIBRARY_PATH" >> ~/.bashrc
 	source ~/.bashrc
 
-**h.** Install Libfreenect2 and Max Performance Scripts:
+**8.** Install Libfreenect2 and Max Performance Scripts:
 
 First, reboot your TK1:
 
@@ -154,7 +154,7 @@ Install the required scripts:
 	chmod +x *
 	sudo cp * /usr/bin
 
-**i.** Verify Protonect Installation:
+**9.** Verify Protonect Installation:
 
 Run:
 
@@ -185,7 +185,7 @@ If everything has been installed correctly, the Terminal print out should look l
 
 If the print out from `sudo Status` does not look like this, reboot your TK1 and run the command again. If the print out is still not correct, verify that all of the installation steps have been followed.
 
-**i.1.** Plug your Kinect v2 into a power source **BEFORE** plugging in the Kinect v2 to the USB 3.0 port. After the Kinect v2 is powered, proceed to connect it to the TK1 USB 3.0 port. Now run:
+**10.1.** Plug your Kinect v2 into a power source **BEFORE** plugging in the Kinect v2 to the USB 3.0 port. After the Kinect v2 is powered, proceed to connect it to the TK1 USB 3.0 port. Now run:
 
 	cd ../examples/protonect/
 	mkdir build && cd build
