@@ -75,7 +75,7 @@ to the following:
 
     usb_port_owner_info=2
 
-Additionally, add the following line to the end of the last command:
+Additionally, add the following line to the end of the document:
 
     usbcore.autosuspend=-1
 
@@ -185,7 +185,7 @@ If everything has been installed correctly, the Terminal print out should look l
 
 If the print out from `sudo Status` does not look like this, reboot your TK1 and run the command again. If the print out is still not correct, verify that all of the installation steps have been followed.
 
-**10.1.** Plug your Kinect v2 into a power source **BEFORE** plugging in the Kinect v2 to the USB 3.0 port. After the Kinect v2 is powered, proceed to connect it to the TK1 USB 3.0 port. Now run:
+**10.** Plug your Kinect v2 into a power source **BEFORE** plugging in the Kinect v2 to the USB 3.0 port. After the Kinect v2 is powered, proceed to connect it to the TK1 USB 3.0 port. Now run:
 
 	cd ../examples/protonect/
 	mkdir build && cd build
@@ -199,7 +199,7 @@ If all libraries and directions were followed properly, you will now see (with s
 
 then verify that your TK1 was set to max performance mode correctly and that your Kinect v2 is connected to the TK1 properly. If you are receiving USB errors, there is a possibility your Protonect library was linked to the incorrect version of libusb. To fix this, first try rebooting your TK1 and running the commands (above) again; then, connect to the correct library.
 
-Once you are seeing the three images, kill the process and run:
+Once you are seeing the three images, kill the Protonect process and run:
 
 	sudo make install
 
