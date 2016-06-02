@@ -195,7 +195,7 @@ to:
 
 **12.**Verify Protonect Installation.
 
-Run:
+Run (Note: this script needs to be run each time the TX1 is restarted):
 
      sudo MaxPerformanceTX1 &> /dev/null
 
@@ -223,7 +223,7 @@ The terminal print out should be this:
      1600000000
 
 
-If the print out from `sudo Status` does not look like this, reboot your TK1 and run the command again. If the print out is still not correct, verify that all of the installation steps have been followed.
+If the print out from `sudo Status` does not look like this, reboot your TX1 and run the command again. If the print out is still not correct, verify that all of the installation steps have been followed.
 
 **13.**Plug in your Kinect v2 to a power source **BEFORE** plugging in the Kinect v2 to the external PCIe USB 3.0 port. After the Kinect v2 is powered, then proceed to connect it to the TK1 USB 3.0 port. Now run:
 
@@ -276,7 +276,7 @@ The Terminal print out should look similar to:
     [CudaDepthPacketProcessor] avg. time: 21.5727ms -> ~46.3548Hz
     [TegraJpegRgbPacketProcessor] avg. time: 17.6418ms -> ~56.6837Hz
 
-Repeating this until the process is killed. Additionally, you can check the point cloud frequency by running:
+Once this command is running, and the information verified, the process can be killed. Additionally, you can check the point cloud frequency by running:
 
     rostopic hz /kinect2_head/depth_ir/points
 
@@ -312,7 +312,7 @@ After OpenPTrack has been installed, follow the same procedures for configuratio
 
 **Restoring Clone to New TX1**
 
-**1.**Find where `tegraflash.py` is located (usually under the JetPack folder).
+**1.**Find where `tegraflash.py` is located (usually within the JetPack folder).
 
 **2.**Put your new device in FORCE RECOVERY mode (it must be attached via the micro-USB cable to the computer). It is in FORCE RECOVERY mode if `lsusb` shows an `NVidia Corp. device`.
 
