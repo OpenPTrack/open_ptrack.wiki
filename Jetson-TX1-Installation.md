@@ -8,7 +8,7 @@ OpenPTrack is currently being ported and tested to work on the [Jetson TX1](http
 
 **N.B.:** The TX1 and the TK1 cannot be used to run the master processes.
 
-## Flashing the TK1
+## Flashing the TX1
 
 1.Download the nVidia [Jetpack] (https://developer.nvidia.com/embedded/dlc/jetpack-l4t-2_0). A login will be required to download this file. Creating an account is free.
 
@@ -57,7 +57,7 @@ The following text needs to be added to the `90-kinect2.rules`:
 
 4.Now, create the MaxPerformance scripts, and give them execution permissions:
 
-4a.Create `/usr/bin/CPUSetterTX1` with the following text:
+4.1.Create `/usr/bin/CPUSetterTX1` with the following text:
 
      sudo gedit /usr/bin/CPUSetterTX1
 
@@ -82,7 +82,7 @@ Now, save `CPUSetterTX1` and give it execution permissions:
 
      sudo chmod +x /usr/bin/CPUSetterTX1
 
-4b.Create `/usr/bin/GPUSetterTX1` with the following text:
+4.2.Create `/usr/bin/GPUSetterTX1` with the following text:
 
      sudo gedit /usr/bin/GPUSetterTX1
 
@@ -102,7 +102,7 @@ Now, save `GPUSetterTX1`, and then give it execution permissions:
 
      sudo chmod +x /usr/bin/GPUSetterTX1
 
-4c.Create `/usr/bin/MaxPerformanceTX1` with the following text:
+4.3.Create `/usr/bin/MaxPerformanceTX1` with the following text:
 
      sudo gedit /usr/bin/MaxPerformanceTX1
 
