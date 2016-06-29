@@ -14,7 +14,7 @@ On the master (192.168.100.101):
 
 Now, on all computers in OpenPTrack system including .101 (ssh -XC 192.168.100.102 and ssh -XC 192.168.100.103):
 
-     roslaunch opt_calibration calibration_initializer.launch
+     roslaunch opt_calibration listener.launch
 
 On each computer connected to a Kinect v2:
 
