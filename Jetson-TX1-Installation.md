@@ -1,6 +1,6 @@
 # nVidia Jetson TX1 Installation Guide
 
-**Note:** The NVIDIA Jetpack version 2.2 is currently unsupported. Use the [Jetpack version 2.1](https://developer.nvidia.com/embedded/jetpack-2_1) when configuring your TX1 for OpenPTrack
+**Note:** The NVIDIA Jetpack version 2.2 is currently unsupported. [Jetpack version 2.1](https://developer.nvidia.com/embedded/jetpack-2_1) needs to be used when configuring your TX1 for OpenPTrack.
 
 OpenPTrack is currently being ported and tested to work on the [Jetson TX1](http://www.nvidia.com/object/jetson-tx1-module.html). As the TX1 has an ARM processor, the installation process and libraries deviate from the Master branch installation process.
 
