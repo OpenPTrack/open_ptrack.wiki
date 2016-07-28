@@ -159,7 +159,7 @@ Here `lock_world_frame:=true` informs the calibration procedure to read the prev
 
 **N.B.:** At least one sensor, `fixed_sensor_id`, must be kept fixed. All the others can be moved or removed, and new sensors can be added.
  
-## 5. Define new reference frame for tracking
+## 5. Define new reference frame for tracking _Optional_
 
 When performing the calibration of an OpenPTrack network, the tracking reference frame (`world`) is set based on the last position where the checkerboard is seen.
 If you want to specify a different reference frame to which tracks should refer, after the standard calibration procedure, you should launch all the sensors with:
