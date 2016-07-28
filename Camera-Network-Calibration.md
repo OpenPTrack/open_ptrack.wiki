@@ -78,6 +78,16 @@ At this point, it will be requested for the user to put the checkerboard on the 
 
     rostopic pub /opt_calibration/action std_msgs/String "save" -1
 
+After this command is run, in the terminal window running
+
+    roslaunch opt_calibration opt_calibration_master.launch
+
+There will be text stating:
+
+    ~/open_ptrack/opt_calibration/conf/camera_poses.yaml created!
+
+This indicates to the operator that the calibration has been saved, and can move on to distributing the file.
+
 The origin of the global (`/world`) reference frame is set at the top-right square intersection, as illustrated in the figure below. The `/world` reference frame saved for tracking will have the x-axis pointing towards left and the y-axis pointing towards down. The “top” of the checkerboard can be determined by counting the black checkers on each edge of the checkerboard. The edge of the checkerboard with the largest number of black squares is the “top”, and the origin point (0,0) is the right most intersection of the (2) black and (2) white checkers. 
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/CheckerBoard_Origion.JPG?raw=true)
