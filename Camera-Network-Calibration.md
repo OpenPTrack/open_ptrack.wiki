@@ -78,11 +78,11 @@ It will be requested for the user to put the checkerboard on the ground in the p
 
     rostopic pub /opt_calibration/action std_msgs/String "save" -1
 
-After this command is run, in the terminal window running
+After this command is run, in the terminal window running the following:
 
     roslaunch opt_calibration opt_calibration_master.launch
 
-There will be text stating:
+there will be text stating:
 
     ~/open_ptrack/opt_calibration/conf/camera_poses.yaml created!
 
