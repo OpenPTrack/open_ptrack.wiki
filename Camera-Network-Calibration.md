@@ -72,9 +72,9 @@ When all cameras are calibrated, another output appears:
 
     All cameras added to the tree. Now calibrate the global reference frame and save!
 
-**N.B.:** When this message appears, the calibration process **will continue capturing images**. At this point, OpenPTrack is only alerting the user that they can save the global reference frame. At this point the operator, can either continue collecting images to improve calibration, or move onto saving the global reference frame. 
+**N.B.:** When this message appears, the calibration process **will continue capturing images**. At this point, OpenPTrack is only alerting the user that they can save the global reference frame. The operator can either continue collecting images to improve calibration, or move onto saving the global reference frame. 
 
-At this point, it will be requested for the user to put the checkerboard on the ground in the position and orientation which define the global reference frame to be used for people tracking, so that, at minimum, one of the sensors can see the checkerboard. Then, all calibration data can be saved by running:
+It will be requested for the user to put the checkerboard on the ground in the position and orientation which define the global reference frame to be used for people tracking, so that, at minimum, one of the sensors can see the checkerboard. Then, all calibration data can be saved by running:
 
     rostopic pub /opt_calibration/action std_msgs/String "save" -1
 
