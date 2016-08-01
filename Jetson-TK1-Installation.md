@@ -8,7 +8,7 @@ OpenPTrack is currently being ported and tested to work on the [Jetson TK1](http
 
 **N.B.:** The TK1 and the TX1 cannot be used to run the master processes.  
 
-**N.B.:** Only the Kinect v2 can be used with the TK1, the Kinect v1 **WILL NOT WORK**
+**N.B.:** Only the Kinect v2 can be used with the TK1, the Kinect v1 **WILL NOT WORK**.
 
 ## Flashing the TK1
 
