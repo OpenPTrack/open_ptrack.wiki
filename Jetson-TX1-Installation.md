@@ -10,6 +10,8 @@ OpenPTrack is currently being ported and tested to work on the [Jetson TX1](http
 
 **N.B.:** The TX1 and the TK1 cannot be used to run the master processes.
 
+**N.B.:** Only the Kinect v2 can be used with the TK1, the Kinect v1 **WILL NOT WORK**.
+
 ## Flashing the TX1
 
 **1.**Download the nVidia [Jetpack] (https://developer.nvidia.com/embedded/dlc/jetpack-l4t-2_0). A login will be required to download this file. Creating an account is free.
