@@ -18,7 +18,7 @@ Now, on all computers in OpenPTrack system including .101 (ssh -XC 192.168.100.1
 
 On each computer connected to a Kinect v2:
 
-     sudo  ~/workspace/ros/catkin/devel/lib/kinect2_bridge/./kinect2_bridge
+     sudo ~/workspace/ros/catkin/devel/lib/kinect2_bridge/./kinect2_bridge
 
 **Ignore the error!**
 
