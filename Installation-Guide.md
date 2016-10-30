@@ -61,6 +61,7 @@ After the installation, if you are using a Nvidia card, substitute the default O
 Install Kinect 2 driver and ROS package:
 
      cd ~/workspace/ros/catkin/src
+     source ~/.profile 
      roscd open_ptrack/../scripts
      chmod +x kinect2_install.sh
      ./kinect2_install.sh
