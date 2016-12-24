@@ -32,7 +32,7 @@ source /opt/ros/indigo/setup.bash
 ### 4. Configure Kinect.
 There is a udev issue with some Kinects. To prevent/fix this, follow [these instructions.](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
 
-You will need to complete the step (above) if you receive the following error (upon starting a Kinect sensor for calibration):
+Upon starting a Kinect sensor for calibration, you will need to complete the step (above) if you receive the following error:
 
     [ INFO] [1414031641.954680151]: No devices connected.... waiting for devices to be connected
 
