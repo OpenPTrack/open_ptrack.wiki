@@ -6,52 +6,52 @@ Below is an example of one of our quick start guides, which has three (3) Kinect
 
 ## Calibration
 
-On the master (192.168.100.101):
+First, on the master (192.168.100.101) run:
 
      roscore
 
      roslaunch opt_calibration calibration_initializer.launch
 
-Now, on all computers in OpenPTrack system including .101 (ssh -XC 192.168.100.102 and ssh -XC 192.168.100.103):
+Now, on all computers in OpenPTrack system including .101 (ssh -XC 192.168.100.102 and ssh -XC 192.168.100.103), run:
 
      roslaunch opt_calibration listener.launch
 
-On each computer connected to a Kinect v2:
+Then, on each computer connected to a Kinect v2 run:
 
      sudo ~/workspace/ros/catkin/devel/lib/kinect2_bridge/./kinect2_bridge
 
 **Ignore the error!**
 
-On 192.168.100.101:
+Now, on 192.168.100.101 run:
 
      roslaunch opt_calibration opt_calibration_master.launch
 
      roslaunch opt_calibration sensor_kinectv2_left.launch
 
-On 192.168.100.102 (ssh -XC 192.168.100.102):
+Again, on 192.168.100.102 (ssh -XC 192.168.100.102) run:
 
      roslaunch opt_calibration sensor_kinectv2_right.launch
 
-On 192.168.100.103 (ssh -XC 192.168.100.103:)
+Lastly, on 192.168.100.103 (ssh -XC 192.168.100.103) run:
 
      roslaunch opt_calibration sensor_kinectv2_center.launch
 
 
-[Calibrate per normal](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-in-Practice) procedure, then save the calibration:
+[Calibrate per the standard](https://github.com/OpenPTrack/open_ptrack/wiki/Calibration-in-Practice) procedure. After the completion of calibration, save the calibration file:
 
      rostopic pub /opt_calibration/action std_msgs/String "save" -1
 
-With the `listeners` still running:
+Next, with the `listeners` still running:
 
      roslaunch opt_calibration detection_initializer.launch 
 
-Now kill all the terminal commands that are still running.
+To finish the calibration process kill all the terminal commands that are still running.
 
 ## Detection and Tracking 
 
 **N.B.:** The `sudo ./kinect2_bridge` command only needs to be run again if the computer has been restarted.
 
-On master (192.168.100.101):
+To start the detection and tracking process, on the master machine (192.168.100.101) run:
 
      roscore
 
@@ -59,11 +59,13 @@ On master (192.168.100.101):
 
      roslaunch detection detection_node_kinectv2_left.launch
 
-On 192.168.100.102:
+Next, on 192.168.100.102 run:
 
      roslaunch detection detection_node_kinectv2_right.launch
 
-On 192.168.100.103:
+Last, on 192.168.100.103 run:
 
       roslaunch detection detection_node__kinectv2_center.launch
+
+Now person detection and tracking will be running, and OpenPTrack will track people in your active tracking area!
      
