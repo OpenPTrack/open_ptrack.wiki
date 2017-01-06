@@ -2,7 +2,7 @@
 
 We have found it very helpful to keep a document on one of the tracking OpenPTrack computers, listing, in the appropriate order, all the commands needed to calibrate and run tracking for the specific OpenPTrack system. 
 
-Below is an example of one of our quick start guides, which has three (3) Kinect v2s, named in the `network_camera.yaml` as `kinectv2_left`, `kinectv2_right`, and `kinectv2_center` on three computers with IP addresses of 192.168.100.101, 192.168.100.102, and 192.168.100.103:
+Below is an example of one of our quick start guides, which has three (3) Kinect v2s, named in the `network_camera.yaml` as `kinectv2_left`, `kinectv2_right`, and `kinectv2_center` on three computers with IP addresses of 192.168.100.101, 192.168.100.102, and 192.168.100.103 respectively:
 
 ## Calibration
 
