@@ -27,7 +27,7 @@ source /opt/ros/indigo/setup.bash
     make: *** [all] Error 2
     Invoking "make" failed
 
-####3.1 Now, to reduce the chance of future OpenPTrack library compile errors we need to remove the open_ptrack folder in your `/home` directory, and create a `symlink` to the open_ptrack folder contained in the `/home/workspace/` folder. An example of how to do this would be:
+#### 3.1 Now, to reduce the chance of future OpenPTrack library compile errors we need to remove the open_ptrack folder in your `/home` directory, and create a `symlink` to the open_ptrack folder contained in the `/home/workspace/` folder. An example of how to do this would be:
 
 Delete
 
