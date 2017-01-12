@@ -31,13 +31,13 @@ source /opt/ros/indigo/setup.bash
 
 Now, to reduce the chance of future OpenPTrack library compile errors we need to remove the open_ptrack folder in your `/home` directory, and create a `symlink` to the open_ptrack folder contained in the `/home/workspace/` folder. An example of how to do this would be:
 
-Delete
+Delete:
 
     /home/open_ptrack
 
 Now create the symlink in your `/home` folder to the `/open_ptrack` folder contained in `/home/workspace/' :
 
-    `ln -s  ~/workspace/ros/catkin/src/open_ptrack ~/open_ptrack`  
+    ln -s  ~/workspace/ros/catkin/src/open_ptrack ~/open_ptrack 
 
 ### 4. Configure Kinect.
 There is a udev issue with some Kinects. To prevent/fix this, follow [these instructions.](https://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting#kinect-doesnt-start)
