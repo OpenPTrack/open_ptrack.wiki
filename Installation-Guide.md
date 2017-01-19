@@ -29,7 +29,7 @@ source /opt/ros/indigo/setup.bash
 
 #### 3.1 Symlink for /open_ptrack
 
-Now, to reduce the chance of future OpenPTrack library compile errors we need to remove the open_ptrack folder in your `/home` directory, and create a `symlink` to the open_ptrack folder contained in the `/home/workspace/` folder. An example of how to do this would be:
+To reduce the chance of OpenPTrack library compile errors, we need to remove the open_ptrack folder in your `/home` directory, and create a `symlink` to the open_ptrack folder contained in the `/home/workspace/` folder. An example of how to do this would be:
 
 Delete:
 
