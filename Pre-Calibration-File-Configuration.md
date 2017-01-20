@@ -88,4 +88,4 @@ checkerboard:
   cell_height: 0.12
 ```
 
-**Note:** These parameters are defined the number of chess intersections in rows and columns (cols) and the width and height in meters of every square.
+**Note:** The rows and cols parameters are defined the number of chess intersections in rows and columns (cols), not the number of squares along the edge of the checkerboard. The width and height measurements are in meters.
