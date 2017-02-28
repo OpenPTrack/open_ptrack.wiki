@@ -31,7 +31,7 @@ Multi-sensor calibration is performed by running a calibration node in the maste
 
 First, make that file. 
 
-Below is a `camera_network.yaml` file for a network composed of two PCs with two sensors each.
+Below is a `camera_network.yaml` file for a network composed of two PCs with two sensors each:
 
 ```
 # Camera network parameters
@@ -63,7 +63,7 @@ network:
 
        - pc: "PC1-Example"
 
-needs to match the `.bashrc`
+needs to match the `.bashrc`:
 
       ROS_PC_NAME=
 
@@ -88,4 +88,4 @@ checkerboard:
   cell_height: 0.12
 ```
 
-**Note:** The rows and cols parameters are defined the number of chess intersections in rows and columns (cols), not the number of squares along the edge of the checkerboard. The width and height measurements are in meters.
+**Note:** The rows and cols parameters are defined by the number of chess intersections in rows and columns (cols), not the number of squares along the edge of the checkerboard. The width and height measurements are in meters.
