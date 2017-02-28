@@ -16,7 +16,7 @@ After the screen appears, we have found it easiest to zoom into the space from w
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_start_2.jpg)
 **N.B.:** We have found that after zooming in on the spot that will be used to select the three points, the image should be articulated in a way that verifies all pixels are in the ground plane.
 
-Now, to select the three points, hold the `shift` key and use the `left mouse button` to choose the three points. It should look similar to this:
+Now, hold the `shift` key and use the `left mouse button` to select the three points. It should look similar to this:
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_3_points_2.jpg)
 
