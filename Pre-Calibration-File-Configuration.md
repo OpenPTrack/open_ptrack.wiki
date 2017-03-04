@@ -25,6 +25,12 @@ or:
 
      gedit ~/.bashrc
 
+If gedit is used, the same variables need to be set in the `bashrc` file:
+
+     ROS_MASTER_URI=http://192.168.100.101:11311/
+     ROS_IP=192.168.100.102
+     ROS_PC_NAME=PC1-Example
+
 ## 2. Create files for multi-sensor calibration.
 
 Multi-sensor calibration is performed by running a calibration node in the master PC and a sensor driver in every PC attached to a sensor (one driver node for every sensor). The network must be configured in the `opt_calibration/conf/camera_network.yaml` file. 
