@@ -20,7 +20,7 @@ Now, hold the `shift` key and use the `left mouse button` to select the three po
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_3_points_2.jpg)
 
-After the points are selected, articulate the image again to verify that no "flying pixels" where were not intended to be selected, above or below the ground plane, were selected in error.
+Rotate the rendering in 3D to verify the pixels near your selection are actually on the ground plane, and you did not inadvertently select pixels on another plane.
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_3_points.jpg) 
 
