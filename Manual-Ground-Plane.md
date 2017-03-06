@@ -24,7 +24,7 @@ After the points are selected, articulate the image again to verify that no "fly
 
 ![](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/images/manual_ground_plane_3_points.jpg) 
 
-To save the three points selected, use the `right mouse click` for the `TX or TK1` or `q` if using any other computer to save the `manual ground plane`. The screen will close, and the ground plane that was selected will be used for the sensor's detection.
+To save the three points selected, use the `right mouse click` for the `TX or TK1` or `q`, if using any other computer, to save the `manual ground plane`. The screen will close, and the ground plane that was selected will be used for the sensor's detection.
 
 After a sensor restart, to reuse the ground plane that was selected, a few changes need to be made to the `ground_based_people_detector_kinect2.yaml` or `ground_based_people_detector_kinect1.yaml`, depending on the sensor(s) being used. First change [read from ground file](https://github.com/OpenPTrack/open_ptrack/blob/master/detection/conf/ground_based_people_detector_kinect2.yaml#L7) to true:
 
