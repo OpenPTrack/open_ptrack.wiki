@@ -65,7 +65,7 @@ network:
 
 **N.B.:** Pay particular attention to the leading spaces. Do not use Tab.
 
-**N.B. #2:** In the `opt_calibration/conf/camera_network.yaml`: 
+**N.B.2:** In the `opt_calibration/conf/camera_network.yaml`: 
 
        - pc: "PC1-Example"
 
