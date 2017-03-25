@@ -1,8 +1,8 @@
 ## UDP track data format 
 
-When OpenPTrack is detecting and tracking people, it produces JSON `tracks` and distributes them via UDP to the port and IP address listed in the configuration file `opt_utils/conf/json_udp.yaml`. This can be either broadcast or multicast via the [json_udp.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/opt_utils/conf/json_udp.yaml).  
+When OpenPTrack is detecting and tracking people, it produces JSON `tracks` and distributes them via UDP to the port and IP address listed in the configuration file `opt_utils/conf/json_udp.yaml`. In addition to unicast behavior, broadcast or multicast can be configured in [json_udp.yaml](https://github.com/OpenPTrack/open_ptrack/blob/master/opt_utils/conf/json_udp.yaml).  
 
-A single track will appear as:
+Each track update is published in a single UDP message with a payload like the following:
 
 `"{"header":{"seq":71251,"stamp":{"sec":1415305737,"nsec":110138944},"frame_id":"world"},"tracks":   [{"id":387,"x":-0.89131,"y":2.41851,"height":1.55837,"age":29.471,"confidence".0500193}]}"`
 
