@@ -35,6 +35,13 @@ Please see [docs/assets/max](https://github.com/OpenPTrack/open_ptrack/tree/mast
 
 ### Receiving UDP data in TouchDesigner
 
+#### Option 1 - Use the Python and/or C++ objects
+
+See the [operators](https://github.com/OpenPTrack/OPT_TouchDesignerComponents
+) released in 2017 by Ian Shelanskey.
+
+#### Option 2 - Simple approach with a Script DAT
+
 One can use a `Script DAT` to receive data and populate a DAT, or similarly for CHOP. 
 
 For an example of this in a drag-and-drop solution, use the touch component in [docs/assets/openPTrack.tox](https://github.com/OpenPTrack/open_ptrack/blob/master/docs/assets/openPTrack.tox).
