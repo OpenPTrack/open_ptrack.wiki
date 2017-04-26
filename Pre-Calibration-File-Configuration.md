@@ -98,4 +98,4 @@ checkerboard:
 
 For example in this image: ![](https://github.com/OpenPTrack/open_ptrack/raw/master/docs/images/CheckerBoard_Origion.JPG?raw=true)
 
-The rows count is 6 and the cols count is 5. This is due to the intersections of columns and rows on the checkerboard. An easy way to think about this is to count the columns and rows and subtract 1 from each of the counts.  
+The rows count is 6 and the cols count is 5. This is due to the intersections of columns and rows on the checkerboard. An easy way to think about this is to count the columns and rows and subtract 1 from each of the counts. In the checkerboard above there are a count of 7 rows and 6 cols, but by subtracting 1 from the count gives us the value required for calibration configuration. 
