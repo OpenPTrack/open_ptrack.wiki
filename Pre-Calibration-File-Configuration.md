@@ -96,6 +96,8 @@ checkerboard:
 
 **Note:** The rows and cols parameters are defined by the number of chess intersections in rows and columns (cols), not the number of squares along the edge of the checkerboard. The width and height measurements are in meters. 
 
-For example in this image: ![](https://github.com/OpenPTrack/open_ptrack/raw/master/docs/images/CheckerBoard_Origion.JPG?raw=true)
+For example: 
 
-The rows count is 6 and the cols count is 5. This is due to the intersections of columns and rows on the checkerboard. An easy way to think about this is to count the columns and rows and subtract 1 from each of the counts. In the checkerboard above there are a count of 7 rows and 6 cols, by subtracting 1 from the count gives us the value required for calibration configuration for 6 rows and 5 cols. 
+![](https://github.com/OpenPTrack/open_ptrack/raw/master/docs/images/CheckerBoard_Origion.JPG?raw=true)
+
+In the image above, the rows count is 6, and the cols count is 5. This is due to the intersections of columns and rows on the checkerboard. An easy way to think about this is to count the columns and rows and subtract 1 from each of the counts. In the checkerboard above, there are a 7 rows and 6 cols; subtracting 1 from the count gives us the value required for calibration configuration, for 6 rows and 5 cols. 
