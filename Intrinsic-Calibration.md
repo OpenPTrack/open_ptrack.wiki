@@ -24,7 +24,7 @@ Or (depending on which driver your system uses):
 
 In a separate terminal, run:
 
-    rosrun camera_calibration cameracalibrator.py --size 6x5 --square 0.080 image:=/camera/rgb/image_color 
+    rosrun camera_calibration cameracalibrator.py --size 6x5 --square 0.080 image:=/camera/rgb/image_color
     camera:=/camera/rgb 
 
 For the above, 6x5 is the number of interior vertex points of the checkerboard (not the number of squares) in the two dimensions, and 0.080 is the dimension (in meters) of the squares. More information on calculating the row and col count can be found [here](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration#2-create-files-for-multi-sensor-calibration), at the bottom of the page.
@@ -68,7 +68,8 @@ Calibration requires moving a rigid checkerboard pattern in front of the camera,
 
 You can perform the calibration by running:
 
-    roslaunch opt_calibration sr4500_calibration.launch device_ip:=192.168.1.31 size:=5x6 square:=0.12 camera_id:=swiss_ranger
+    roslaunch opt_calibration sr4500_calibration.launch device_ip:=192.168.1.31 size:=5x6 square:=0.12 
+    camera_id:=swiss_ranger
 
 For the above:
 * `192.168.1.31` is the IP address of the Swiss Ranger.
@@ -111,11 +112,13 @@ checkerboard is correctly detected. The checkerboard is being detected correctly
 
 **6. Calibrate Color:**
 
-     rosrun kinect2_calibration kinect2_calibration calibrate color chess6x5x0.12 -color /kinect2_head/mono/image -ir /kinect2_head/ir/image -interval 1 ~/tmp/
+     rosrun kinect2_calibration kinect2_calibration calibrate color chess6x5x0.12 -color
+     /kinect2_head/mono/image -ir /kinect2_head/ir/image -interval 1 ~/tmp/
 
 **7. Infrared Image Capture:**
 
-     rosrun kinect2_calibration kinect2_calibration record ir chess6x5x0.12 -color /kinect2_head/mono/image -ir /kinect2_head/ir/image -interval 1 ~/tmp/
+     rosrun kinect2_calibration kinect2_calibration record ir chess6x5x0.12 -color
+     /kinect2_head/mono/image -ir /kinect2_head/ir/image -interval 1 ~/tmp/
 
 **8. Move The Checkerboard:**
 Move the checkerboard to different positions, angles, and distances from the sensor, ensuring that the
