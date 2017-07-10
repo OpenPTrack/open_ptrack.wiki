@@ -12,10 +12,11 @@
   * [Checkerboard Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Checkerboard-Initialization-and-Configuration)
 6. [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Intrinsic-Calibration)
 7. [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration)
-8. [Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Tracking)
-9. [World Coordinate Settings](https://github.com/OpenPTrack/open_ptrack/wiki/World-Coordinate-Normalization)
-10. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
-11. [Rviz Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Rviz-Settings)
+8. [Person Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Tracking)
+9. [Object Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Object-Tracking)
+10. [World Coordinate Settings](https://github.com/OpenPTrack/open_ptrack/wiki/World-Coordinate-Normalization)
+11. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
+12. [Rviz Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Rviz-Settings)
 
 ### [Troubleshooting](http://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting)
 
