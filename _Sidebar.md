@@ -15,6 +15,7 @@
 8. [Person Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Tracking)
 9. [Object Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Object-Tracking)
   * [Object Tracking GUI](https://github.com/OpenPTrack/open_ptrack/wiki/Object-Tracking-GUI)
+  * [Object Initialization](https://github.com/OpenPTrack/open_ptrack/wiki/Object-Initialization)
 10. [World Coordinate Settings](https://github.com/OpenPTrack/open_ptrack/wiki/World-Coordinate-Normalization)
 11. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
 12. [Rviz Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Rviz-Settings)
