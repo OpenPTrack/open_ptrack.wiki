@@ -9,6 +9,7 @@
 4. [Time Synchronization](https://github.com/OpenPTrack/open_ptrack/wiki/Time-Synchronization)
 5. [Pre-Calibration Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration)
   * [Camera Network Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Configuration)
+  * [Checkerboard Configuration](https://github.com/OpenPTrack/open_ptrack/wiki/Checkerboard-Initialization-and-Configuration)
 6. [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Intrinsic-Calibration)
 7. [Camera Network Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Camera-Network-Calibration)
 8. [Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Tracking)
