@@ -15,6 +15,7 @@
 8. [Tracking](https://github.com/OpenPTrack/open_ptrack/wiki/Tracking)
 9. [World Coordinate Settings](https://github.com/OpenPTrack/open_ptrack/wiki/World-Coordinate-Normalization)
 10. [Tips and Tricks](http://github.com/OpenPTrack/open_ptrack/wiki/Tips-and-Tricks)
+11. [Rviz Settings](https://github.com/OpenPTrack/open_ptrack/wiki/Rviz-Settings)
 
 ### [Troubleshooting](http://github.com/OpenPTrack/open_ptrack/wiki/Troubleshooting)
 
