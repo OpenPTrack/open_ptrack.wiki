@@ -1,4 +1,4 @@
-### [About OpenPTrack](http://github.com/OpenPTrack/open_ptrack/wiki)
+### [About OpenPTrack](http://github.com/OpenPTrack/open_ptrack_v2/wiki)
 
 ### How to build and run an OpenPTrack system:
 1. [Overview](http://github.com/OpenPTrack/open_ptrack/wiki/Overview)
