@@ -1,16 +1,5 @@
 This guide explains how to calibrate a camera network composed of Microsoft Kinect v1 (Xbox version), Kinect v2, and Mesa Swiss Rangers (type SR4500), and how to perform people tracking in a distributed configuration.
 
-_Before calibrating, make sure that the clocks of all OpenPTrack nodes are synchronized using NTP._
-
-Hint:
-
-     ntpq -p
-
-Or: 
-
-     ntpq --p
-
-
 **N.B.:** For person tracking with a single imager, please see the [Intrinsic Calibration](https://github.com/OpenPTrack/open_ptrack/wiki/Intrinsic-Calibration) page (for example, single Kinect). Otherwise, instructions for multi-sensor detection follow.
 
 There are two existing models of the Kinect for Xbox:
@@ -26,6 +15,7 @@ There are two existing models of the Kinect for Xbox:
 The entire procedure can be summed up with the following steps:
 
 1. Connect every PC to the network and configure them.
+1. Distribute calibration launch files
 1. Create files for multi-sensor calibration.
 1. Perform multi-sensor calibration.
 1. Create files for multi-sensor people tracking.
@@ -34,7 +24,23 @@ The entire procedure can be summed up with the following steps:
 
 It is also important to ensure time synchronization between hosts [(instructions)] (https://github.com/OpenPTrack/open_ptrack/wiki/Time%20Synchronization).
 
-Now that you have updated the `camera_network.yaml` and the `.bashrc` file per the [pre-calibration configuration guide](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration), the `camera_network.yaml` can be distributed to all the nodes, so the network can be calibrated. 
+## 1. Check time synchronization.
+
+_Before calibrating, make sure that the clocks of all OpenPTrack nodes are synchronized using NTP._
+
+Hint:
+
+     ntpq -p
+
+Or: 
+
+     ntpq --p
+
+## 2. Configure the camera network and bash shell environment. 
+
+If you haven't already, create/update the `camera_network.yaml` and the `.bashrc` file per the [pre-calibration configuration guide](https://github.com/OpenPTrack/open_ptrack/wiki/Pre-Calibration-File-Configuration). Then, continue to the next step so the `camera_network.yaml` can be distributed to all the nodes, so the network can be calibrated. 
+
+## 3. Create calibration launch files
 
 To create launch files needed for calibration, run the following on the master PC:
 
@@ -50,7 +56,7 @@ Additionally, a launch file with the name `detection_node_<sensor_id>.launch` is
 
 **We are ready to calibrate!**
 
-## 1. Perform multi-sensor calibration.
+## 4. Perform multi-sensor calibration.
 
 The calibration initialization described above creates a main launch file for calibration (`opt_calibration_master.launch`) to be run on the master PC and a launch file for every sensor (`sensor_<sensor_id>.launch`), which launches the driver for the sensor with `id: "<sensor_id>"`. The `sensor_id` is set per machine in the `camera_network.yaml`.
 
@@ -97,7 +103,7 @@ Moreover, a text file with all camera poses (`camera_poses.txt`) and a launch fi
 
 **N.B.:** The calibration is completely redone. Only the transformation `world`-`fixed_sensor_id` is maintained.
 
-## 2. Create files for multi-sensor people tracking.
+## 5. Create files for multi-sensor people tracking.
 
 If not done already, perform:
 
@@ -113,8 +119,7 @@ And on every PC (including the master), run:
     roslaunch opt_calibration listener.launch
 
 
-
-## 3. Perform Multi-Imager Calibration Refinement - _Optional_ 
+## 6. Perform Multi-Imager Calibration Refinement - _Optional_ 
 
 _While this step is optional, we have found that in OpenPtrack networks with five imagers or more, it is needed to resolve the splitting of a single track._
 
@@ -143,7 +148,7 @@ The optimization will start, and the refinement matrices will be saved in `regis
 In order to use this refinement at tracking time, be sure that the `calibration_refinement` flag in the `tracking/conf` folder is set to `true`.
 
 
-## 4. Maintain Ground Plane - _Optional_ 
+## 7. Maintain Ground Plane - _Optional_ 
 
 *Perform a new calibration maintaining the previously estimated floor.*
 
@@ -159,7 +164,7 @@ Here `lock_world_frame:=true` informs the calibration procedure to read the prev
 
 **N.B.:** At least one sensor, `fixed_sensor_id`, must be kept fixed. All the others can be moved or removed, and new sensors can be added.
  
-## 5. Define new reference frame for tracking - _Optional_
+## 8. Define new reference frame for tracking - _Optional_
 
 When performing the calibration of an OpenPTrack network, the tracking reference frame (`world`) is set based on the last position where the checkerboard is seen.
 If you want to specify a different reference frame to which tracks should refer, after the standard calibration procedure, you should launch all the sensors with:
