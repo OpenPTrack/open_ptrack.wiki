@@ -110,7 +110,7 @@ If not done already, perform:
 * Ctrl-c to exit `roslaunch opt_calibration detection_initializer.launch` before continuing.
 * Ctrl-c to exit all `roslaunch opt_calibration listener.launch` on all hosts before continuing.
 
-To copy the `detection/launch/camera_poses.txt` file to the `detection/launch` folder of every PC, run:
+To copy the `detection/launch/camera_poses.txt` file to the `detection/launch` folder of every PC, run the following command on the master:
 
     roslaunch opt_calibration detection_initializer.launch 
 
