@@ -145,7 +145,7 @@ When the entire area has been covered (more than once), to start the calibration
 
 The optimization will start, and the refinement matrices will be saved in `registration_<sensor_id>.txt` files in the `opt_calibration/conf` folder. Moreover, a visualizer showing people detections before and after the refinement process should be displayed.
 
-In order to use this refinement at tracking time, be sure that the `calibration_refinement` flag in the `tracking/conf` folder is set to `true`.
+In order to use this refinement at tracking time, be sure that the `calibration_refinement` flag in the `tracking/conf/tracker_multicamera.yaml` file is set to `true`.
 
 
 ## 7. Maintain Ground Plane - _Optional_ 
