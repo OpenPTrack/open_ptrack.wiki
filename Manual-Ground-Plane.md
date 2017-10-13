@@ -32,7 +32,7 @@ After a sensor restart, to reuse the ground plane that was selected, a few chang
 
 Lastly, change [lock ground](https://github.com/OpenPTrack/open_ptrack/blob/master/detection/conf/ground_based_people_detector_kinect2.yaml#L9) to true:
 
-     lock_ground: false
+     lock_ground: true
 
 If a camera is moved, then the following:
 
