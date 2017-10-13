@@ -6,7 +6,7 @@ to:
 
      ground_estimation_mode: 0
 
-Once this change has been saved to the .yaml file, stop the detection process for the sensor, and then restart it. Once the sensor is restarted, the manual ground plane selection window (titled "Pick three points") should appear after a few moments. If you are connecting remotely via SSH and do not see the window, first navitage to 'open_ptrack/detection/conf/ground_based_people_detector_kinect2.yaml' and verify that:
+Once this change has been saved to the .yaml file, stop the detection process for the sensor, and then restart it. Once the sensor is restarted, the manual ground plane selection window (titled "Pick three points") should appear after a few moments. If you are connecting remotely via SSH and do not see the window, first navitage to `open_ptrack/detection/conf/ground_based_people_detector_kinect2.yaml` and verify that:
 
       remote_ground_selection: true
 
