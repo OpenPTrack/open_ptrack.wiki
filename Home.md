@@ -14,7 +14,7 @@ With the advent of commercially available consumer depth sensors, and continued 
 
 **We believe that a disruptive project is needed for artists, creators and educators to work with robust real-time person tracking in real-world projects.** OpenPTrack aims to support those in the arts and cultural and education sectors who wish to experiment with real-time person tracking as an input for their applications. The project contains numerous state-of-the-art algorithms for RGB and/or depth tracking, and has been created on top of a modular **node-based** architecture, to support the addition and removal of different sensor streams online.
 
-OpenPTrack is led by [UCLA REMAP](http://remap.ucla.edu/) and [Open Perception](http://www.openperception.org/). Key collaborators include the [University of Padova](http://robotics.dei.unipd.it), [Electroland] (http://www.electroland.net/), and [Indiana University Bloomington](http://www.iub.edu/). Code is available under a BSD license. Portions of the work are supported by the National Science Foundation (IIS-1323767).
+OpenPTrack is led by [UCLA REMAP](http://remap.ucla.edu/) and [Open Perception](http://www.openperception.org/). Key collaborators include the [University of Padova](http://robotics.dei.unipd.it), [Electroland](http://www.electroland.net/), and [Indiana University Bloomington](http://www.iub.edu/). Code is available under a BSD license. Portions of the work are supported by the National Science Foundation (IIS-1323767).
 
 Follow us on Twitter: [@openptrack](https://twitter.com/openptrack). 
 
