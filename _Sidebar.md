@@ -1,3 +1,5 @@
+**If you are working with OpenPTrack v2, use [this wiki](https://github.com/OpenPTrack/open_ptrack_v2/wiki) instead.**
+
 ### [About OpenPTrack](http://github.com/OpenPTrack/open_ptrack/wiki)
 
 ### How to build and run an OpenPTrack system:
