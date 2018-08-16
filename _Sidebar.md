@@ -1,4 +1,4 @@
-**If you are working with OpenPTrack v2, use [this wiki](https://github.com/OpenPTrack/open_ptrack_v2/wiki) instead.**
+# **If you are working with OpenPTrack v2, use [this wiki](https://github.com/OpenPTrack/open_ptrack_v2/wiki) instead.**
 
 ### [About OpenPTrack](http://github.com/OpenPTrack/open_ptrack/wiki)
 
