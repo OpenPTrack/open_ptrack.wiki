@@ -1,3 +1,10 @@
+
+# This wiki is for OpenPTrack v1, which has been deprecated. 
+
+If you are working with OpenPTrack v2, use [this wiki](https://github.com/OpenPTrack/open_ptrack_v2/wiki) instead.
+
+***
+
 # About OpenPTrack
 
 [OpenPTrack](http://openptrack.org/) is an open source project launched in 2013 to create a scalable, multi-camera solution for person tracking, to support applications in _education, art and culture_.
